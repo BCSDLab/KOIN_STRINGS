@@ -1,0 +1,10 @@
+# 여러 영역에서 같이 쓰는 문구. 그 자체로 완성된 문구만 둔다.
+common_dialog_confirm:
+  ko-KR: 확인
+  en-US: OK
+  desc: 확인 버튼
+
+common_dialog_cancel:
+  ko-KR: 취소
+  en-US: Cancel
+  desc: 취소 버튼
