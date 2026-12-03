@@ -1,0 +1,4065 @@
+club__create__confirm__label:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "create / confirm / label"
+  platforms: [web]
+
+club__create__club_location__label:
+  ko-KR: "동아리 위치:"
+  en-US: "Club Location:"
+  ja-JP: "サークルの場所："
+  zh-Hans: "俱乐部位置："
+  mn-MN: "Клубын байршил:"
+  uz-Latn: "Klub joylashuvi:"
+  my-MM: "ကလပ်တည်နေရာ-"
+  desc: "create / club_location / label"
+  platforms: [web]
+
+club__create__cancel__button:
+  ko-KR: "생성 취소"
+  en-US: "Cancel creation"
+  ja-JP: "作成をキャンセル"
+  zh-Hans: "取消创建"
+  mn-MN: "Үүсгэхийг цуцлах"
+  uz-Latn: "Yaratishni bekor qilish"
+  my-MM: "ဖန်တီးမှုကို ပယ်ဖျက်ပါ"
+  desc: "create / cancel / button"
+  platforms: [web, android]
+
+club__create__category__caption:
+  ko-KR: "(필수)"
+  en-US: "(Required)"
+  ja-JP: "(必須)"
+  zh-Hans: "（必填）"
+  mn-MN: "(Заавал)"
+  uz-Latn: "(Majburiy)"
+  my-MM: "(လိုအပ်သည်)"
+  desc: "create / category / caption"
+  platforms: [web, android]
+
+club__create__category__label:
+  ko-KR: "분과:"
+  en-US: "Division:"
+  ja-JP: "部門："
+  zh-Hans: "部门："
+  mn-MN: "Хэлтэс:"
+  uz-Latn: "Bo'lim:"
+  my-MM: "ဌာနခွဲ:"
+  desc: "create / category / label"
+  platforms: [web, android]
+
+club__create__category__placeholder:
+  ko-KR: "분과 선택"
+  en-US: "Division Selection"
+  ja-JP: "部門選択"
+  zh-Hans: "部门选择"
+  mn-MN: "Хэлтсийн сонголт"
+  uz-Latn: "Bo'limni tanlash"
+  my-MM: "ဌာနခွဲ ရွေးချယ်ခြင်း"
+  desc: "create / category / placeholder"
+  platforms: [android]
+
+club__create__category__format:
+  ko-KR: "{division} 분과"
+  en-US: "{division} division"
+  ja-JP: "{division}分"
+  zh-Hans: "{division} 部门"
+  mn-MN: "{division} хэлтэс"
+  uz-Latn: "{division} bo'limi"
+  my-MM: "{division} ဌာနခွဲ"
+  params: { division: string }
+  desc: "create / category / format"
+  platforms: [web, android]
+
+club__create__google_form__label:
+  ko-KR: "구글폼:"
+  en-US: "Google Forms:"
+  ja-JP: "Googleフォーム："
+  zh-Hans: "Google 表单："
+  mn-MN: "Google Маягтууд:"
+  uz-Latn: "Google Forms:"
+  my-MM: "Google Form များ-"
+  desc: "create / google_form / label"
+  platforms: [web, android]
+
+club__create__google_form__placeholder:
+  ko-KR: "구글폼 링크를 입력해주세요.(선택)"
+  en-US: "Please enter the Google Form link. (Optional)"
+  ja-JP: "Googleフォームのリンクを入力してください。（オプション）"
+  zh-Hans: "请输入 Google 表单链接。（可选）"
+  mn-MN: "Google маягтын холбоосыг оруулна уу. (Заавал биш)"
+  uz-Latn: "Iltimos, Google Form havolasini kiriting. (Ixtiyoriy)"
+  my-MM: "Google Form လင့်ခ်ကို ရိုက်ထည့်ပါ။ (ရွေးချယ်နိုင်သည်)"
+  desc: "create / google_form / placeholder"
+  platforms: [web, android]
+
+club__create__instagram__label:
+  ko-KR: "인스타:"
+  en-US: "Instagram:"
+  ja-JP: "インスタ："
+  zh-Hans: "Instagram："
+  mn-MN: "Инстаграм:"
+  uz-Latn: "Instagram:"
+  my-MM: "အင်စတာဂရမ်:"
+  desc: "create / instagram / label"
+  platforms: [web, android]
+
+club__create__instagram__placeholder:
+  ko-KR: "인스타 아이디를 입력해주세요.(선택)"
+  en-US: "Please enter your Instagram ID. (Optional)"
+  ja-JP: "インスタIDを入力してください。（オプション）"
+  zh-Hans: "请输入您的 Instagram ID。（可选）"
+  mn-MN: "Инстаграм хаягаа оруулна уу. (Заавал биш)"
+  uz-Latn: "Iltimos, Instagram identifikatoringizni kiriting. (Ixtiyoriy)"
+  my-MM: "ကျေးဇူးပြု၍ သင့် Instagram ID ကို ရိုက်ထည့်ပါ။ (ရွေးချယ်နိုင်သည်)"
+  desc: "create / instagram / placeholder"
+  platforms: [web, android]
+
+club__create__introduction__label:
+  ko-KR: "동아리 소개"
+  en-US: "Club Introduction"
+  ja-JP: "サークル紹介"
+  zh-Hans: "俱乐部介绍"
+  mn-MN: "Клубын танилцуулга"
+  uz-Latn: "Klub haqida"
+  my-MM: "ကလပ်မိတ်ဆက်"
+  desc: "create / introduction / label"
+  platforms: [android]
+
+club__create__introduction__placeholder:
+  ko-KR: "동아리 소개를 입력해주세요.(선택)"
+  en-US: "Please enter a club introduction. (Optional)"
+  ja-JP: "サークル紹介を入力してください。（オプション）"
+  zh-Hans: "请填写俱乐部介绍。（可选）"
+  mn-MN: "Клубын танилцуулга оруулна уу. (Заавал биш)"
+  uz-Latn: "Iltimos, klub haqida ma'lumot kiriting. (Ixtiyoriy)"
+  my-MM: "ကလပ်မိတ်ဆက်စကားတစ်ခု ရိုက်ထည့်ပါ။ (ရွေးချယ်နိုင်သည်)"
+  desc: "create / introduction / placeholder"
+  platforms: [web, android]
+
+club__create__like__label:
+  ko-KR: "좋아요 표시하기"
+  en-US: "Like"
+  ja-JP: "いいねする"
+  zh-Hans: "点赞"
+  mn-MN: "Таалагдсан"
+  uz-Latn: "Yoqdi"
+  my-MM: "ကြိုက်တယ်"
+  desc: "create / like / label"
+  platforms: [web, android]
+
+club__create__location__label:
+  ko-KR: "동아리 방 위치:"
+  en-US: "Club room location:"
+  ja-JP: "サークルルームの場所："
+  zh-Hans: "俱乐部房间位置："
+  mn-MN: "Клубын өрөөний байршил:"
+  uz-Latn: "Klub xonasining joylashuvi:"
+  my-MM: "ကလပ်အခန်းတည်နေရာ-"
+  desc: "create / location / label"
+  platforms: [web, android]
+
+club__create__location__placeholder:
+  ko-KR: "동아리 방 위치를 입력해주세요.(필수)"
+  en-US: "Please enter the club room location. (Required)"
+  ja-JP: "サークルルームの場所を入力してください。（必須）"
+  zh-Hans: "请输入俱乐部房间位置。（必填）"
+  mn-MN: "Клубын өрөөний байршлыг оруулна уу. (Заавал бөглөнө үү)"
+  uz-Latn: "Iltimos, klub xonasining joylashuvini kiriting. (Majburiy)"
+  my-MM: "ကလပ်အခန်းတည်နေရာကို ရိုက်ထည့်ပါ။ (လိုအပ်သည်)"
+  desc: "create / location / placeholder"
+  platforms: [web, android]
+
+club__create__logo__description:
+  ko-KR: "클릭하여 사진을\n 업로드해주세요."
+  en-US: "Please click to upload a photo."
+  ja-JP: "クリックして写真を\n アップロードしてください。"
+  zh-Hans: "请点击上传照片。"
+  mn-MN: "Зураг байршуулахын тулд дарна уу."
+  uz-Latn: "Rasm yuklash uchun bosing."
+  my-MM: "ဓာတ်ပုံတစ်ပုံ အပ်လုဒ်လုပ်ရန် နှိပ်ပါ။"
+  desc: "create / logo / description"
+  platforms: [web, android]
+
+club__create__logo__caption:
+  ko-KR: "1:1 비율로 업로드 해주세요"
+  en-US: "Please upload at a 1:1 ratio."
+  ja-JP: "1:1の割合でアップロードしてください"
+  zh-Hans: "请以 1:1 的比例上传。"
+  mn-MN: "1:1 харьцаатай байршуулна уу."
+  uz-Latn: "Iltimos, 1:1 nisbatda yuklang."
+  my-MM: "၁:၁ အချိုးဖြင့် အပ်လုဒ်လုပ်ပါ။"
+  desc: "create / logo / caption"
+  platforms: [web, android]
+
+club__create__category_academic__label:
+  ko-KR: "학술 분과"
+  en-US: "Academic Division"
+  ja-JP: "学術部門"
+  zh-Hans: "学术部门"
+  mn-MN: "Эрдмийн хэлтэс"
+  uz-Latn: "Akademik bo'lim"
+  my-MM: "ပညာရေးဌာနခွဲ"
+  desc: "create / category_academic / label"
+  platforms: [web]
+
+club__create__category_sports__label:
+  ko-KR: "운동 분과"
+  en-US: "Sports Division"
+  ja-JP: "運動部門"
+  zh-Hans: "体育部门"
+  mn-MN: "Спортын хэлтэс"
+  uz-Latn: "Sport bo'limi"
+  my-MM: "အားကစားဌာနခွဲ"
+  desc: "create / category_sports / label"
+  platforms: [web]
+
+club__create__category_hobby__label:
+  ko-KR: "취미 분과"
+  en-US: "Hobby Division"
+  ja-JP: "趣味部門"
+  zh-Hans: "兴趣部门"
+  mn-MN: "Хобби хэлтэс"
+  uz-Latn: "Xobbi bo'limi"
+  my-MM: "ဝါသနာဌာနခွဲ"
+  desc: "create / category_hobby / label"
+  platforms: [web]
+
+club__create__category_religion__label:
+  ko-KR: "종교 분과"
+  en-US: "Religious Division"
+  ja-JP: "宗教部門"
+  zh-Hans: "宗教部门"
+  mn-MN: "Шашны хэлтэс"
+  uz-Latn: "Diniy bo'lim"
+  my-MM: "ဘာသာရေးဌာနခွဲ"
+  desc: "create / category_religion / label"
+  platforms: [web]
+
+club__create__category_performance__label:
+  ko-KR: "공연 분과"
+  en-US: "Performance Division"
+  ja-JP: "公演部門"
+  zh-Hans: "演出部门"
+  mn-MN: "Тоглолтын хэлтэс"
+  uz-Latn: "Sahna san'ati bo'limi"
+  my-MM: "ဖျော်ဖြေရေးဌာနခွဲ"
+  desc: "create / category_performance / label"
+  platforms: [web]
+
+club__create__cancel__label:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "create / cancel / label"
+  platforms: [web]
+
+club__create__club_introduction__label:
+  ko-KR: "동아리 소개:"
+  en-US: "Club Introduction:"
+  ja-JP: "サークルについて："
+  zh-Hans: "俱乐部介绍："
+  mn-MN: "Клубын танилцуулга:"
+  uz-Latn: "Klub haqida:"
+  my-MM: "ကလပ်မိတ်ဆက်"
+  desc: "create / club_introduction / label"
+  platforms: [web]
+
+club__create__image_upload_guide__label:
+  ko-KR: "클릭하여 사진을\n 업로드해주세요."
+  en-US: "Please click to upload a photo."
+  ja-JP: "クリックして写真を\n アップロードしてください。"
+  zh-Hans: "请点击上传照片。"
+  mn-MN: "Зураг байршуулахын тулд дарна уу."
+  uz-Latn: "Rasm yuklash uchun bosing."
+  my-MM: "ဓာတ်ပုံတစ်ပုံ အပ်လုဒ်လုပ်ရန် နှိပ်ပါ။"
+  desc: "create / image_upload_guide / label"
+  platforms: [web]
+
+club__create__create_request__button:
+  ko-KR: "생성 요청"
+  en-US: "Creation request"
+  ja-JP: "作成リクエスト"
+  zh-Hans: "创建请求"
+  mn-MN: "Үүсгэх хүсэлт"
+  uz-Latn: "Yaratish so'rovi"
+  my-MM: "ဖန်တီးရန် တောင်းဆိုချက်"
+  desc: "create / create_request / button"
+  platforms: [web]
+
+club__create__name_location_image_required__error:
+  ko-KR: "동아리명, 위치, 이미지는 필수 입력 사항입니다."
+  en-US: "Club name, location, and image are required fields."
+  ja-JP: "サークル名、場所、画像は必須入力です。"
+  zh-Hans: "俱乐部名称、地点和图片为必填项。"
+  mn-MN: "Клубын нэр, байршил, зураг заавал бөглөх талбарууд."
+  uz-Latn: "Klub nomi, joylashuvi va rasmi to'ldirilishi shart."
+  my-MM: "ကလပ်အမည်၊ တည်နေရာနှင့် ရုပ်ပုံတို့ကို ဖြည့်စွက်ရန် လိုအပ်ပါသည်။"
+  desc: "create / name_location_image_required / error"
+  platforms: [web]
+
+club__create__https_auto_included__error:
+  ko-KR: "https://는 자동으로 포함되어 있습니다."
+  en-US: "Https:// is automatically included."
+  ja-JP: "「https://」は自動的に含まれています。"
+  zh-Hans: "系统会自动包含“https://”。"
+  mn-MN: "https:// автоматаар нэмэгдэнэ."
+  uz-Latn: "https:// avtomatik ravishda qo'shiladi."
+  my-MM: "https:// ကို အလိုအလျောက် ထည့်သွင်းထားသည်။"
+  desc: "create / https_auto_included / error"
+  platforms: [web]
+
+club__create__club_image_preview__content_description:
+  ko-KR: "동아리 이미지 미리보기"
+  en-US: "Club Image Preview"
+  ja-JP: "サークル画像のプレビュー"
+  zh-Hans: "俱乐部图片预览"
+  mn-MN: "Клубын зургийн урьдчилсан тойм"
+  uz-Latn: "Klub rasmini oldindan ko'rish"
+  my-MM: "ကလပ်ပုံရိပ် အစမ်းကြည့်ရှုခြင်း"
+  desc: "create / club_image_preview / content_description"
+  platforms: [web]
+
+club__create__upload_club_image__content_description:
+  ko-KR: "동아리 이미지 업로드"
+  en-US: "Upload club image"
+  ja-JP: "サークル画像をアップロード"
+  zh-Hans: "上传俱乐部图片"
+  mn-MN: "Клубын зургийг байршуулах"
+  uz-Latn: "Klub rasmini yuklash"
+  my-MM: "ကလပ်ပုံကို အပ်လုဒ်လုပ်ပါ"
+  desc: "create / upload_club_image / content_description"
+  platforms: [web]
+
+club__create__name__label:
+  ko-KR: "동아리명"
+  en-US: "Club name"
+  ja-JP: "サークル名"
+  zh-Hans: "俱乐部名称"
+  mn-MN: "Клубын нэр"
+  uz-Latn: "Klub nomi"
+  my-MM: "ကလပ်အမည်"
+  desc: "create / name / label"
+  platforms: [web, android]
+
+club__create__name__placeholder:
+  ko-KR: "동아리명을 입력해주세요.(필수)"
+  en-US: "Please enter the club name. (Required)"
+  ja-JP: "サークル名を入力してください。（必須）"
+  zh-Hans: "请输入俱乐部名称。（必填）"
+  mn-MN: "Клубын нэрийг оруулна уу. (Заавал бөглөнө үү)"
+  uz-Latn: "Iltimos, klub nomini kiriting. (Majburiy)"
+  my-MM: "ကလပ်အမည်ကို ရိုက်ထည့်ပါ။ (လိုအပ်သည်)"
+  desc: "create / name / placeholder"
+  platforms: [web, android]
+
+club__create__open_chat__label:
+  ko-KR: "오픈채팅:"
+  en-US: "Open Chat:"
+  ja-JP: "オープンチャット："
+  zh-Hans: "开放聊天："
+  mn-MN: "Нээлттэй чат:"
+  uz-Latn: "Ochiq chat:"
+  my-MM: "ပွင့်လင်းချတ်-"
+  desc: "create / open_chat / label"
+  platforms: [web, android]
+
+club__create__open_chat__placeholder:
+  ko-KR: "오픈채팅 링크를 입력해주세요.(선택)"
+  en-US: "Please enter the Open Chat link. (Optional)"
+  ja-JP: "オープンチャットリンクを入力してください。（オプション）"
+  zh-Hans: "请输入“开放聊天”链接。（可选）"
+  mn-MN: "Нээлттэй чат холбоосыг оруулна уу. (Заавал биш)"
+  uz-Latn: "Iltimos, \"Ochiq chat\" havolasini kiriting. (Ixtiyoriy)"
+  my-MM: "Open Chat လင့်ခ်ကို ရိုက်ထည့်ပါ။ (ရွေးချယ်နိုင်သည်)"
+  desc: "create / open_chat / placeholder"
+  platforms: [android]
+
+club__create__edit__label:
+  ko-KR: "수정"
+  en-US: "Edit"
+  ja-JP: "編集"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "create / edit / label"
+  platforms: [web]
+
+club__create__category_pc__label:
+  ko-KR: "분과"
+  en-US: "Division"
+  ja-JP: "部門"
+  zh-Hans: "部门"
+  mn-MN: "Хэлтэс"
+  uz-Latn: "Divizion"
+  my-MM: "ဌာနခွဲ"
+  desc: "create / category_pc / label"
+  platforms: [web]
+
+club__create__change_image__label:
+  ko-KR: "이미지 변경"
+  en-US: "Change image"
+  ja-JP: "画像の変更"
+  zh-Hans: "更换图片"
+  mn-MN: "Зургийг өөрчлөх"
+  uz-Latn: "Rasmni o'zgartirish"
+  my-MM: "ရုပ်ပုံပြောင်းပါ"
+  desc: "create / change_image / label"
+  platforms: [web]
+
+club__create__click_or__label:
+  ko-KR: "클릭하거나"
+  en-US: "Click or"
+  ja-JP: "クリックまたは"
+  zh-Hans: "点击或"
+  mn-MN: "Дарах эсвэл"
+  uz-Latn: "Bosing yoki"
+  my-MM: "ကလစ်နှိပ်ပါ သို့မဟုတ်"
+  desc: "create / click_or / label"
+  platforms: [web]
+
+club__create__drag_photo__label:
+  ko-KR: "사진을 드래그해"
+  en-US: "Drag the photo"
+  ja-JP: "写真をドラッグして"
+  zh-Hans: "拖动照片"
+  mn-MN: "Зургийг чирнэ үү"
+  uz-Latn: "Suratni sudrab torting"
+  my-MM: "ဓာတ်ပုံကို ဆွဲယူပါ"
+  desc: "create / drag_photo / label"
+  platforms: [web]
+
+club__create__please_upload__label:
+  ko-KR: "업로드해주세요"
+  en-US: "Please upload it."
+  ja-JP: "アップロードしてください"
+  zh-Hans: "请上传。"
+  mn-MN: "Үүнийг байршуулна уу."
+  uz-Latn: "Iltimos, uni yuklang."
+  my-MM: "ကျေးဇူးပြု၍ အပ်လုဒ်လုပ်ပါ။"
+  desc: "create / please_upload / label"
+  platforms: [web]
+
+club__create__hide_likes__label:
+  ko-KR: "좋아요 숨기기"
+  en-US: "Hide Likes"
+  ja-JP: "いいねを非表示"
+  zh-Hans: "隐藏点赞"
+  mn-MN: "Таалагдсаныг нуух"
+  uz-Latn: "Yoqtirishlarni yashirish"
+  my-MM: "လိုက်ခ်များကို ဝှက်ပါ"
+  desc: "create / hide_likes / label"
+  platforms: [web]
+
+club__create__enter_instagram_id__placeholder:
+  ko-KR: "인스타 아이디를 입력해주세요(선택)"
+  en-US: "Please enter your Instagram ID (optional)"
+  ja-JP: "インスタIDを入力してください（選択）"
+  zh-Hans: "请输入您的 Instagram ID（可选）"
+  mn-MN: "Инстаграм хаягаа оруулна уу (заавал биш)"
+  uz-Latn: "Iltimos, Instagram identifikatoringizni kiriting (ixtiyoriy)"
+  my-MM: "သင့်ရဲ့ Instagram ID ကို ထည့်သွင်းပါ (ရွေးချယ်နိုင်သည်)"
+  desc: "create / enter_instagram_id / placeholder"
+  platforms: [web]
+
+club__create__required_fields_missing__error:
+  ko-KR: "동아리명, 위치, 대표자 연락처, 이미지는 필수 입력 사항입니다."
+  en-US: "Club name, location, representative's contact information, and image are required fields."
+  ja-JP: "サークル名、場所、代表者の連絡先、画像は必須入力です。"
+  zh-Hans: "俱乐部名称、地点、代表联系方式和照片为必填项。"
+  mn-MN: "Клубын нэр, байршил, төлөөлөгчийн холбоо барих мэдээлэл, зураг заавал бөглөх талбарууд юм."
+  uz-Latn: "Klub nomi, joylashuvi, vakilning aloqa ma'lumotlari va rasmi to'ldirilishi shart maydonlardir."
+  my-MM: "ကလပ်အမည်၊ တည်နေရာ၊ ကိုယ်စားလှယ်၏ ဆက်သွယ်ရန်အချက်အလက်နှင့် ရုပ်ပုံတို့သည် မဖြစ်မနေ ဖြည့်ရမည့်နေရာများ ဖြစ်သည်။"
+  desc: "create / required_fields_missing / error"
+  platforms: [web]
+
+club__create__permission_dialog__title:
+  ko-KR: "권한 요청"
+  en-US: "Permission request"
+  ja-JP: "権限要求"
+  zh-Hans: "权限请求"
+  mn-MN: "Зөвшөөрлийн хүсэлт"
+  uz-Latn: "Ruxsat so'rovi"
+  my-MM: "ခွင့်ပြုချက်တောင်းခံခြင်း"
+  desc: "create / permission_dialog / title"
+  platforms: [web, android]
+
+club__create__permission_dialog__description:
+  ko-KR: "동아리 공식 연락망을 통해 확인 후 승인처리됩니다."
+  en-US: "Approval will be processed after verification through the club's official contact network."
+  ja-JP: "サークル公式連絡網を通じて確認後承認処理されます。"
+  zh-Hans: "将通过俱乐部官方联系网络核实后予以批准。"
+  mn-MN: "Клубын албан ёсны холбоо барих сүлжээгээр баталгаажуулсны дараа зөвшөөрлийг боловсруулна."
+  uz-Latn: "Tasdiqlash klubning rasmiy aloqa tarmog'i orqali tekshirilgandan so'ng amalga oshiriladi."
+  my-MM: "ကလပ်၏တရားဝင်ဆက်သွယ်ရေးကွန်ရက်မှတစ်ဆင့် အတည်ပြုပြီးနောက် ခွင့်ပြုချက်ကို ဆောင်ရွက်ပေးပါမည်။"
+  desc: "create / permission_dialog / description"
+  platforms: [android]
+
+club__create__permission_dialog__placeholder:
+  ko-KR: "해당 동아리에서 수행하고 있는 역할을 입력해주세요."
+  en-US: "Please enter the role you are performing in the club."
+  ja-JP: "そのサークルで実行している役割を入力してください。"
+  zh-Hans: "请填写您在俱乐部中担任的角色。"
+  mn-MN: "Клубт гүйцэтгэж буй үүргээ оруулна уу."
+  uz-Latn: "Iltimos, klubda bajaradigan rolingizni kiriting."
+  my-MM: "ကလပ်မှာ သင်လုပ်ဆောင်နေတဲ့ အခန်းကဏ္ဍကို ရေးသွင်းပါ။"
+  desc: "create / permission_dialog / placeholder"
+  platforms: [web, android]
+
+club__create__phone__label:
+  ko-KR: "전화번호:"
+  en-US: "Phone number:"
+  ja-JP: "電話番号："
+  zh-Hans: "电话号码："
+  mn-MN: "Утасны дугаар:"
+  uz-Latn: "Telefon raqami:"
+  my-MM: "ဖုန်းနံပါတ်:"
+  desc: "create / phone / label"
+  platforms: [web, android]
+
+club__create__phone__placeholder:
+  ko-KR: "대표자 전화번호를 입력해주세요.(필수)"
+  en-US: "Please enter the representative's phone number. (Required)"
+  ja-JP: "代表者の電話番号を入力してください。（必須）"
+  zh-Hans: "请输入代表人的电话号码。（必填）"
+  mn-MN: "Төлөөлөгч хүний утасны дугаарыг оруулна уу. (Заавал бөглөнө үү)"
+  uz-Latn: "Iltimos, vakilning telefon raqamini kiriting. (Majburiy)"
+  my-MM: "ကိုယ်စားလှယ်၏ ဖုန်းနံပါတ်ကို ရိုက်ထည့်ပါ။ (လိုအပ်သည်)"
+  desc: "create / phone / placeholder"
+  platforms: [web, android]
+
+club__create__request__button:
+  ko-KR: "생성 요청"
+  en-US: "Creation request"
+  ja-JP: "作成リクエスト"
+  zh-Hans: "创建请求"
+  mn-MN: "Үүсгэх хүсэлт"
+  uz-Latn: "Yaratish so'rovi"
+  my-MM: "ဖန်တီးရန် တောင်းဆိုချက်"
+  desc: "create / request / button"
+  platforms: [web, android]
+
+club__create__request__error:
+  ko-KR: "동아리 생성에 실패했습니다."
+  en-US: "Failed to create club."
+  ja-JP: "サークルの作成に失敗しました。"
+  zh-Hans: "创建俱乐部失败。"
+  mn-MN: "Клуб үүсгэж чадсангүй."
+  uz-Latn: "Klub yaratib bo'lmadi."
+  my-MM: "ကလပ်တစ်ခု ဖန်တီး၍မရပါ။"
+  desc: "create / request / error"
+  platforms: [android]
+
+club__create__request_dialog__title:
+  ko-KR: "생산 요청"
+  en-US: "Creation request"
+  ja-JP: "作成リクエスト"
+  zh-Hans: "创建请求"
+  mn-MN: "Үүсгэх хүсэлт"
+  uz-Latn: "Yaratish so'rovi"
+  my-MM: "ဖန်တီးရန် တောင်းဆိုချက်"
+  desc: "create / request_dialog / title"
+  platforms: [android]
+
+club__create__request_dialog__description:
+  ko-KR: "작성한 정보로 생성 하시겠습니까?"
+  en-US: "Would you like to create it using the information you entered?"
+  ja-JP: "作成した情報で作成しますか？"
+  zh-Hans: "您想使用您输入的信息创建它吗？"
+  mn-MN: "Та оруулсан мэдээллээ ашиглан үүнийг үүсгэхийг хүсэж байна уу?"
+  uz-Latn: "Uni kiritgan ma'lumotlaringizdan foydalanib yaratmoqchimisiz?"
+  my-MM: "သင်ထည့်သွင်းထားသော အချက်အလက်ကို အသုံးပြု၍ ၎င်းကို ဖန်တီးလိုပါသလား။"
+  desc: "create / request_dialog / description"
+  platforms: [web, android]
+
+club__create__request_dialog_summary__description:
+  ko-KR: "동아리명: {clubName}\n 분과: {division}\n 동아리 방 위치: {location}"
+  en-US: "Club Name: {clubName}\n\nDivision: {division}\n\nClub Room Location: {location}"
+  ja-JP: "サークル名：{clubName}\n 部門: {division}\n サークルルームの場所：{location}"
+  zh-Hans: "俱乐部名称：{clubName}\n\n组别：{division}\n\n俱乐部房间位置：{location}"
+  mn-MN: "Клубын нэр: {clubName}\n\nХэлтэс: {division}\n\nКлубын өрөөний байршил: {location}"
+  uz-Latn: "Klub nomi: {clubName}\n\nBo'lim: {division}\n\nKlub xonasi joylashuvi: {location}"
+  my-MM: "ကလပ်အမည်: {clubName}\n\nဌာနခွဲ: {division}\n\nကလပ်အခန်းတည်နေရာ: {location}"
+  params: { clubName: string, division: string, location: string }
+  desc: "create / request_dialog_summary / description"
+  platforms: [android]
+
+club__detail__add_qna__button:
+  ko-KR: "Q&A 추가"
+  en-US: "Add Q&A"
+  ja-JP: "Q&Aを追加"
+  zh-Hans: "添加问答"
+  mn-MN: "Асуулт, хариулт нэмэх"
+  uz-Latn: "Savol-javob qo'shish"
+  my-MM: "မေးခွန်းများနှင့် အဖြေများ ထည့်ပါ"
+  desc: "detail / add_qna / button"
+  platforms: [web, android]
+
+club__detail__add_qna_dialog__description:
+  ko-KR: "질문을 등록하면 동아리 관리자가 확인 후 답변드립니다."
+  en-US: "If you submit a question, the club administrator will review it and provide a response."
+  ja-JP: "質問を登録すると、サークル管理者が確認後に返信します。"
+  zh-Hans: "如果您提交问题，俱乐部管理员将审核并作出答复。"
+  mn-MN: "Хэрэв та асуулт илгээвэл клубын админ үүнийг хянаж үзээд хариу өгөх болно."
+  uz-Latn: "Agar siz savol yuborsangiz, klub ma'muri uni ko'rib chiqadi va javob beradi."
+  my-MM: "မေးခွန်းတစ်ခု တင်သွင်းပါက ကလပ်စီမံခန့်ခွဲသူက ပြန်လည်သုံးသပ်ပြီး အဖြေပေးပါမည်။"
+  desc: "detail / add_qna_dialog / description"
+  platforms: [web, android]
+
+club__detail__add_qna_dialog__placeholder:
+  ko-KR: "질문을 입력해주세요."
+  en-US: "Please enter your question."
+  ja-JP: "質問を入力してください。"
+  zh-Hans: "请输入您的问题。"
+  mn-MN: "Асуултаа оруулна уу."
+  uz-Latn: "Iltimos, savolingizni kiriting."
+  my-MM: "သင့်မေးခွန်းကို ရိုက်ထည့်ပါ။"
+  desc: "detail / add_qna_dialog / placeholder"
+  platforms: [web, android]
+
+club__detail__already_liked__error:
+  ko-KR: "이미 좋아요 상태입니다."
+  en-US: "You have already liked this."
+  ja-JP: "すでに「いいね」しています。"
+  zh-Hans: "您已经点过赞了。"
+  mn-MN: "Та аль хэдийн таалагдсан гэж тэмдэглэсэн байна."
+  uz-Latn: "Siz allaqachon yoqtirgansiz."
+  my-MM: "ကြိုက်နှစ်သက်ပြီးသား ဖြစ်ပါသည်။"
+  desc: "detail / already_liked / error"
+  platforms: [android]
+
+club__detail__already_manager__error:
+  ko-KR: "이미 관리자 입니다."
+  en-US: "Already an administrator."
+  ja-JP: "すでに管理者です。"
+  zh-Hans: "已经是管理员。"
+  mn-MN: "Аль хэдийн администратор байна."
+  uz-Latn: "Allaqachon administrator."
+  my-MM: "အုပ်ချုပ်ရေးမှူး ဖြစ်ပြီးသားပါ။"
+  desc: "detail / already_manager / error"
+  platforms: [android]
+
+club__detail__already_not_liked__error:
+  ko-KR: "이미 좋아요 상태가 아닙니다."
+  en-US: "You have not liked this."
+  ja-JP: "「いいね」していない状態です。"
+  zh-Hans: "您尚未点赞。"
+  mn-MN: "Та таалагдсан гэж тэмдэглээгүй байна."
+  uz-Latn: "Siz hali yoqtirmagansiz."
+  my-MM: "ကြိုက်နှစ်သက်ထားခြင်း မရှိပါ။"
+  desc: "detail / already_not_liked / error"
+  platforms: [android]
+
+club__detail__no_status__label:
+  ko-KR: "상태 없음"
+  en-US: "No status"
+  ja-JP: "ステータスなし"
+  zh-Hans: "无状态"
+  mn-MN: "Статусгүй"
+  uz-Latn: "Holat yo'q"
+  my-MM: "အဆင့်အတန်းမရှိပါ"
+  desc: "detail / no_status / label"
+  platforms: [web]
+
+club__detail__progress_date_range__label:
+  ko-KR: "진행 날짜 : {startDate} ~ {endDate}"
+  en-US: "Event date : {startDate} ~ {endDate}"
+  ja-JP: "開催日：{startDate}~{endDate}"
+  zh-Hans: "举办日期：{startDate} ~ {endDate}"
+  mn-MN: "Явцын огноо: {startDate} ~ {endDate}"
+  uz-Latn: "Jarayon sanasi: {startDate} ~ {endDate}"
+  my-MM: "တိုးတက်မှုရက်စွဲ : {startDate} ~ {endDate}"
+  params: { startDate: string, endDate: string }
+  desc: "detail / progress_date_range / label"
+  platforms: [web]
+
+club__detail__event_introduction__label:
+  ko-KR: "행사 소개 : {description}"
+  en-US: "Event Introduction : {description}"
+  ja-JP: "イベント紹介: {description}"
+  zh-Hans: "活动介绍：{description}"
+  mn-MN: "Арга хэмжээний танилцуулга : {description}"
+  uz-Latn: "Tadbirga kirish: {description}"
+  my-MM: "ပွဲမိတ်ဆက် : {description}"
+  params: { description: string }
+  desc: "detail / event_introduction / label"
+  platforms: [web]
+
+club__detail__date_time__label:
+  ko-KR: "{year}년 {month}월 {day}일 {hour}시 {minute}분"
+  en-US: "{month}/{day}/{year} {hour}:{minute}"
+  ja-JP: "{year}年{month}月{day}日{hour}時{minute}分"
+  zh-Hans: "{year}年{month}月{day}日{hour}时{minute}分"
+  mn-MN: "{year} оны {month} сарын {day}, {hour}:{minute}"
+  uz-Latn: "{year}-yil {day}.{month} {hour}:{minute}"
+  my-MM: "{year} ခုနှစ် {month} လ {day} ရက် {hour}:{minute}"
+  params: { year: int, month: int, day: int, hour: int, minute: int }
+  desc: "detail / date_time / label"
+  platforms: [web]
+
+club__detail__until_date__label:
+  ko-KR: "{date} 까지"
+  en-US: "Until {date}"
+  ja-JP: "{date}まで"
+  zh-Hans: "截至{date}"
+  mn-MN: "{date} хүртэл"
+  uz-Latn: "{date} gacha"
+  my-MM: "{date} အထိ"
+  params: { date: string }
+  desc: "detail / until_date / label"
+  platforms: [web]
+
+club__detail__event_name__label:
+  ko-KR: "행사 이름: {eventName}"
+  en-US: "Event Name: {eventName}"
+  ja-JP: "イベント名：{eventName}"
+  zh-Hans: "活动名称：{eventName}"
+  mn-MN: "Арга хэмжээний нэр: {eventName}"
+  uz-Latn: "Tadbir nomi: {eventName}"
+  my-MM: "ပွဲအမည်: {eventName}"
+  params: { eventName: string }
+  desc: "detail / event_name / label"
+  platforms: [web]
+
+club__detail__delete_event__button:
+  ko-KR: "행사 삭제"
+  en-US: "Delete event"
+  ja-JP: "イベントを削除"
+  zh-Hans: "删除活动"
+  mn-MN: "Арга хэмжээг устгах"
+  uz-Latn: "Tadbirni o'chirish"
+  my-MM: "ပွဲကို ဖျက်ပါ"
+  desc: "detail / delete_event / button"
+  platforms: [web]
+
+club__detail__previous_image__content_description:
+  ko-KR: "이전 이미지"
+  en-US: "Previous image"
+  ja-JP: "前の画像"
+  zh-Hans: "上一张图片"
+  mn-MN: "Өмнөх зураг"
+  uz-Latn: "Oldingi rasm"
+  my-MM: "ယခင်ပုံ"
+  desc: "detail / previous_image / content_description"
+  platforms: [web]
+
+club__detail__next_image__content_description:
+  ko-KR: "다음 이미지"
+  en-US: "Next image"
+  ja-JP: "次の画像"
+  zh-Hans: "下一张图片"
+  mn-MN: "Дараагийн зураг"
+  uz-Latn: "Keyingi rasm"
+  my-MM: "နောက်ပုံ"
+  desc: "detail / next_image / content_description"
+  platforms: [web]
+
+club__detail__club_event_list__label:
+  ko-KR: "등록된 행사가 없습니다."
+  en-US: "There are no registered events."
+  ja-JP: "登録されたイベントはありません。"
+  zh-Hans: "暂无已注册的活动。"
+  mn-MN: "Бүртгэгдсэн арга хэмжээ байхгүй байна."
+  uz-Latn: "Ro'yxatdan o'tgan tadbirlar yo'q."
+  my-MM: "မှတ်ပုံတင်ထားသော ပွဲများ မရှိပါ။"
+  desc: "detail / club_event_list / label"
+  platforms: [web]
+
+club__detail__club_image__error:
+  ko-KR: "이미지를 불러올 수 없습니다."
+  en-US: "Unable to load image."
+  ja-JP: "画像を読み込めません。"
+  zh-Hans: "图片加载失败。"
+  mn-MN: "Зургийг ачаалах боломжгүй байна."
+  uz-Latn: "Rasmni yuklab bo'lmadi."
+  my-MM: "ပုံကို တင်၍မရပါ။"
+  desc: "detail / club_image / error"
+  platforms: [android]
+
+club__detail__club_not_found__error:
+  ko-KR: "동아리가 존재하지 않습니다."
+  en-US: "There are no clubs."
+  ja-JP: "サークルは存在しません。"
+  zh-Hans: "这里没有俱乐部。"
+  mn-MN: "Клубууд байхгүй."
+  uz-Latn: "Klublar yo'q."
+  my-MM: "ကလပ်တွေ မရှိပါဘူး။"
+  desc: "detail / club_not_found / error"
+  platforms: [android]
+
+club__detail__club_notification_modal__title:
+  ko-KR: "{alarmType} 알림 기능을 사용하기"
+  en-US: "To use {alarmType} notifications"
+  ja-JP: "{alarmType}通知機能を使用する"
+  zh-Hans: "要使用{alarmType}通知功能"
+  mn-MN: "{alarmType} мэдэгдлийн функцийг ашиглахын тулд"
+  uz-Latn: "{alarmType} bildirishnoma funksiyasidan foydalanish uchun"
+  my-MM: "{alarmType} အသိပေးချက်ကို အသုံးပြုရန်"
+  params: { alarmType: string }
+  desc: "detail / club_notification_modal / title"
+  platforms: [web]
+
+club__detail__club_notification_modal__description:
+  ko-KR: "동아리 {alarmType} 알림 기능은 로그인이 필요한 서비스입니다."
+  en-US: "The club {alarmType} notification feature is a service that requires a login."
+  ja-JP: "サークル{alarmType}通知機能は、ログインが必要なサービスです。"
+  zh-Hans: "俱乐部{alarmType}通知功能是一项需要登录的服务。"
+  mn-MN: "Клуб {alarmType} мэдэгдлийн функц нь нэвтрэх шаардлагатай үйлчилгээ юм."
+  uz-Latn: "Club {alarmType} bildirishnoma funksiyasi - bu tizimga kirishni talab qiladigan xizmat."
+  my-MM: "ကလပ် {alarmType} အသိပေးချက်အင်္ဂါရပ်သည် အကောင့်ဝင်ရန် လိုအပ်သော ဝန်ဆောင်မှုတစ်ခုဖြစ်သည်။"
+  params: { alarmType: string }
+  desc: "detail / club_notification_modal / description"
+  platforms: [web]
+
+club__detail__club_notification_modal__label:
+  ko-KR: "{alarmType} 알림을 {action}"
+  en-US: "{alarmType} Notifications {action}"
+  ja-JP: "{alarmType}通知を{action}"
+  zh-Hans: "{alarmType} 通知 {action}"
+  mn-MN: "{alarmType} Мэдэгдэл {action}"
+  uz-Latn: "{alarmType} Bildirishnomalar {action}"
+  my-MM: "{alarmType} အသိပေးချက်များ {action}"
+  params: { alarmType: string, action: string }
+  desc: "detail / club_notification_modal / label"
+  platforms: [web]
+
+club__detail__club_qna_card__toast:
+  ko-KR: "내용을 입력해주세요"
+  en-US: "Please enter the content."
+  ja-JP: "内容を入力してください"
+  zh-Hans: "请输入内容。"
+  mn-MN: "Агуулгыг оруулна уу."
+  uz-Latn: "Iltimos, kontentni kiriting."
+  my-MM: "အကြောင်းအရာကို ရိုက်ထည့်ပါ။"
+  desc: "detail / club_qna_card / toast"
+  platforms: [web]
+
+club__detail__recruitment_closed__label:
+  ko-KR: "모집이 마감되었어요."
+  en-US: "Recruitment is closed."
+  ja-JP: "募集が終了しました。"
+  zh-Hans: "招募已结束。"
+  mn-MN: "Элсэлт хаагдсан."
+  uz-Latn: "A'zo qabul qilish yopildi."
+  my-MM: "ခေါ်ယူမှုပိတ်ပါပြီ။"
+  desc: "detail / recruitment_closed / label"
+  platforms: [web]
+
+club__detail__period_range__label:
+  ko-KR: "{startDate} 부터 {endDate} 까지"
+  en-US: "From {startDate} to {endDate}"
+  ja-JP: "{startDate}から{endDate}まで"
+  zh-Hans: "从{startDate}到{endDate}"
+  mn-MN: "{startDate}-ээс {endDate} хүртэл"
+  uz-Latn: "{startDate} dan {endDate} gacha"
+  my-MM: "{startDate} မှ {endDate} အထိ"
+  params: { startDate: string, endDate: string }
+  desc: "detail / period_range / label"
+  platforms: [web]
+
+club__detail__recruitment_image__content_description:
+  ko-KR: "모집 이미지"
+  en-US: "Recruitment Image"
+  ja-JP: "募集画像"
+  zh-Hans: "招募图片"
+  mn-MN: "Элсэлтийн зураг"
+  uz-Latn: "A'zo qabul qilish tasviri"
+  my-MM: "ခေါ်ယူမှုပုံရိပ်"
+  desc: "detail / recruitment_image / content_description"
+  platforms: [web]
+
+club__detail__create_qna_modal__label:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "detail / create_qna_modal / label"
+  platforms: [web]
+
+club__detail__create_qna_modal__button:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "detail / create_qna_modal / button"
+  platforms: [web]
+
+club__detail__delete_permission_denied__error:
+  ko-KR: "삭제 권한이 없습니다."
+  en-US: "You do not have permission to delete."
+  ja-JP: "削除権限がありません。"
+  zh-Hans: "您没有删除权限。"
+  mn-MN: "Танд устгах зөвшөөрөл байхгүй."
+  uz-Latn: "Sizda o'chirishga ruxsat yo'q."
+  my-MM: "သင်ဖျက်ခွင့်မရှိပါ။"
+  desc: "detail / delete_permission_denied / error"
+  platforms: [android]
+
+club__detail__delete_qna_dialog__title:
+  ko-KR: "댓글 삭제"
+  en-US: "Delete comment"
+  ja-JP: "コメントを削除"
+  zh-Hans: "删除评论"
+  mn-MN: "Сэтгэгдэл устгах"
+  uz-Latn: "Izohni o'chirish"
+  my-MM: "မှတ်ချက်ကို ဖျက်ပါ"
+  desc: "detail / delete_qna_dialog / title"
+  platforms: [web, android]
+
+club__detail__delete_qna_dialog__subtitle:
+  ko-KR: "댓글을 삭제하시겠습니까?"
+  en-US: "Would you like to delete the comment?"
+  ja-JP: "コメントを削除してもよろしいですか？"
+  zh-Hans: "您想删除这条评论吗？"
+  mn-MN: "Та сэтгэгдлийг устгахыг хүсэж байна уу?"
+  uz-Latn: "Izohni o'chirib tashlamoqchimisiz?"
+  my-MM: "မှတ်ချက်ကို ဖျက်ချင်ပါသလား။"
+  desc: "detail / delete_qna_dialog / subtitle"
+  platforms: [web, android]
+
+club__detail__delete_qna_dialog__description:
+  ko-KR: "해당 댓글은 삭제되며 되돌릴 수 없습니다. \n 정말 삭제하시겠습니까?"
+  en-US: "This comment will be deleted and cannot be restored.\n\nAre you sure you want to delete it?"
+  ja-JP: "そのコメントは削除され、元に戻すことはできません。 \n 本当に削除しますか？"
+  zh-Hans: "这条评论将被删除且无法恢复。\n\n您确定要删除它吗？"
+  mn-MN: "Энэ сэтгэгдэл устах бөгөөд сэргээх боломжгүй.\n\nТа үүнийг устгахдаа итгэлтэй байна уу?"
+  uz-Latn: "Bu izoh o'chiriladi va uni qayta tiklab bo'lmaydi.\n\nHaqiqatan ham uni o'chirmoqchimisiz?"
+  my-MM: "ဤမှတ်ချက်ကို ဖျက်ပစ်မည်ဖြစ်ပြီး ပြန်လည်ရယူ၍မရပါ။\n\nဖျက်ပစ်လိုသည်မှာ သေချာပါသလား။"
+  desc: "detail / delete_qna_dialog / description"
+  platforms: [web, android]
+
+club__detail__delete_qna_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "detail / delete_qna_dialog / positive"
+  platforms: [web, android]
+
+club__detail__edit_intro__button:
+  ko-KR: "상세 소개 수정하기"
+  en-US: "Edit detailed introduction"
+  ja-JP: "詳細紹介を編集する"
+  zh-Hans: "编辑详细介绍"
+  mn-MN: "Дэлгэрэнгүй танилцуулгыг засварлах"
+  uz-Latn: "Batafsil kirishni tahrirlash"
+  my-MM: "အသေးစိတ်မိတ်ဆက်စကားများကို တည်းဖြတ်ပါ"
+  desc: "detail / edit_intro / button"
+  platforms: [web, android]
+
+club__detail__empowerment__button:
+  ko-KR: "권한 위임"
+  en-US: "Delegation of Authority"
+  ja-JP: "権限委任"
+  zh-Hans: "授权委托"
+  mn-MN: "Эрх мэдлийг шилжүүлэх"
+  uz-Latn: "Vakolatni topshirish"
+  my-MM: "အာဏာပိုင်လွှဲအပ်ခြင်း"
+  desc: "detail / empowerment / button"
+  platforms: [web, android]
+
+club__detail__empowerment_dialog__title:
+  ko-KR: "권한 위임"
+  en-US: "Delegation of Authority"
+  ja-JP: "権限委任"
+  zh-Hans: "授权委托"
+  mn-MN: "Эрх мэдлийг шилжүүлэх"
+  uz-Latn: "Vakolatni topshirish"
+  my-MM: "အာဏာပိုင်လွှဲအပ်ခြင်း"
+  desc: "detail / empowerment_dialog / title"
+  platforms: [web, android]
+
+club__detail__empowerment_dialog_club_name__label:
+  ko-KR: "동아리명:"
+  en-US: "Club Name:"
+  ja-JP: "サークル名："
+  zh-Hans: "俱乐部名称："
+  mn-MN: "Клубын нэр:"
+  uz-Latn: "Klub nomi:"
+  my-MM: "ကလပ်အမည်:"
+  desc: "detail / empowerment_dialog_club_name / label"
+  platforms: [web, android]
+
+club__detail__empowerment_dialog_input__placeholder:
+  ko-KR: "아이디를 입력해주세요."
+  en-US: "Please enter your ID."
+  ja-JP: "IDを入力してください。"
+  zh-Hans: "请输入您的账号ID。"
+  mn-MN: "ID-гаа оруулна уу."
+  uz-Latn: "ID raqamingizni kiriting."
+  my-MM: "သင့် ID ကို ရိုက်ထည့်ပါ။"
+  desc: "detail / empowerment_dialog_input / placeholder"
+  platforms: [web, android]
+
+club__detail__empowerment_dialog_new_id__label:
+  ko-KR: "향후 권한자 아이디"
+  en-US: "Future authorized user ID"
+  ja-JP: "今後の権限者ID"
+  zh-Hans: "后续权限者 ID"
+  mn-MN: "Эрх хүлээн авах хэрэглэгчийн ID"
+  uz-Latn: "Vakolat oladigan foydalanuvchi ID"
+  my-MM: "အခွင့်အာဏာလွှဲပြောင်းခံရမည့် အသုံးပြုသူ ID"
+  desc: "detail / empowerment_dialog_new_id / label"
+  platforms: [android]
+
+club__detail__empowerment_dialog_old_id__label:
+  ko-KR: "현 권한자 아이디:"
+  en-US: "Current Authority ID:"
+  ja-JP: "現在の権限者ID："
+  zh-Hans: "当前授权 ID："
+  mn-MN: "Одоогийн эрх эзэмшигчийн ID:"
+  uz-Latn: "Joriy vakolat egasi ID:"
+  my-MM: "လက်ရှိအခွင့်အာဏာရှိသူ ID:"
+  desc: "detail / empowerment_dialog_old_id / label"
+  platforms: [web, android]
+
+club__detail__empowerment_snackbar__description:
+  ko-KR: "권한 위임이 완료되었습니다.\n 본 시간부로 동아리에 관한 모든 권한이 해제됩니다."
+  en-US: "The delegation of authority has been completed.\n\nAs of this time, all authority regarding the club is revoked."
+  ja-JP: "権限委任が完了しました。\n この時間でサークルに関するすべての権限が解除されます。"
+  zh-Hans: "授权已完成。\n\n自即日起，所有与俱乐部相关的权限均被解除。"
+  mn-MN: "Эрх мэдлийг шилжүүлэх ажил дууссан.\n\nЭнэ үеэс эхлэн клубтэй холбоотой бүх эрх мэдлийг хүчингүй болгосон."
+  uz-Latn: "Vakolatlarni topshirish tugallandi.\n\nShu vaqtdan boshlab klubga tegishli barcha vakolatlar bekor qilindi."
+  my-MM: "အခွင့်အာဏာလွှဲအပ်ခြင်း ပြီးစီးပါပြီ။\n\nယခုအချိန်အထိ ကလပ်နှင့်ပတ်သက်သည့် အခွင့်အာဏာအားလုံးကို ရုပ်သိမ်းလိုက်ပါပြီ။"
+  desc: "detail / empowerment_snackbar / description"
+  platforms: [android]
+
+club__detail__event_create__button:
+  ko-KR: "행사 생성하기"
+  en-US: "Create an event"
+  ja-JP: "イベントを作成する"
+  zh-Hans: "创建活动"
+  mn-MN: "Арга хэмжээ үүсгэх"
+  uz-Latn: "Tadbir yarating"
+  my-MM: "ပွဲတစ်ခု ဖန်တီးပါ"
+  desc: "detail / event_create / button"
+  platforms: [web, android]
+
+club__detail__event_delete__error:
+  ko-KR: "행사가 삭제되지 않았습니다."
+  en-US: "The event was not deleted."
+  ja-JP: "イベントは削除されませんでした。"
+  zh-Hans: "该活动未被删除。"
+  mn-MN: "Энэ арга хэмжээг устгаагүй."
+  uz-Latn: "Tadbir o'chirilmadi."
+  my-MM: "ပွဲကို ဖျက်မထားပါ။"
+  desc: "detail / event_delete / error"
+  platforms: [android]
+
+club__detail__event_delete_dialog__description:
+  ko-KR: "행사를 삭제하시겠어요?\n 행사가 삭제되며 되돌릴 수 없어요."
+  en-US: "Would you like to delete the event?\n\nThe event will be deleted and cannot be undone."
+  ja-JP: "イベントを削除してもよろしいですか？\n イベントは削除され、元に戻せません。"
+  zh-Hans: "您要删除此活动吗？\n\n活动将被删除，且无法撤销。"
+  mn-MN: "Та арга хэмжээг устгахыг хүсэж байна уу?\n\nАрга хэмжээг устгах бөгөөд буцаах боломжгүй."
+  uz-Latn: "Tadbirni o'chirmoqchimisiz?\n\nTadbir o'chiriladi va uni qaytarib bo'lmaydi."
+  my-MM: "ပွဲကို ဖျက်ချင်ပါသလား။\n\nပွဲကို ဖျက်ပစ်မည်ဖြစ်ပြီး ပြန်လည်ပြင်ဆင်၍မရပါ။"
+  desc: "detail / event_delete_dialog / description"
+  platforms: [web, android]
+
+club__detail__event_delete_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "detail / event_delete_dialog / positive"
+  platforms: [web, android]
+
+club__detail__event_delete_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "detail / event_delete_dialog / negative"
+  platforms: [web, android]
+
+club__detail__event_info_content__label:
+  ko-KR: "상세 내용 : {content}"
+  en-US: "Details : {content}"
+  ja-JP: "詳細：{content}"
+  zh-Hans: "详情：{content}"
+  mn-MN: "Дэлгэрэнгүй мэдээлэл: {content}"
+  uz-Latn: "Tafsilotlar: {content}"
+  my-MM: "အသေးစိတ်အချက်အလက်များ : {content}"
+  params: { content: string }
+  desc: "detail / event_info_content / label"
+  platforms: [android]
+
+club__detail__event_info_delete__button:
+  ko-KR: "행사 생성하기"
+  en-US: "Create an event"
+  ja-JP: "イベントを作成する"
+  zh-Hans: "创建活动"
+  mn-MN: "Арга хэмжээ үүсгэх"
+  uz-Latn: "Tadbir yarating"
+  my-MM: "ပွဲတစ်ခု ဖန်တီးပါ"
+  desc: "detail / event_info_delete / button"
+  platforms: [android]
+
+club__detail__event_info_introduce__label:
+  ko-KR: "행사 내용 : {content}"
+  en-US: "Event Details: {content}"
+  ja-JP: "イベント内容：{content}"
+  zh-Hans: "活动详情：{content}"
+  mn-MN: "Арга хэмжээний дэлгэрэнгүй мэдээлэл: {content}"
+  uz-Latn: "Tadbir tafsilotlari: {content}"
+  my-MM: "ပွဲအသေးစိတ်အချက်အလက်များ- {content}"
+  params: { content: string }
+  desc: "detail / event_info_introduce / label"
+  platforms: [android]
+
+club__detail__event_info_period__format:
+  ko-KR: "{startDate} 부터 {endDate} 까지"
+  en-US: "From {startDate} to {endDate}"
+  ja-JP: "{startDate}から{endDate}まで"
+  zh-Hans: "从{startDate}到{endDate}"
+  mn-MN: "{startDate}-ээс {endDate} хүртэл"
+  uz-Latn: "{startDate} dan {endDate} gacha"
+  my-MM: "{startDate} မှ {endDate} အထိ"
+  params: { startDate: string, endDate: string }
+  desc: "detail / event_info_period / format"
+  platforms: [web, android]
+
+club__detail__event_intro__label:
+  ko-KR: "행사 소개:"
+  en-US: "Event Introduction:"
+  ja-JP: "イベント紹介："
+  zh-Hans: "活动介绍："
+  mn-MN: "Арга хэмжээний танилцуулга:"
+  uz-Latn: "Tadbirga kirish:"
+  my-MM: "ပွဲမိတ်ဆက်:"
+  desc: "detail / event_intro / label"
+  platforms: [android]
+
+club__detail__event_menu_delete__button:
+  ko-KR: "행사 삭제"
+  en-US: "Delete event"
+  ja-JP: "イベントを削除"
+  zh-Hans: "删除活动"
+  mn-MN: "Арга хэмжээг устгах"
+  uz-Latn: "Tadbirni o'chirish"
+  my-MM: "ပွဲကို ဖျက်ပါ"
+  desc: "detail / event_menu_delete / button"
+  platforms: [web, android]
+
+club__detail__event_menu_modify__button:
+  ko-KR: "행사 수정"
+  en-US: "Edit event"
+  ja-JP: "イベントの編集"
+  zh-Hans: "活动编辑"
+  mn-MN: "Арга хэмжээний засвар"
+  uz-Latn: "Tadbirni tahrirlash"
+  my-MM: "ပွဲ တည်းဖြတ်ခြင်း"
+  desc: "detail / event_menu_modify / button"
+  platforms: [web, android]
+
+club__detail__event_menu_notification__button:
+  ko-KR: "행사 알림"
+  en-US: "Event Notice"
+  ja-JP: "イベント通知"
+  zh-Hans: "活动通知"
+  mn-MN: "Арга хэмжээний мэдэгдэл"
+  uz-Latn: "Tadbir haqida bildirishnoma"
+  my-MM: "ပွဲအခမ်းအနား အသိပေးချက်"
+  desc: "detail / event_menu_notification / button"
+  platforms: [android]
+
+club__detail__event_status_ended__label:
+  ko-KR: "종료된 행사"
+  en-US: "Ended event"
+  ja-JP: "終了したイベント"
+  zh-Hans: "活动结束"
+  mn-MN: "Дууссан арга хэмжээ"
+  uz-Latn: "Tugagan tadbir"
+  my-MM: "ပြီးဆုံးသွားသောပွဲ"
+  desc: "detail / event_status_ended / label"
+  platforms: [web, android]
+
+club__detail__event_status_ongoing__label:
+  ko-KR: "행사 진행 중"
+  en-US: "Event in progress"
+  ja-JP: "イベント開催中"
+  zh-Hans: "活动进行中"
+  mn-MN: "Арга хэмжээ үргэлжилж байна"
+  uz-Latn: "Tadbir davom etmoqda"
+  my-MM: "ပွဲကျင်းပဆဲ"
+  desc: "detail / event_status_ongoing / label"
+  platforms: [web, android]
+
+club__detail__event_status_soon__label:
+  ko-KR: "곧 행사 진행"
+  en-US: "Event to be held soon"
+  ja-JP: "まもなく開催"
+  zh-Hans: "活动即将举行"
+  mn-MN: "Удахгүй болох арга хэмжээ"
+  uz-Latn: "Tez orada bo'lib o'tadigan tadbir"
+  my-MM: "မကြာမီကျင်းပမည့်ပွဲ"
+  desc: "detail / event_status_soon / label"
+  platforms: [web, android]
+
+club__detail__event_status_unknown__label:
+  ko-KR: "알 수 없음"
+  en-US: "Unknown"
+  ja-JP: "不明"
+  zh-Hans: "未知"
+  mn-MN: "Үл мэдэгдэх"
+  uz-Latn: "Noma'lum"
+  my-MM: "မသိရ"
+  desc: "detail / event_status_unknown / label"
+  platforms: [android]
+
+club__detail__event_status_upcoming__label:
+  ko-KR: "행사 예정"
+  en-US: "Upcoming event"
+  ja-JP: "イベント予定"
+  zh-Hans: "即将举行的活动"
+  mn-MN: "Удахгүй болох арга хэмжээ"
+  uz-Latn: "Kutilayotgan tadbir"
+  my-MM: "ကျင်းပမည့်ပွဲ"
+  desc: "detail / event_status_upcoming / label"
+  platforms: [web, android]
+
+club__detail__event_subscribe_dialog__description:
+  ko-KR: "행사 알림을 받으시겠습니까?"
+  en-US: "Would you like to receive event notifications?"
+  ja-JP: "イベント通知を受け取りますか？"
+  zh-Hans: "您是否愿意接收活动通知？"
+  mn-MN: "Та арга хэмжээний мэдэгдлийг хүлээн авахыг хүсэж байна уу?"
+  uz-Latn: "Tadbir haqida bildirishnomalarni olishni xohlaysizmi?"
+  my-MM: "ပွဲအကြောင်းကြားချက်များကို လက်ခံရယူလိုပါသလား။"
+  desc: "detail / event_subscribe_dialog / description"
+  platforms: [android]
+
+club__detail__event_unsubscribe_dialog__description:
+  ko-KR: "행사 알림을 취소하시겠습니까?"
+  en-US: "Would you like to cancel the event notification?"
+  ja-JP: "イベント通知をキャンセルしますか？"
+  zh-Hans: "您想取消活动通知吗？"
+  mn-MN: "Та арга хэмжээний мэдэгдлийг цуцлахыг хүсэж байна уу?"
+  uz-Latn: "Tadbir bildirishnomasini bekor qilmoqchimisiz?"
+  my-MM: "ပွဲအကြောင်းကြားချက်ကို ပယ်ဖျက်လိုပါသလား။"
+  desc: "detail / event_unsubscribe_dialog / description"
+  platforms: [android]
+
+club__detail__events__empty:
+  ko-KR: "해당되는 행사가 없어요."
+  en-US: "There are no applicable events."
+  ja-JP: "該当するイベントはありません。"
+  zh-Hans: "没有适用的活动。"
+  mn-MN: "Холбогдох арга хэмжээ байхгүй байна."
+  uz-Latn: "Tegishli tadbirlar yo'q."
+  my-MM: "သက်ဆိုင်သောပွဲများ မရှိပါ။"
+  desc: "detail / events / empty"
+  platforms: [android]
+
+club__detail__events_load__error:
+  ko-KR: "행사를 불러오지 못했습니다."
+  en-US: "Failed to load the event."
+  ja-JP: "イベントを読み込めませんでした。"
+  zh-Hans: "活动加载失败。"
+  mn-MN: "Арга хэмжээг ачаалж чадсангүй."
+  uz-Latn: "Tadbirni yuklab bo'lmadi."
+  my-MM: "ပွဲကို တင်၍မရပါ။"
+  desc: "detail / events_load / error"
+  platforms: [android]
+
+club__detail__events_sort_ended__option:
+  ko-KR: "종료 행사"
+  en-US: "Ended event"
+  ja-JP: "終了イベント"
+  zh-Hans: "已结束活动"
+  mn-MN: "Дууссан арга хэмжээ"
+  uz-Latn: "Tugagan tadbir"
+  my-MM: "ပြီးဆုံးသွားသောပွဲ"
+  desc: "detail / events_sort_ended / option"
+  platforms: [web, android]
+
+club__detail__events_sort_ongoing__option:
+  ko-KR: "행사 진행중"
+  en-US: "Event in progress"
+  ja-JP: "イベント開催中"
+  zh-Hans: "活动进行中"
+  mn-MN: "Арга хэмжээ үргэлжилж байна"
+  uz-Latn: "Tadbir davom etmoqda"
+  my-MM: "ပွဲကျင်းပဆဲ"
+  desc: "detail / events_sort_ongoing / option"
+  platforms: [android]
+
+club__detail__events_sort_recent__option:
+  ko-KR: "최신 등록순"
+  en-US: "By newest"
+  ja-JP: "最新登録順"
+  zh-Hans: "最新"
+  mn-MN: "Хамгийн шинээр"
+  uz-Latn: "Eng yangilari"
+  my-MM: "အသစ်ဆုံးအလိုက်"
+  desc: "detail / events_sort_recent / option"
+  platforms: [web, android]
+
+club__detail__events_sort_upcoming__option:
+  ko-KR: "행사 예정"
+  en-US: "Upcoming event"
+  ja-JP: "イベント予定"
+  zh-Hans: "即将举行的活动"
+  mn-MN: "Удахгүй болох арга хэмжээ"
+  uz-Latn: "Kutilayotgan tadbir"
+  my-MM: "ကျင်းပမည့်ပွဲ"
+  desc: "detail / events_sort_upcoming / option"
+  platforms: [android]
+
+club__detail__fix__button:
+  ko-KR: "수정하기"
+  en-US: "Edit"
+  ja-JP: "編集する"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "detail / fix / button"
+  platforms: [web, android]
+
+club__detail__hot_club_intro__title:
+  ko-KR: "🎉{month}월 {week}째주 인기 동아리 🎉"
+  en-US: "🎉Popular clubs: month {month}, week {week} 🎉"
+  ja-JP: "🎉{month}月{week}週目の人気サークル 🎉"
+  zh-Hans: "🎉{month}月第{week}周热门俱乐部 🎉"
+  mn-MN: "🎉{month} сарын {week}-р долоо хоногийн алдартай клуб 🎉"
+  uz-Latn: "🎉{month}-oyning {week}-haftasidagi mashhur klub 🎉"
+  my-MM: "🎉{month} လ {week} ပတ်မြောက် လူကြိုက်များသော ကလပ် 🎉"
+  params: { month: int, week: int }
+  desc: "detail / hot_club_intro / title"
+  platforms: [android]
+
+club__detail__use_like_feature__title:
+  ko-KR: "좋아요 기능을 사용하기"
+  en-US: "To use the like feature"
+  ja-JP: "いいね機能を使う"
+  zh-Hans: "使用点赞功能"
+  mn-MN: "Таалагдсан функцийг ашиглахын тулд"
+  uz-Latn: "Yoqtirish funksiyasidan foydalanish uchun"
+  my-MM: "လိုက်ခ်လုပ်ဆောင်ချက်ကိုသုံးဖို့"
+  desc: "detail / use_like_feature / title"
+  platforms: [web]
+
+club__detail__no_club_image__description:
+  ko-KR: "동아리 이미지가 없습니다."
+  en-US: "There is no club image."
+  ja-JP: "サークルの画像はありません。"
+  zh-Hans: "没有俱乐部图片。"
+  mn-MN: "Клубын зураг байхгүй."
+  uz-Latn: "Klub rasmi yo'q."
+  my-MM: "ကလပ်ပုံရိပ် မရှိပါဘူး။"
+  desc: "detail / no_club_image / description"
+  platforms: [web]
+
+club__detail__like_requires_login__description:
+  ko-KR: "동아리 좋아요 기능은 로그인이 필요한 서비스입니다."
+  en-US: "Liking a club requires you to log in."
+  ja-JP: "サークルいいね機能はログインが必要なサービスです。"
+  zh-Hans: "俱乐部点赞功能需要登录。"
+  mn-MN: "Клубт таалагдсан тэмдэглэхэд нэвтрэх шаардлагатай."
+  uz-Latn: "Klubni yoqtirish uchun tizimga kirish kerak."
+  my-MM: "ကလပ်ကို ကြိုက်နှစ်သက်ရန် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "detail / like_requires_login / description"
+  platforms: [web]
+
+club__detail__edit_introduction__label:
+  ko-KR: "상세소개 수정하기"
+  en-US: "Edit Details"
+  ja-JP: "詳細を編集する"
+  zh-Hans: "编辑详情"
+  mn-MN: "Дэлгэрэнгүй мэдээллийг засварлах"
+  uz-Latn: "Tafsilotlarni tahrirlash"
+  my-MM: "အသေးစိတ်အချက်အလက်များကို တည်းဖြတ်ပါ"
+  desc: "detail / edit_introduction / label"
+  platforms: [web]
+
+club__detail__delete_recruitment__label:
+  ko-KR: "모집 공고 삭제하기"
+  en-US: "Delete recruitment notice"
+  ja-JP: "募集通知を削除する"
+  zh-Hans: "删除招募公告"
+  mn-MN: "Элсэлтийн мэдэгдлийг устгах"
+  uz-Latn: "A'zo qabul qilish to'g'risidagi bildirishnomani o'chirish"
+  my-MM: "ခေါ်ယူမှုအကြောင်းကြားစာကို ဖျက်ပါ"
+  desc: "detail / delete_recruitment / label"
+  platforms: [web]
+
+club__detail__edit_recruitment__label:
+  ko-KR: "모집 공고 수정하기"
+  en-US: "Edit Recruitment Notice"
+  ja-JP: "募集通知を編集する"
+  zh-Hans: "编辑招募公告"
+  mn-MN: "Элсэлтийн мэдэгдлийг засварлах"
+  uz-Latn: "A'zo qabul qilish to'g'risidagi bildirishnomani tahrirlash"
+  my-MM: "ခေါ်ယူမှုအကြောင်းကြားစာ တည်းဖြတ်ရန်"
+  desc: "detail / edit_recruitment / label"
+  platforms: [web]
+
+club__detail__delete_event__label:
+  ko-KR: "행사 삭제하기"
+  en-US: "Delete event"
+  ja-JP: "イベントを削除する"
+  zh-Hans: "删除活动"
+  mn-MN: "Арга хэмжээг устгах"
+  uz-Latn: "Tadbirni o'chirish"
+  my-MM: "ပွဲကို ဖျက်ပါ"
+  desc: "detail / delete_event / label"
+  platforms: [web]
+
+club__detail__edit_event__label:
+  ko-KR: "행사 수정하기"
+  en-US: "Edit Event"
+  ja-JP: "イベントを編集する"
+  zh-Hans: "编辑活动"
+  mn-MN: "Арга хэмжээг засварлах"
+  uz-Latn: "Tadbirni tahrirlash"
+  my-MM: "ပွဲကို တည်းဖြတ်ပါ"
+  desc: "detail / edit_event / label"
+  platforms: [web]
+
+club__detail__edit_detail_introduction__label:
+  ko-KR: "상세 소개 수정하기"
+  en-US: "Edit detailed introduction"
+  ja-JP: "詳細紹介を編集する"
+  zh-Hans: "编辑详细介绍"
+  mn-MN: "Дэлгэрэнгүй танилцуулгыг засварлах"
+  uz-Latn: "Batafsil kirishni tahrirlash"
+  my-MM: "အသေးစိတ်မိတ်ဆက်စကားများကို တည်းဖြတ်ပါ"
+  desc: "detail / edit_detail_introduction / label"
+  platforms: [web]
+
+club__detail__popular_club_streak__label:
+  ko-KR: "🎉 {weeks}주 연속 인기 동아리 🎉"
+  en-US: "🎉 Popular Club for {weeks} weeks in a row 🎉"
+  ja-JP: "🎉{weeks}週連続人気サークル🎉"
+  zh-Hans: "🎉 连续{weeks}周人气俱乐部 🎉"
+  mn-MN: "🎉 {weeks} долоо хоног дараалан алдартай клуб 🎉"
+  uz-Latn: "🎉 Ketma-ket {weeks} hafta davomida mashhur klub 🎉"
+  my-MM: "🎉 {weeks} ပတ်ဆက်တိုက် ရေပန်းစားတဲ့ ကလပ် 🎉"
+  params: { weeks: int }
+  desc: "detail / popular_club_streak / label"
+  platforms: [web]
+
+club__detail__popular_club_of_week__label:
+  ko-KR: "🎉 {month}월 {week}째주 인기 동아리 🎉"
+  en-US: "🎉 Popular clubs: month {month}, week {week} 🎉"
+  ja-JP: "🎉 {month}月{week}週目の人気サークル 🎉"
+  zh-Hans: "🎉 {month}月第{week}周热门俱乐部 🎉"
+  mn-MN: "🎉 {month} сарын {week}-р долоо хоногийн алдартай клуб 🎉"
+  uz-Latn: "🎉 {month}-oyning {week}-haftasidagi mashhur klub 🎉"
+  my-MM: "🎉 {month} လ {week} ပတ်မြောက် လူကြိုက်များသော ကလပ် 🎉"
+  params: { month: int, week: int }
+  desc: "detail / popular_club_of_week / label"
+  platforms: [web]
+
+club__detail__google_form__label:
+  ko-KR: "구글폼:"
+  en-US: "Google Forms:"
+  ja-JP: "Googleフォーム："
+  zh-Hans: "Google 表单："
+  mn-MN: "Google Маягтууд:"
+  uz-Latn: "Google Forms:"
+  my-MM: "Google Form များ-"
+  desc: "detail / google_form / label"
+  platforms: [web]
+
+club__detail__open_chat__label:
+  ko-KR: "오픈채팅:"
+  en-US: "Open Chat:"
+  ja-JP: "オープンチャット："
+  zh-Hans: "开放聊天："
+  mn-MN: "Нээлттэй чат:"
+  uz-Latn: "Ochiq chat:"
+  my-MM: "ပွင့်လင်းချတ်-"
+  desc: "detail / open_chat / label"
+  platforms: [web]
+
+club__detail__recruitment_notification__label:
+  ko-KR: "모집알림:"
+  en-US: "Recruitment Notice:"
+  ja-JP: "募集通知:"
+  zh-Hans: "招募公告："
+  mn-MN: "Элсэлтийн тухай мэдэгдэл:"
+  uz-Latn: "A'zo qabul qilish to'g'risida e'lon:"
+  my-MM: "ခေါ်ယူမှု အသိပေးချက်"
+  desc: "detail / recruitment_notification / label"
+  platforms: [web]
+
+club__detail__detail_introduction__label:
+  ko-KR: "상세소개"
+  en-US: "Detailed Introduction"
+  ja-JP: "詳細紹介"
+  zh-Hans: "详细介绍"
+  mn-MN: "Дэлгэрэнгүй танилцуулга"
+  uz-Latn: "Batafsil kirish"
+  my-MM: "အသေးစိတ်မိတ်ဆက်ခြင်း"
+  desc: "detail / detail_introduction / label"
+  platforms: [web]
+
+club__detail__instagram__button:
+  ko-KR: "인스타그램"
+  en-US: "Instagram"
+  ja-JP: "Instagram"
+  zh-Hans: "Instagram"
+  mn-MN: "Инстаграм"
+  uz-Latn: "Instagram"
+  my-MM: "အင်စတာဂရမ်"
+  desc: "detail / instagram / button"
+  platforms: [web]
+
+club__detail__google_form__button:
+  ko-KR: "구글폼"
+  en-US: "Google Forms"
+  ja-JP: "Googleフォーム"
+  zh-Hans: "Google 表单"
+  mn-MN: "Google Маягтууд"
+  uz-Latn: "Google Forms"
+  my-MM: "Google Form များ"
+  desc: "detail / google_form / button"
+  platforms: [web]
+
+club__detail__open_chat__button:
+  ko-KR: "오픈채팅"
+  en-US: "Open chat"
+  ja-JP: "オープンチャット"
+  zh-Hans: "开放聊天"
+  mn-MN: "Нээлттэй чат"
+  uz-Latn: "Ochiq chat"
+  my-MM: "ပွင့်လင်းချတ်"
+  desc: "detail / open_chat / button"
+  platforms: [web]
+
+club__detail__phone_number__button:
+  ko-KR: "전화번호"
+  en-US: "Phone number"
+  ja-JP: "電話番号"
+  zh-Hans: "电话号码"
+  mn-MN: "Утасны дугаар"
+  uz-Latn: "Telefon raqami"
+  my-MM: "ဖုန်းနံပါတ်"
+  desc: "detail / phone_number / button"
+  platforms: [web]
+
+club__detail__item_copied__toast:
+  ko-KR: "{itemName}가 복사되었습니다."
+  en-US: "{itemName} has been copied."
+  ja-JP: "{itemName}がコピーされました。"
+  zh-Hans: "{itemName} 已被复制。"
+  mn-MN: "{itemName} хуулбарлагдсан."
+  uz-Latn: "{itemName} nusxa ko'chirildi."
+  my-MM: "{itemName} ကို ကူးယူပြီးပါပြီ။"
+  params: { itemName: string }
+  desc: "detail / item_copied / toast"
+  platforms: [web]
+
+club__detail__club_image__content_description:
+  ko-KR: "{clubName} 동아리 이미지"
+  en-US: "{clubName} Club Image"
+  ja-JP: "{clubName}サークル画像"
+  zh-Hans: "{clubName} 俱乐部图片"
+  mn-MN: "{clubName} Клубын зураг"
+  uz-Latn: "{clubName} Klub tasviri"
+  my-MM: "{clubName} ကလပ်ပုံရိပ်"
+  params: { clubName: string }
+  desc: "detail / club_image / content_description"
+  platforms: [web]
+
+club__detail__copy_paste__content_description:
+  ko-KR: "복사붙여넣기 버튼"
+  en-US: "Copy and paste button"
+  ja-JP: "コピー貼り付けボタン"
+  zh-Hans: "复制粘贴按钮"
+  mn-MN: "Хуулбарлах болон буулгах товчлуур"
+  uz-Latn: "Nusxalash va joylashtirish tugmasi"
+  my-MM: "ကူးယူပြီး ကူးထည့်ရန် ခလုတ်"
+  desc: "detail / copy_paste / content_description"
+  platforms: [web]
+
+club__detail__subscribe_recruitment_notification__content_description:
+  ko-KR: "모집 알림 구독 버튼"
+  en-US: "Recruitment Notification Subscribe Button"
+  ja-JP: "募集通知購読ボタン"
+  zh-Hans: "招募通知订阅按钮"
+  mn-MN: "Элсэлтийн мэдэгдлийн захиалах товчлуур"
+  uz-Latn: "A'zo qabul qilish to'g'risida bildirishnomaga obuna bo'lish tugmasi"
+  my-MM: "ခေါ်ယူမှုအကြောင်းကြားစာ စာရင်းသွင်းရန်ခလုတ်"
+  desc: "detail / subscribe_recruitment_notification / content_description"
+  platforms: [web]
+
+club__detail__scroll_to_top__content_description:
+  ko-KR: "스크롤 위로 버튼"
+  en-US: "Scroll up button"
+  ja-JP: "スクロールアップボタン"
+  zh-Hans: "向上滚动按钮"
+  mn-MN: "Дээш гүйлгэх товчлуур"
+  uz-Latn: "Yuqoriga aylantirish tugmasi"
+  my-MM: "အပေါ်သို့ လှိမ့်ရန် ခလုတ်"
+  desc: "detail / scroll_to_top / content_description"
+  platforms: [web]
+
+club__detail__incorrect_link__error:
+  ko-KR: "올바른 링크 형식이 아닙니다."
+  en-US: "This is not a valid link format."
+  ja-JP: "正しいリンク形式ではありません。"
+  zh-Hans: "这不是有效的链接格式。"
+  mn-MN: "Энэ нь холбоосны хүчинтэй формат биш байна."
+  uz-Latn: "Bu yaroqli havola formati emas."
+  my-MM: "ဒါက တရားဝင်လင့်ခ်ဖော်မတ် မဟုတ်ပါဘူး။"
+  desc: "detail / incorrect_link / error"
+  platforms: [android]
+
+club__detail__intro__empty:
+  ko-KR: "동아리의 상세 소개가 아직 작성되지 않았어요"
+  en-US: "The detailed introduction to the club has not been written yet."
+  ja-JP: "サークルの詳細紹介はまだ書かれていません"
+  zh-Hans: "俱乐部的详细介绍尚未撰写完成。"
+  mn-MN: "Клубын дэлгэрэнгүй танилцуулгыг хараахан бичээгүй байна."
+  uz-Latn: "Klub haqida batafsil ma'lumot hali yozilmagan."
+  my-MM: "ကလပ်အကြောင်း အသေးစိတ်မိတ်ဆက်ခြင်းကို မရေးသားရသေးပါ။"
+  desc: "detail / intro / empty"
+  platforms: [android]
+
+club__detail__intro_category__label:
+  ko-KR: "분과 :"
+  en-US: "Division :"
+  ja-JP: "部門:"
+  zh-Hans: "部门："
+  mn-MN: "Хэлтэс:"
+  uz-Latn: "Bo'lim:"
+  my-MM: "ဌာနခွဲ:"
+  desc: "detail / intro_category / label"
+  platforms: [web, android]
+
+club__detail__intro_edit_snackbar__description:
+  ko-KR: "앱에서는 수정 기능이 준비 중입니다.\n 브라우저에서 계속 진행해 주세요."
+  en-US: "The editing feature is currently being prepared in the app.\n\nPlease continue in the browser."
+  ja-JP: "アプリでは編集機能が準備中です。\n ブラウザで続けてください。"
+  zh-Hans: "应用内的编辑功能正在开发中。\n\n请在浏览器中继续操作。"
+  mn-MN: "Засварлах функцийг аппликейшнд бэлтгэж байна.\n\nХөтөч дээр үргэлжлүүлнэ үү."
+  uz-Latn: "Tahrirlash funksiyasi hozirda ilovada tayyorlanmoqda.\n\nIltimos, brauzerda davom eting."
+  my-MM: "အက်ပ်တွင် တည်းဖြတ်ခြင်းလုပ်ဆောင်ချက်ကို လက်ရှိပြင်ဆင်နေပါသည်။\n\nဘရောက်ဆာတွင် ဆက်လက်လုပ်ဆောင်ပါ။"
+  desc: "detail / intro_edit_snackbar / description"
+  platforms: [android]
+
+club__detail__intro_edit_snackbar__button:
+  ko-KR: "브라우저로 연결"
+  en-US: "Connect to browser"
+  ja-JP: "ブラウザで接続"
+  zh-Hans: "连接到浏览器"
+  mn-MN: "Хөтөч рүү холбогдох"
+  uz-Latn: "Brauzerga ulaning"
+  my-MM: "ဘရောက်ဆာနှင့် ချိတ်ဆက်ပါ"
+  desc: "detail / intro_edit_snackbar / button"
+  platforms: [android]
+
+club__detail__intro_google_form__label:
+  ko-KR: "구글폼 :"
+  en-US: "Google Forms :"
+  ja-JP: "Googleフォーム："
+  zh-Hans: "Google 表单："
+  mn-MN: "Google Маягтууд:"
+  uz-Latn: "Google Forms:"
+  my-MM: "Google Form များ :"
+  desc: "detail / intro_google_form / label"
+  platforms: [web, android]
+
+club__detail__intro_instagram__label:
+  ko-KR: "인스타 :"
+  en-US: "Instagram :"
+  ja-JP: "インスタ："
+  zh-Hans: "Instagram："
+  mn-MN: "Инстаграм:"
+  uz-Latn: "Instagram:"
+  my-MM: "အင်စတာဂရမ် :"
+  desc: "detail / intro_instagram / label"
+  platforms: [web, android]
+
+club__detail__intro_introduction__label:
+  ko-KR: "동아리 소개 : {description}"
+  en-US: "Club Introduction : {description}"
+  ja-JP: "サークルについて：{description}"
+  zh-Hans: "俱乐部介绍：{description}"
+  mn-MN: "Клубын танилцуулга: {description}"
+  uz-Latn: "Klubga kirish: {description}"
+  my-MM: "ကလပ်မိတ်ဆက် : {description}"
+  params: { description: string }
+  desc: "detail / intro_introduction / label"
+  platforms: [android]
+
+club__detail__intro_location__label:
+  ko-KR: "동아리방 위치 :"
+  en-US: "Club room location :"
+  ja-JP: "サークルルームの場所："
+  zh-Hans: "俱乐部房间位置："
+  mn-MN: "Клубын өрөөний байршил:"
+  uz-Latn: "Klub xonasining joylashuvi:"
+  my-MM: "ကလပ်အခန်းတည်နေရာ:"
+  desc: "detail / intro_location / label"
+  platforms: [android]
+
+club__detail__intro_notification__label:
+  ko-KR: "모집알림"
+  en-US: "Recruitment Notice"
+  ja-JP: "募集通知"
+  zh-Hans: "招募公告"
+  mn-MN: "Элсэлт мэдэгдэл"
+  uz-Latn: "A'zo qabul qilish to'g'risida e'lon"
+  my-MM: "ခေါ်ယူမှု အသိပေးချက်"
+  desc: "detail / intro_notification / label"
+  platforms: [android]
+
+club__detail__intro_open_chat__label:
+  ko-KR: "오픈채팅 :"
+  en-US: "Open Chat :"
+  ja-JP: "オープンチャット："
+  zh-Hans: "开放聊天："
+  mn-MN: "Нээлттэй чат:"
+  uz-Latn: "Ochiq chat:"
+  my-MM: "ပွင့်လင်းချတ် :"
+  desc: "detail / intro_open_chat / label"
+  platforms: [web, android]
+
+club__detail__intro_phone_number__label:
+  ko-KR: "전화번호 :"
+  en-US: "Phone number :"
+  ja-JP: "電話番号："
+  zh-Hans: "电话号码："
+  mn-MN: "Утасны дугаар:"
+  uz-Latn: "Telefon raqami:"
+  my-MM: "ဖုန်းနံပါတ် :"
+  desc: "detail / intro_phone_number / label"
+  platforms: [web, android]
+
+club__detail__club_name__label:
+  ko-KR: "동아리명 :"
+  en-US: "Club Name :"
+  ja-JP: "サークル名："
+  zh-Hans: "俱乐部名称："
+  mn-MN: "Клубын нэр:"
+  uz-Latn: "Klub nomi:"
+  my-MM: "ကလပ်အမည် :"
+  desc: "detail / club_name / label"
+  platforms: [web]
+
+club__detail__new_manager_id__label:
+  ko-KR: "향후 권한자 아이디 :"
+  en-US: "Future Authority ID :"
+  ja-JP: "今後の権限者ID:"
+  zh-Hans: "后续权限者 ID："
+  mn-MN: "Эрх хүлээн авах ID:"
+  uz-Latn: "Vakolat oladigan ID:"
+  my-MM: "အခွင့်အာဏာလွှဲပြောင်းခံရမည့် ID :"
+  desc: "detail / new_manager_id / label"
+  platforms: [web]
+
+club__detail__modify_success__snackbar:
+  ko-KR: "동아리 정보가 수정되었습니다."
+  en-US: "Club information has been edited."
+  ja-JP: "サークル情報が編集されました。"
+  zh-Hans: "俱乐部信息已编辑。"
+  mn-MN: "Клубын мэдээллийг засварласан."
+  uz-Latn: "Klub haqidagi ma'lumotlar tahrirlandi."
+  my-MM: "ကလပ်အချက်အလက်ကို တည်းဖြတ်ပြီးပါပြီ။"
+  desc: "detail / modify_success / snackbar"
+  platforms: [web, android]
+
+club__detail__not_club_manager__error:
+  ko-KR: "동아리 관리자가 아닙니다."
+  en-US: "You are not a club administrator."
+  ja-JP: "サークルの管理者ではありません。"
+  zh-Hans: "您不是俱乐部管理员。"
+  mn-MN: "Та клубын админ биш байна."
+  uz-Latn: "Siz klub administratori emassiz."
+  my-MM: "သင်သည် ကလပ်စီမံခန့်ခွဲသူ မဟုတ်ပါ။"
+  desc: "detail / not_club_manager / error"
+  platforms: [android]
+
+club__detail__qna__empty:
+  ko-KR: "Q&A 가 존재하지 않아요."
+  en-US: "There is no Q&A."
+  ja-JP: "Q&Aが存在しません。"
+  zh-Hans: "暂无问答。"
+  mn-MN: "Асуулт, хариулт байхгүй."
+  uz-Latn: "Savol-javob yo'q."
+  my-MM: "မေး-ဖြေ မရှိပါ။"
+  desc: "detail / qna / empty"
+  platforms: [android]
+
+club__detail__qna_input__placeholder:
+  ko-KR: "답변을 입력해주세요."
+  en-US: "Please enter your answer."
+  ja-JP: "答えを入力してください。"
+  zh-Hans: "请输入您的答案。"
+  mn-MN: "Хариултаа оруулна уу."
+  uz-Latn: "Iltimos, javobingizni kiriting."
+  my-MM: "သင့်အဖြေကို ရိုက်ထည့်ပါ။"
+  desc: "detail / qna_input / placeholder"
+  platforms: [web, android]
+
+club__detail__qna_not_found__error:
+  ko-KR: "해당 Q&A를 찾을 수 없습니다."
+  en-US: "The relevant Q&A cannot be found."
+  ja-JP: "そのQ&Aが見つかりません。"
+  zh-Hans: "找不到相关的问答。"
+  mn-MN: "Холбогдох асуулт, хариултыг олж чадсангүй."
+  uz-Latn: "Tegishli savol-javob topilmadi."
+  my-MM: "သက်ဆိုင်ရာ မေး-ဖြေကို ရှာမတွေ့ပါ။"
+  desc: "detail / qna_not_found / error"
+  platforms: [android]
+
+club__detail__recruit_always__label:
+  ko-KR: "상시 모집"
+  en-US: "Always recruiting"
+  ja-JP: "常時募集"
+  zh-Hans: "常年招募"
+  mn-MN: "Байнгын элсэлт"
+  uz-Latn: "Doimiy a'zo qabul qilish"
+  my-MM: "ပုံမှန်ခေါ်ယူမှု"
+  desc: "detail / recruit_always / label"
+  platforms: [web, android]
+
+club__detail__recruit_before__label:
+  ko-KR: "모집 예정"
+  en-US: "Recruitment scheduled"
+  ja-JP: "募集予定"
+  zh-Hans: "招募计划"
+  mn-MN: "Элсэлтийн хуваарь гарсан"
+  uz-Latn: "A'zo qabul qilish rejalashtirilgan"
+  my-MM: "ခေါ်ယူရန်စီစဉ်ထားသည်"
+  desc: "detail / recruit_before / label"
+  platforms: [web, android]
+
+club__detail__recruit_closed__label:
+  ko-KR: "마감"
+  en-US: "Closed"
+  ja-JP: "締切"
+  zh-Hans: "已截止"
+  mn-MN: "Хаагдсан"
+  uz-Latn: "Yopilgan"
+  my-MM: "ပိတ်ပြီး"
+  desc: "detail / recruit_closed / label"
+  platforms: [web, android]
+
+club__detail__recruit_create__button:
+  ko-KR: "모집 생성하기"
+  en-US: "Create recruitment"
+  ja-JP: "募集を作成する"
+  zh-Hans: "创建招募"
+  mn-MN: "Элсэлт үүсгэх"
+  uz-Latn: "A'zo qabul qilishni yarating"
+  my-MM: "ခေါ်ယူမှု ဖန်တီးပါ"
+  desc: "detail / recruit_create / button"
+  platforms: [web, android]
+
+club__detail__recruit_dday__label:
+  ko-KR: "D-{days}"
+  en-US: "D-{days}"
+  ja-JP: "D-{days}"
+  zh-Hans: "D-{days}"
+  mn-MN: "D-{days}"
+  uz-Latn: "D-{days}"
+  my-MM: "D-{days}"
+  params: { days: int }
+  desc: "detail / recruit_dday / label"
+  platforms: [android]
+
+club__detail__recruit_deadline__label:
+  ko-KR: "모집 기한"
+  en-US: "Recruitment Deadline"
+  ja-JP: "募集期限"
+  zh-Hans: "招募截止日期"
+  mn-MN: "Элсэлтийн эцсийн хугацаа"
+  uz-Latn: "A'zo qabul qilishning oxirgi muddati"
+  my-MM: "ခေါ်ယူမှု နောက်ဆုံးရက်"
+  desc: "detail / recruit_deadline / label"
+  platforms: [web, android]
+
+club__detail__recruit_delete__button:
+  ko-KR: "모집 삭제"
+  en-US: "Delete recruitment"
+  ja-JP: "募集を削除"
+  zh-Hans: "删除招募信息"
+  mn-MN: "Элсэлтийг устгах"
+  uz-Latn: "A'zo qabul qilishni o'chirish"
+  my-MM: "ခေါ်ယူမှုကို ဖျက်ပါ"
+  desc: "detail / recruit_delete / button"
+  platforms: [web, android]
+
+club__detail__recruit_delete__error:
+  ko-KR: "모집이 삭제되지 않았습니다."
+  en-US: "The recruitment was not deleted."
+  ja-JP: "募集は削除されませんでした。"
+  zh-Hans: "招募信息并未删除。"
+  mn-MN: "Элсэлтийг устгаагүй."
+  uz-Latn: "A'zo qabul qilish o'chirilmadi."
+  my-MM: "ခေါ်ယူမှုကို ဖျက်ပစ်ခြင်း မပြုခဲ့ပါ။"
+  desc: "detail / recruit_delete / error"
+  platforms: [android]
+
+club__detail__recruit_delete_dialog__description:
+  ko-KR: "모집을 삭제하시겠어요?\n 모집이 삭제되며 되돌릴 수 없어요."
+  en-US: "Would you like to delete the recruitment?\n\nThe recruitment will be deleted and cannot be undone."
+  ja-JP: "募集を削除してもよろしいですか？\n 募集が削除され、元に戻せません。"
+  zh-Hans: "您想删除此招募信息吗？\n\n此招募信息将被删除，且无法撤销。"
+  mn-MN: "Та элсэлтийг устгахыг хүсэж байна уу?\n\nЭлсэлтийг устгах бөгөөд буцаах боломжгүй."
+  uz-Latn: "A'zo qabul qilishni o'chirib tashlamoqchimisiz?\n\nA'zo qabul qilish o'chiriladi va uni qaytarib bo'lmaydi."
+  my-MM: "ခေါ်ယူမှုကို ဖျက်ပစ်ချင်ပါသလား။\n\nခေါ်ယူမှုကို ဖျက်ပစ်မည်ဖြစ်ပြီး ပြန်လည်ပြင်ဆင်၍မရပါ။"
+  desc: "detail / recruit_delete_dialog / description"
+  platforms: [android]
+
+club__detail__recruit_delete_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "detail / recruit_delete_dialog / positive"
+  platforms: [android]
+
+club__detail__recruit_delete_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "detail / recruit_delete_dialog / negative"
+  platforms: [web, android]
+
+club__detail__recruit_end__description:
+  ko-KR: "모집이 마감되었어요.\n 모집알림을 켜 알림을 받아보세요."
+  en-US: "Recruitment is closed.\n\nTurn on recruitment notifications to receive alerts."
+  ja-JP: "募集が終了しました。\n 募集通知をオンにして通知を受け取ります。"
+  zh-Hans: "招募已结束。\n\n开启招募通知，即可接收提醒。"
+  mn-MN: "Элсэлт хаагдсан.\n\nМэдэгдэл хүлээн авахын тулд элсэлтийн мэдэгдлийг асаана уу."
+  uz-Latn: "A'zo qabul qilish yopildi.\n\nBildirishnomalarni olish uchun a'zo qabul qilish bildirishnomalarini yoqing."
+  my-MM: "ခေါ်ယူမှုပိတ်ပါပြီ။\n\nအကြောင်းကြားချက်များရရှိရန် ခေါ်ယူမှုအကြောင်းကြားချက်များကို ဖွင့်ပါ။"
+  desc: "detail / recruit_end / description"
+  platforms: [android]
+
+club__detail__recruit_load__error:
+  ko-KR: "모집을 불러오지 못했습니다."
+  en-US: "Failed to load recruitment."
+  ja-JP: "募集を呼び出せませんでした。"
+  zh-Hans: "招募信息加载失败。"
+  mn-MN: "Элсэлтийг ачаалж чадсангүй."
+  uz-Latn: "A'zo qabul qilish yuklanmadi."
+  my-MM: "ခေါ်ယူမှုကို တင်၍မရခဲ့ပါ။"
+  desc: "detail / recruit_load / error"
+  platforms: [android]
+
+club__detail__recruit_modify__button:
+  ko-KR: "모집 수정"
+  en-US: "Edit recruitment"
+  ja-JP: "募集編集"
+  zh-Hans: "编辑招募"
+  mn-MN: "Элсэлтийн засвар"
+  uz-Latn: "A'zo qabul qilishni tahrirlash"
+  my-MM: "ခေါ်ယူမှု တည်းဖြတ်ခြင်း"
+  desc: "detail / recruit_modify / button"
+  platforms: [web, android]
+
+club__detail__recruit_period__format:
+  ko-KR: "{startDate}. 부터 {endDate}. 까지"
+  en-US: "From {startDate}. to {endDate}."
+  ja-JP: "{startDate}.から{endDate}.まで"
+  zh-Hans: "从{startDate}.到{endDate}."
+  mn-MN: "{startDate}.-с {endDate}. хүртэл"
+  uz-Latn: "{startDate}. dan {endDate}. gacha"
+  my-MM: "{startDate}. မှ {endDate}. အထိ"
+  params: { startDate: string, endDate: string }
+  desc: "detail / recruit_period / format"
+  platforms: [android]
+
+club__detail__recruit_subscribe_dialog__description:
+  ko-KR: "모집 알림을 받으시겠습니까?"
+  en-US: "Would you like to receive recruitment notifications?"
+  ja-JP: "募集通知を受け取りますか？"
+  zh-Hans: "您是否愿意接收招募通知？"
+  mn-MN: "Та элсэлтийн мэдэгдлийг хүлээн авахыг хүсэж байна уу?"
+  uz-Latn: "A'zo qabul qilish to'g'risida bildirishnomalarni olishni xohlaysizmi?"
+  my-MM: "ခေါ်ယူမှု အကြောင်းကြားစာများ ရယူလိုပါသလား။"
+  desc: "detail / recruit_subscribe_dialog / description"
+  platforms: [android]
+
+club__detail__recruit_subscribe_dialog__positive:
+  ko-KR: "알림 받기"
+  en-US: "Get notifications"
+  ja-JP: "通知を受け取る"
+  zh-Hans: "获取通知"
+  mn-MN: "Мэдэгдэл авах"
+  uz-Latn: "Bildirishnomalarni oling"
+  my-MM: "အကြောင်းကြားချက်များ ရယူပါ"
+  desc: "detail / recruit_subscribe_dialog / positive"
+  platforms: [web, android]
+
+club__detail__recruit_subscribe_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "detail / recruit_subscribe_dialog / negative"
+  platforms: [android]
+
+club__detail__recruit_unsubscribe_dialog__description:
+  ko-KR: "모집 알림을 취소하시겠습니까?"
+  en-US: "Would you like to cancel the recruitment notification?"
+  ja-JP: "募集通知をキャンセルしますか？"
+  zh-Hans: "您想取消招募通知吗？"
+  mn-MN: "Та элсэлтийн мэдэгдлийг цуцлахыг хүсэж байна уу?"
+  uz-Latn: "A'zo qabul qilish to'g'risidagi bildirishnomani bekor qilmoqchimisiz?"
+  my-MM: "ခေါ်ယူမှုအကြောင်းကြားစာကို ပယ်ဖျက်လိုပါသလား။"
+  desc: "detail / recruit_unsubscribe_dialog / description"
+  platforms: [android]
+
+club__detail__recruit_unsubscribe_dialog__positive:
+  ko-KR: "알림 취소"
+  en-US: "Cancel notification"
+  ja-JP: "通知をキャンセル"
+  zh-Hans: "取消通知"
+  mn-MN: "Мэдэгдлийг цуцлах"
+  uz-Latn: "Bildirishnomani bekor qilish"
+  my-MM: "အကြောင်းကြားချက်ကို ပယ်ဖျက်ပါ"
+  desc: "detail / recruit_unsubscribe_dialog / positive"
+  platforms: [web, android]
+
+club__detail__recruit_unsubscribe_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "detail / recruit_unsubscribe_dialog / negative"
+  platforms: [android]
+
+club__detail__tab_event__tab:
+  ko-KR: "행사"
+  en-US: "Event"
+  ja-JP: "イベント"
+  zh-Hans: "活动"
+  mn-MN: "Арга хэмжээ"
+  uz-Latn: "Tadbir"
+  my-MM: "ပွဲ"
+  desc: "detail / tab_event / tab"
+  platforms: [web, android]
+
+club__detail__tab_intro__tab:
+  ko-KR: "상세 소개"
+  en-US: "Detailed Introduction"
+  ja-JP: "詳細紹介"
+  zh-Hans: "详细介绍"
+  mn-MN: "Дэлгэрэнгүй танилцуулга"
+  uz-Latn: "Batafsil kirish"
+  my-MM: "အသေးစိတ်မိတ်ဆက်ခြင်း"
+  desc: "detail / tab_intro / tab"
+  platforms: [web, android]
+
+club__detail__tab_qna__tab:
+  ko-KR: "Q&A"
+  en-US: "Q&A"
+  ja-JP: "Q&A"
+  zh-Hans: "问答"
+  mn-MN: "Асуулт ба Хариулт"
+  uz-Latn: "Savol-javob"
+  my-MM: "မေး-ဖြေ"
+  desc: "detail / tab_qna / tab"
+  platforms: [android]
+
+club__detail__tab_recruit__tab:
+  ko-KR: "모집"
+  en-US: "Recruitment"
+  ja-JP: "募集"
+  zh-Hans: "招募"
+  mn-MN: "Элсэлт"
+  uz-Latn: "A'zo qabul qilish"
+  my-MM: "ခေါ်ယူမှု"
+  desc: "detail / tab_recruit / tab"
+  platforms: [web, android]
+
+club__detail__text_field_empty__error:
+  ko-KR: "필수 입력란입니다."
+  en-US: "This is a required field."
+  ja-JP: "必須フィールドです。"
+  zh-Hans: "这是必填项。"
+  mn-MN: "Энэ бол заавал бөглөх талбар юм."
+  uz-Latn: "Bu majburiy maydon."
+  my-MM: "ဒါက မဖြစ်မနေဖြည့်ရမယ့် အကွက်ပါ။"
+  desc: "detail / text_field_empty / error"
+  platforms: [android]
+
+club__detail__unauthorized__error:
+  ko-KR: "올바르지 않은 인증 정보입니다."
+  en-US: "This is incorrect authentication information."
+  ja-JP: "無効な認証情報です。"
+  zh-Hans: "这是错误的身份验证信息。"
+  mn-MN: "Энэ бол буруу баталгаажуулалтын мэдээлэл байна."
+  uz-Latn: "Bu noto'g'ri autentifikatsiya ma'lumotlari."
+  my-MM: "ဒါက မှားယွင်းတဲ့ အထောက်အထားစိစစ်ခြင်း အချက်အလက်ပါ။"
+  desc: "detail / unauthorized / error"
+  platforms: [android]
+
+club__detail__unknown__error:
+  ko-KR: "알 수 없는 오류가 발생했습니다."
+  en-US: "An unknown error occurred."
+  ja-JP: "不明なエラーが発生しました。"
+  zh-Hans: "发生未知错误。"
+  mn-MN: "Үл мэдэгдэх алдаа гарлаа."
+  uz-Latn: "Noma'lum xatolik yuz berdi."
+  my-MM: "မသိရသေးသော အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။"
+  desc: "detail / unknown / error"
+  platforms: [android]
+
+club__detail__updated_date__label:
+  ko-KR: "업데이트"
+  en-US: "Update"
+  ja-JP: "更新"
+  zh-Hans: "更新"
+  mn-MN: "Шинэчлэлт"
+  uz-Latn: "Yangilash"
+  my-MM: "အပ်ဒိတ်လုပ်ပါ"
+  desc: "detail / updated_date / label"
+  platforms: [android]
+
+club__detail__use_delete_event__toast:
+  ko-KR: "행사 삭제되었습니다."
+  en-US: "The event has been deleted."
+  ja-JP: "イベントを削除しました。"
+  zh-Hans: "该活动已被删除。"
+  mn-MN: "Энэ арга хэмжээг устгасан."
+  uz-Latn: "Tadbir o'chirib tashlandi."
+  my-MM: "ပွဲကို ဖျက်လိုက်ပါပြီ။"
+  desc: "detail / use_delete_event / toast"
+  platforms: [web]
+
+club__detail__use_delete_recruitment__toast:
+  ko-KR: "모집이 삭제되었습니다."
+  en-US: "The recruitment has been deleted."
+  ja-JP: "募集が削除されました。"
+  zh-Hans: "招募信息已被删除。"
+  mn-MN: "Элсэлтийн зарыг устгасан."
+  uz-Latn: "A'zo qabul qilish o'chirildi."
+  my-MM: "ခေါ်ယူခြင်းကို ဖျက်လိုက်ပါပြီ။"
+  desc: "detail / use_delete_recruitment / toast"
+  platforms: [web]
+
+club__detail__user_id_not_found__error:
+  ko-KR: "존재하지 않는 아이디입니다."
+  en-US: "This ID does not exist."
+  ja-JP: "存在しないIDです。"
+  zh-Hans: "此ID不存在。"
+  mn-MN: "Энэ ID байхгүй байна."
+  uz-Latn: "Bu identifikator mavjud emas."
+  my-MM: "ဤ ID မရှိပါ။"
+  desc: "detail / user_id_not_found / error"
+  platforms: [android]
+
+club__event_create__cancel__button:
+  ko-KR: "생성 취소"
+  en-US: "Cancel creation"
+  ja-JP: "作成をキャンセル"
+  zh-Hans: "取消创建"
+  mn-MN: "Үүсгэхийг цуцлах"
+  uz-Latn: "Yaratishni bekor qilish"
+  my-MM: "ဖန်တီးမှုကို ပယ်ဖျက်ပါ"
+  desc: "event_create / cancel / button"
+  platforms: [web, android]
+
+club__event_create__content__label:
+  ko-KR: "상세 내용"
+  en-US: "Details"
+  ja-JP: "詳細"
+  zh-Hans: "详情"
+  mn-MN: "Дэлгэрэнгүй мэдээлэл"
+  uz-Latn: "Tafsilotlar"
+  my-MM: "အသေးစိတ်အချက်အလက်များ"
+  desc: "event_create / content / label"
+  platforms: [web, android]
+
+club__event_create__content__placeholder:
+  ko-KR: "상세 내용을 적어주세요."
+  en-US: "Please write down the details."
+  ja-JP: "詳細を書いてください。"
+  zh-Hans: "请记下详细信息。"
+  mn-MN: "Дэлгэрэнгүй мэдээллийг бичнэ үү."
+  uz-Latn: "Iltimos, tafsilotlarni yozib qo'ying."
+  my-MM: "အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။"
+  desc: "event_create / content / placeholder"
+  platforms: [android]
+
+club__event_create__create_event__title:
+  ko-KR: "행사 생성"
+  en-US: "Create event"
+  ja-JP: "イベントの作成"
+  zh-Hans: "创建活动"
+  mn-MN: "Арга хэмжээ үүсгэх"
+  uz-Latn: "Tadbir yaratish"
+  my-MM: "ပွဲတစ်ခု ဖန်တီးပါ"
+  desc: "event_create / create_event / title"
+  platforms: [web]
+
+club__event_create__event_name__label:
+  ko-KR: "행사 이름"
+  en-US: "Event name"
+  ja-JP: "イベント名"
+  zh-Hans: "活动名称"
+  mn-MN: "Арга хэмжээний нэр"
+  uz-Latn: "Tadbir nomi"
+  my-MM: "ပွဲအမည်"
+  desc: "event_create / event_name / label"
+  platforms: [web]
+
+club__event_create__event_date_time__label:
+  ko-KR: "행사 일시"
+  en-US: "Event Date"
+  ja-JP: "イベント日時"
+  zh-Hans: "活动日期"
+  mn-MN: "Арга хэмжээний огноо"
+  uz-Latn: "Tadbir sanasi"
+  my-MM: "ပွဲရက်စွဲ"
+  desc: "event_create / event_date_time / label"
+  platforms: [web]
+
+club__event_create__complete_creation__button:
+  ko-KR: "생성 완료"
+  en-US: "Creation complete"
+  ja-JP: "作成完了"
+  zh-Hans: "创建完成"
+  mn-MN: "Үүсгэж дууслаа"
+  uz-Latn: "Yaratish tugallandi"
+  my-MM: "ဖန်တီးမှု ပြီးစီးပါပြီ"
+  desc: "event_create / complete_creation / button"
+  platforms: [web]
+
+club__event_create__image__description:
+  ko-KR: "클릭하여 사진을\n 업로드해주세요.\n 스와이프 하여 사진을\n 추가할 수 있습니다."
+  en-US: "Click to upload a photo.\n\nYou can add photos by swiping."
+  ja-JP: "クリックして写真を\n アップロードしてください。\n スワイプして写真を\n 追加できます。"
+  zh-Hans: "点击上传照片。\n\n您可以通过滑动屏幕添加照片。"
+  mn-MN: "Зураг байршуулахын тулд дарна уу.\n\nТа шудрах замаар зураг нэмж болно."
+  uz-Latn: "Rasm yuklash uchun bosing.\n\nSuratlarni surish orqali qo'shishingiz mumkin."
+  my-MM: "ဓာတ်ပုံတင်ရန် နှိပ်ပါ။\n\nပွတ်ဆွဲခြင်းဖြင့် ဓာတ်ပုံများထည့်နိုင်သည်။"
+  desc: "event_create / image / description"
+  platforms: [android]
+
+club__event_create__image__caption:
+  ko-KR: "5:4 비율로 업로드 해주세요. \n 사진을 클릭하여 수정할 수 있습니다."
+  en-US: "Please upload in a 5:4 aspect ratio.\n\nYou can edit the photo by clicking on it."
+  ja-JP: "5:4の割合でアップロードしてください。 \n 写真をクリックして編集できます。"
+  zh-Hans: "请上传 5:4 宽高比的图片。\n\n您可以点击图片进行编辑。"
+  mn-MN: "5:4 харьцаатайгаар байршуулна уу.\n\nТа зургийг дээр нь дарж засварлаж болно."
+  uz-Latn: "Iltimos, 5:4 nisbatda yuklang.\n\nSuratni ustiga bosish orqali tahrirlashingiz mumkin."
+  my-MM: "၅:၄ အချိုးအစားနဲ့ အပ်လုဒ်လုပ်ပါ။\n\nဓာတ်ပုံကို နှိပ်ပြီး တည်းဖြတ်နိုင်ပါတယ်။"
+  desc: "event_create / image / caption"
+  platforms: [android]
+
+club__event_create__image__error:
+  ko-KR: "더이상 추가할 수 없습니다."
+  en-US: "Cannot add any more."
+  ja-JP: "もう追加できません。"
+  zh-Hans: "无法再添加。"
+  mn-MN: "Өөр нэмж чадахгүй байна."
+  uz-Latn: "Boshqa qo'shib bo'lmaydi."
+  my-MM: "နောက်ထပ်ထပ်ထည့်လို့မရတော့ဘူး။"
+  desc: "event_create / image / error"
+  platforms: [android]
+
+club__event_create__upload_ratio_guide__description:
+  ko-KR: "5:4 비율로 업로드 해주세요."
+  en-US: "Please upload in a 5:4 ratio."
+  ja-JP: "5:4の割合でアップロードしてください。"
+  zh-Hans: "请以 5:4 的比例上传。"
+  mn-MN: "5:4 харьцаатай байршуулна уу."
+  uz-Latn: "Iltimos, 5:4 nisbatda yuklang."
+  my-MM: "ကျေးဇူးပြု၍ ၅:၄ အချိုးဖြင့် အပ်လုဒ်လုပ်ပါ။"
+  desc: "event_create / upload_ratio_guide / description"
+  platforms: [web]
+
+club__event_create__click_photo_to_edit_delete__description:
+  ko-KR: "사진을 클릭하여 수정/삭제할 수 있습니다."
+  en-US: "You can edit or delete the photo by clicking on it."
+  ja-JP: "写真をクリックして編集/削除できます。"
+  zh-Hans: "您可以点击照片进行编辑或删除。"
+  mn-MN: "Та зургийг дарж засварлах эсвэл устгах боломжтой."
+  uz-Latn: "Siz fotosuratni bosish orqali uni tahrirlashingiz yoki o'chirishingiz mumkin."
+  my-MM: "ဓာတ်ပုံကို နှိပ်ပြီး တည်းဖြတ် သို့မဟုတ် ဖျက်နိုင်ပါတယ်။"
+  desc: "event_create / click_photo_to_edit_delete / description"
+  platforms: [web]
+
+club__event_create__click_or_drag_photo__label:
+  ko-KR: "클릭하거나 사진을 드래그해"
+  en-US: "Click or drag the photo"
+  ja-JP: "クリックするか写真をドラッグして"
+  zh-Hans: "点击或拖动照片"
+  mn-MN: "Зургийг дарах эсвэл чирнэ үү"
+  uz-Latn: "Suratni bosing yoki sudrab torting"
+  my-MM: "ဓာတ်ပုံကို နှိပ်ပါ သို့မဟုတ် ဆွဲယူပါ"
+  desc: "event_create / click_or_drag_photo / label"
+  platforms: [web]
+
+club__event_create__please_upload__label:
+  ko-KR: "업로드 해주세요."
+  en-US: "Please upload it."
+  ja-JP: "アップロードしてください。"
+  zh-Hans: "请上传。"
+  mn-MN: "Үүнийг байршуулна уу."
+  uz-Latn: "Iltimos, uni yuklang."
+  my-MM: "ကျေးဇူးပြု၍ အပ်လုဒ်လုပ်ပါ။"
+  desc: "event_create / please_upload / label"
+  platforms: [web]
+
+club__event_create__previous_image__content_description:
+  ko-KR: "이전 이미지"
+  en-US: "Previous image"
+  ja-JP: "前の画像"
+  zh-Hans: "上一张图片"
+  mn-MN: "Өмнөх зураг"
+  uz-Latn: "Oldingi rasm"
+  my-MM: "ယခင်ပုံ"
+  desc: "event_create / previous_image / content_description"
+  platforms: [web]
+
+club__event_create__upload_club_image__content_description:
+  ko-KR: "동아리 이미지 업로드"
+  en-US: "Upload club image"
+  ja-JP: "サークル画像をアップロード"
+  zh-Hans: "上传俱乐部图片"
+  mn-MN: "Клубын зургийг байршуулах"
+  uz-Latn: "Klub rasmini yuklash"
+  my-MM: "ကလပ်ပုံကို အပ်လုဒ်လုပ်ပါ"
+  desc: "event_create / upload_club_image / content_description"
+  platforms: [web]
+
+club__event_create__delete_image__content_description:
+  ko-KR: "이미지 삭제"
+  en-US: "Delete image"
+  ja-JP: "画像の削除"
+  zh-Hans: "删除图片"
+  mn-MN: "Зургийг устгах"
+  uz-Latn: "Rasmni o'chirish"
+  my-MM: "ပုံကို ဖျက်ပါ"
+  desc: "event_create / delete_image / content_description"
+  platforms: [web]
+
+club__event_create__club_image_preview__content_description:
+  ko-KR: "동아리 이미지 미리보기 {number}"
+  en-US: "Club Image Preview {number}"
+  ja-JP: "サークル画像のプレビュー{number}"
+  zh-Hans: "俱乐部图片预览{number}"
+  mn-MN: "Клубын зургийн урьдчилсан тойм {number}"
+  uz-Latn: "Klub rasmini oldindan ko'rish {number}"
+  my-MM: "ကလပ်ပုံရိပ် အစမ်းကြည့်ရှုခြင်း {number}"
+  params: { number: int }
+  desc: "event_create / club_image_preview / content_description"
+  platforms: [web]
+
+club__event_create__next_image__content_description:
+  ko-KR: "다음 이미지"
+  en-US: "Next image"
+  ja-JP: "次の画像"
+  zh-Hans: "下一张图片"
+  mn-MN: "Дараагийн зураг"
+  uz-Latn: "Keyingi rasm"
+  my-MM: "နောက်ပုံ"
+  desc: "event_create / next_image / content_description"
+  platforms: [web]
+
+club__event_create__introduce__label:
+  ko-KR: "행사 내용"
+  en-US: "Event details"
+  ja-JP: "イベント内容"
+  zh-Hans: "活动详情"
+  mn-MN: "Арга хэмжээний дэлгэрэнгүй мэдээлэл"
+  uz-Latn: "Tadbir tafsilotlari"
+  my-MM: "ပွဲအသေးစိတ်အချက်အလက်များ"
+  desc: "event_create / introduce / label"
+  platforms: [web, android]
+
+club__event_create__introduce__placeholder:
+  ko-KR: "행사내용을 적어주세요. (최대 70자)(필수)"
+  en-US: "Please write down the event details. (Max. 70 characters) (Required)"
+  ja-JP: "イベント内容を書いてください。 （最大70文字）（必須）"
+  zh-Hans: "请填写活动详情。（最多70个字符）（必填）"
+  mn-MN: "Арга хэмжээний дэлгэрэнгүй мэдээллийг бичнэ үү. (Хамгийн ихдээ 70 тэмдэгт) (Заавал бөглөнө үү)"
+  uz-Latn: "Iltimos, tadbir tafsilotlarini yozib qo'ying. (Maksimal 70 ta belgi) (Majburiy)"
+  my-MM: "အစီအစဉ်အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။ (အများဆုံး စာလုံး ၇၀) (လိုအပ်သည်)"
+  desc: "event_create / introduce / placeholder"
+  platforms: [android]
+
+club__event_create__name__label:
+  ko-KR: "행사 이름:"
+  en-US: "Event Name:"
+  ja-JP: "イベント名："
+  zh-Hans: "活动名称："
+  mn-MN: "Арга хэмжээний нэр:"
+  uz-Latn: "Tadbir nomi:"
+  my-MM: "ပွဲအမည်:"
+  desc: "event_create / name / label"
+  platforms: [android]
+
+club__event_create__name__placeholder:
+  ko-KR: "행사 이름을 적어주세요.(필수)"
+  en-US: "Please write the event name. (Required)"
+  ja-JP: "イベント名を記入してください。 （必須）"
+  zh-Hans: "请填写活动名称。（必填）"
+  mn-MN: "Арга хэмжээний нэрийг бичнэ үү. (Заавал бөглөнө үү)"
+  uz-Latn: "Iltimos, tadbir nomini yozing. (Majburiy)"
+  my-MM: "ပွဲအမည်ကို ရေးပါ။ (လိုအပ်သည်)"
+  desc: "event_create / name / placeholder"
+  platforms: [android]
+
+club__event_create__period__label:
+  ko-KR: "행사 기간"
+  en-US: "Event period"
+  ja-JP: "イベント期間"
+  zh-Hans: "活动期间"
+  mn-MN: "Арга хэмжээний хугацаа"
+  uz-Latn: "Tadbir davri"
+  my-MM: "ပွဲကာလ"
+  desc: "event_create / period / label"
+  platforms: [android]
+
+club__event_create__request__button:
+  ko-KR: "생성 하기"
+  en-US: "Create"
+  ja-JP: "作成する"
+  zh-Hans: "创建"
+  mn-MN: "Үүсгэх"
+  uz-Latn: "Yaratish"
+  my-MM: "ဖန်တီးပါ"
+  desc: "event_create / request / button"
+  platforms: [web, android]
+
+club__event_create__request__error:
+  ko-KR: "행사 생성에 실패했습니다."
+  en-US: "Failed to create event."
+  ja-JP: "イベントの作成に失敗しました。"
+  zh-Hans: "活动创建失败。"
+  mn-MN: "Арга хэмжээ үүсгэж чадсангүй."
+  uz-Latn: "Tadbir yaratib bo'lmadi."
+  my-MM: "ပွဲကို ဖန်တီး၍မရပါ။"
+  desc: "event_create / request / error"
+  platforms: [android]
+
+club__event_create__time_picker__label:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "event_create / time_picker / label"
+  platforms: [web]
+
+club__event_create__hour__label:
+  ko-KR: "시"
+  en-US: "Hour"
+  ja-JP: "時"
+  zh-Hans: "时"
+  mn-MN: "Цаг"
+  uz-Latn: "Soat"
+  my-MM: "နာရီ"
+  desc: "event_create / hour / label"
+  platforms: [web]
+
+club__event_create__minute__label:
+  ko-KR: "분"
+  en-US: "Minute"
+  ja-JP: "分"
+  zh-Hans: "分钟"
+  mn-MN: "Минут"
+  uz-Latn: "Daqiqa"
+  my-MM: "မိနစ်"
+  desc: "event_create / minute / label"
+  platforms: [web]
+
+club__event_create__toolbar__title:
+  ko-KR: "동아리 행사 생성"
+  en-US: "Create club event"
+  ja-JP: "サークルイベントの作成"
+  zh-Hans: "创建俱乐部活动"
+  mn-MN: "Клубын арга хэмжээ үүсгэх"
+  uz-Latn: "Klub tadbirini yarating"
+  my-MM: "ကလပ်ပွဲများဖန်တီးပါ"
+  desc: "event_create / toolbar / title"
+  platforms: [android]
+
+club__event_create__use_post_new_event__toast:
+  ko-KR: "동아리 행사가 생성되었습니다."
+  en-US: "A club event has been created."
+  ja-JP: "サークルイベントが作成されました。"
+  zh-Hans: "俱乐部活动已创建。"
+  mn-MN: "Клубын арга хэмжээ үүссэн."
+  uz-Latn: "Klub tadbiri tashkil etildi."
+  my-MM: "ကလပ်ပွဲတစ်ခု ဖန်တီးပြီးပါပြီ။"
+  desc: "event_create / use_post_new_event / toast"
+  platforms: [web]
+
+club__event_modify__cancel__button:
+  ko-KR: "수정 취소"
+  en-US: "Cancel edit"
+  ja-JP: "編集をキャンセル"
+  zh-Hans: "取消编辑"
+  mn-MN: "Засварыг цуцлах"
+  uz-Latn: "Tahrirni bekor qilish"
+  my-MM: "တည်းဖြတ်မှုကို ပယ်ဖျက်ပါ"
+  desc: "event_modify / cancel / button"
+  platforms: [web, android]
+
+club__event_modify__cancel_dialog__description:
+  ko-KR: "수정을 취소하시겠어요?\n 작성하신 내용은 모두 사라져요."
+  en-US: "Would you like to cancel the edit?\n\nAll the content you wrote will be lost."
+  ja-JP: "編集をキャンセルしてもよろしいですか？\n 作成した内容はすべて消えます。"
+  zh-Hans: "您要取消编辑吗？\n\n您编辑的所有内容都将丢失。"
+  mn-MN: "Та засварыг цуцлахыг хүсэж байна уу?\n\nТаны бичсэн бүх контент устах болно."
+  uz-Latn: "Tahrirni bekor qilmoqchimisiz?\n\nSiz yozgan barcha kontent yo'qoladi."
+  my-MM: "တည်းဖြတ်မှုကို ပယ်ဖျက်လိုပါသလား။\n\nသင်ရေးသားထားသော အကြောင်းအရာအားလုံး ပျောက်ဆုံးသွားပါမည်။"
+  desc: "event_modify / cancel_dialog / description"
+  platforms: [web, android]
+
+club__event_modify__cancel_dialog__positive:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "event_modify / cancel_dialog / positive"
+  platforms: [android]
+
+club__event_modify__cancel_dialog__negative:
+  ko-KR: "계속 편집"
+  en-US: "Continue editing"
+  ja-JP: "編集を続ける"
+  zh-Hans: "继续编辑"
+  mn-MN: "Засварлахыг үргэлжлүүлэх"
+  uz-Latn: "Tahrirlashni davom ettirish"
+  my-MM: "ဆက်လက်တည်းဖြတ်ပါ"
+  desc: "event_modify / cancel_dialog / negative"
+  platforms: [web, android]
+
+club__event_modify__edit_event__title:
+  ko-KR: "행사 수정"
+  en-US: "Edit event"
+  ja-JP: "イベントの編集"
+  zh-Hans: "活动编辑"
+  mn-MN: "Арга хэмжээний засвар"
+  uz-Latn: "Tadbirni tahrirlash"
+  my-MM: "ပွဲ တည်းဖြတ်ခြင်း"
+  desc: "event_modify / edit_event / title"
+  platforms: [web]
+
+club__event_modify__event_name__label:
+  ko-KR: "행사 이름"
+  en-US: "Event name"
+  ja-JP: "イベント名"
+  zh-Hans: "活动名称"
+  mn-MN: "Арга хэмжээний нэр"
+  uz-Latn: "Tadbir nomi"
+  my-MM: "ပွဲအမည်"
+  desc: "event_modify / event_name / label"
+  platforms: [web]
+
+club__event_modify__event_date_time__label:
+  ko-KR: "행사 일시"
+  en-US: "Event Date"
+  ja-JP: "イベント日時"
+  zh-Hans: "活动日期"
+  mn-MN: "Арга хэмжээний огноо"
+  uz-Latn: "Tadbir sanasi"
+  my-MM: "ပွဲရက်စွဲ"
+  desc: "event_modify / event_date_time / label"
+  platforms: [web]
+
+club__event_modify__event_content__label:
+  ko-KR: "행사 내용"
+  en-US: "Event details"
+  ja-JP: "イベント内容"
+  zh-Hans: "活动详情"
+  mn-MN: "Арга хэмжээний дэлгэрэнгүй мэдээлэл"
+  uz-Latn: "Tadbir tafsilotlari"
+  my-MM: "ပွဲအသေးစိတ်အချက်အလက်များ"
+  desc: "event_modify / event_content / label"
+  platforms: [web]
+
+club__event_modify__cancel_edit__button:
+  ko-KR: "수정 취소"
+  en-US: "Cancel edit"
+  ja-JP: "編集をキャンセル"
+  zh-Hans: "取消编辑"
+  mn-MN: "Засварыг цуцлах"
+  uz-Latn: "Tahrirni bekor qilish"
+  my-MM: "တည်းဖြတ်မှုကို ပယ်ဖျက်ပါ"
+  desc: "event_modify / cancel_edit / button"
+  platforms: [web]
+
+club__event_modify__complete_edit__button:
+  ko-KR: "수정 완료"
+  en-US: "Done editing"
+  ja-JP: "編集完了"
+  zh-Hans: "编辑完成"
+  mn-MN: "Засвар дууссан"
+  uz-Latn: "Tahrirlash tugallandi"
+  my-MM: "တည်းဖြတ်ပြီးပါပြီ"
+  desc: "event_modify / complete_edit / button"
+  platforms: [web]
+
+club__event_modify__load__error:
+  ko-KR: "기존 행사 정보를 불러오지 못했습니다."
+  en-US: "Unable to load existing event information."
+  ja-JP: "既存のイベント情報を読み込めませんでした。"
+  zh-Hans: "无法加载现有活动信息。"
+  mn-MN: "Одоо байгаа арга хэмжээний мэдээллийг ачаалах боломжгүй байна."
+  uz-Latn: "Mavjud tadbir ma'lumotlarini yuklab bo'lmadi."
+  my-MM: "ရှိပြီးသား အစီအစဉ်အချက်အလက်များကို တင်၍မရပါ။"
+  desc: "event_modify / load / error"
+  platforms: [android]
+
+club__event_modify__request__button:
+  ko-KR: "수정 하기"
+  en-US: "Edit"
+  ja-JP: "編集する"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "event_modify / request / button"
+  platforms: [web, android]
+
+club__event_modify__request__error:
+  ko-KR: "행사 수정에 실패했습니다."
+  en-US: "Failed to edit the event."
+  ja-JP: "イベントの編集に失敗しました。"
+  zh-Hans: "活动编辑失败。"
+  mn-MN: "Арга хэмжээг засварлаж чадсангүй."
+  uz-Latn: "Tadbirni tahrirlab bo'lmadi."
+  my-MM: "ပွဲကို တည်းဖြတ်၍ မရပါ။"
+  desc: "event_modify / request / error"
+  platforms: [android]
+
+club__event_modify__request_dialog__description:
+  ko-KR: "작성하신 내용으로\n 수정하시겠어요?"
+  en-US: "Would you like to edit it with the content you wrote?"
+  ja-JP: "作成した内容で\n 編集しますか？"
+  zh-Hans: "您想用您写的内容编辑它吗？"
+  mn-MN: "Та үүнийг өөрийн бичсэн контентоор засварлахыг хүсэж байна уу?"
+  uz-Latn: "Uni o'zingiz yozgan kontent bilan tahrirlamoqchimisiz?"
+  my-MM: "မင်းရေးထားတဲ့ အကြောင်းအရာနဲ့ တည်းဖြတ်ချင်လား။"
+  desc: "event_modify / request_dialog / description"
+  platforms: [web, android]
+
+club__event_modify__request_dialog__positive:
+  ko-KR: "수정하기"
+  en-US: "Edit"
+  ja-JP: "編集する"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "event_modify / request_dialog / positive"
+  platforms: [web, android]
+
+club__event_modify__request_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "event_modify / request_dialog / negative"
+  platforms: [android]
+
+club__event_modify__toolbar__title:
+  ko-KR: "동아리 행사 수정"
+  en-US: "Edit club event"
+  ja-JP: "サークルイベントの編集"
+  zh-Hans: "编辑俱乐部活动"
+  mn-MN: "Клубын арга хэмжээний засвар"
+  uz-Latn: "Klub tadbirini tahrirlash"
+  my-MM: "ကလပ်ပွဲ တည်းဖြတ်ခြင်း"
+  desc: "event_modify / toolbar / title"
+  platforms: [android]
+
+club__event_modify__use_put_club_event__toast:
+  ko-KR: "동아리 행사 수정 요청이 완료되었습니다."
+  en-US: "The club event edit request has been completed."
+  ja-JP: "サークルイベントの編集リクエストが完了しました。"
+  zh-Hans: "编辑俱乐部活动的申请已完成。"
+  mn-MN: "Клубын арга хэмжээг засварлах хүсэлтийг биелүүллээ."
+  uz-Latn: "Klub tadbirini tahrirlash so'rovi bajarildi."
+  my-MM: "ကလပ်ပွဲ တည်းဖြတ်မှု တောင်းဆိုမှု ပြီးမြောက်ပါပြီ။"
+  desc: "event_modify / use_put_club_event / toast"
+  platforms: [web]
+
+club__list__club_count__description:
+  ko-KR: "총 {count}개의 동아리가 있습니다."
+  en-US: "There are a total of {count} clubs."
+  ja-JP: "合計{count}個のサークルがあります。"
+  zh-Hans: "总共有 {count} 个俱乐部。"
+  mn-MN: "Нийт {count} клуб байна."
+  uz-Latn: "Jami {count} ta klub mavjud."
+  my-MM: "စုစုပေါင်း ကလပ် {count} ခု ရှိပါသည်။"
+  params: { count: int }
+  desc: "list / club_count / description"
+  platforms: [web, android]
+
+club__list__club_list__title:
+  ko-KR: "동아리 목록"
+  en-US: "Club List"
+  ja-JP: "サークル一覧"
+  zh-Hans: "俱乐部列表"
+  mn-MN: "Клубын жагсаалт"
+  uz-Latn: "Klublar ro'yxati"
+  my-MM: "ကလပ်စာရင်း"
+  desc: "list / club_list / title"
+  platforms: [web, android]
+
+club__list__club_search_container__placeholder:
+  ko-KR: "검색어를 입력해주세요"
+  en-US: "Please enter a search term."
+  ja-JP: "検索語を入力してください"
+  zh-Hans: "请输入搜索词。"
+  mn-MN: "Хайлтын үг оруулна уу."
+  uz-Latn: "Iltimos, qidiruv so'zini kiriting."
+  my-MM: "ရှာဖွေမှု အသုံးအနှုန်းတစ်ခု ရိုက်ထည့်ပါ။"
+  desc: "list / club_search_container / placeholder"
+  platforms: [web]
+
+club__list__club_search_container__content_description:
+  ko-KR: "검색어 삭제"
+  en-US: "Delete search term"
+  ja-JP: "検索語を削除"
+  zh-Hans: "删除搜索词"
+  mn-MN: "Хайлтын үгийг устгах"
+  uz-Latn: "Qidiruv so'zini o'chirish"
+  my-MM: "ရှာဖွေမှုအသုံးအနှုန်းကို ဖျက်ပါ"
+  desc: "list / club_search_container / content_description"
+  platforms: [web]
+
+club__list__use_like_feature__title:
+  ko-KR: "좋아요 기능을 사용하기"
+  en-US: "To use the like feature"
+  ja-JP: "いいね機能を使う"
+  zh-Hans: "使用点赞功能"
+  mn-MN: "Таалагдсан функцийг ашиглахын тулд"
+  uz-Latn: "Yoqtirish funksiyasidan foydalanish uchun"
+  my-MM: "လိုက်ခ်လုပ်ဆောင်ချက်ကိုသုံးဖို့"
+  desc: "list / use_like_feature / title"
+  platforms: [web]
+
+club__list__create_club__title:
+  ko-KR: "동아리를 생성하기"
+  en-US: "Create a club"
+  ja-JP: "サークルを作成する"
+  zh-Hans: "创建俱乐部"
+  mn-MN: "Клуб байгуулах"
+  uz-Latn: "Klub yarating"
+  my-MM: "ကလပ်တစ်ခုဖန်တီးပါ"
+  desc: "list / create_club / title"
+  platforms: [web]
+
+club__list__login_required__title:
+  ko-KR: "로그인 후 이용해주세요."
+  en-US: "Please log in to use this service."
+  ja-JP: "ログイン後にご利用ください。"
+  zh-Hans: "请登录以使用此服务。"
+  mn-MN: "Энэ үйлчилгээг ашиглахын тулд нэвтэрнэ үү."
+  uz-Latn: "Ushbu xizmatdan foydalanish uchun tizimga kiring."
+  my-MM: "ဤဝန်ဆောင်မှုကိုအသုံးပြုရန် ကျေးဇူးပြု၍ အကောင့်ဝင်ပါ။"
+  desc: "list / login_required / title"
+  platforms: [web]
+
+club__list__like_requires_login__description:
+  ko-KR: "동아리 좋아요 기능은 로그인이 필요한 서비스입니다."
+  en-US: "Liking a club requires you to log in."
+  ja-JP: "サークルいいね機能はログインが必要なサービスです。"
+  zh-Hans: "俱乐部点赞功能需要登录。"
+  mn-MN: "Клубт таалагдсан тэмдэглэхэд нэвтрэх шаардлагатай."
+  uz-Latn: "Klubni yoqtirish uchun tizimga kirish kerak."
+  my-MM: "ကလပ်ကို ကြိုက်နှစ်သက်ရန် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "list / like_requires_login / description"
+  platforms: [web]
+
+club__list__category_performance__label:
+  ko-KR: "공연"
+  en-US: "Performance"
+  ja-JP: "公演"
+  zh-Hans: "演出"
+  mn-MN: "Тоглолт"
+  uz-Latn: "Sahna chiqishlari"
+  my-MM: "ဖျော်ဖြေပွဲ"
+  desc: "list / category_performance / label"
+  platforms: [web]
+
+club__list__category_sports__label:
+  ko-KR: "운동"
+  en-US: "Sports"
+  ja-JP: "運動"
+  zh-Hans: "体育"
+  mn-MN: "Спорт"
+  uz-Latn: "Sport"
+  my-MM: "အားကစား"
+  desc: "list / category_sports / label"
+  platforms: [web]
+
+club__list__category_religion__label:
+  ko-KR: "종교"
+  en-US: "Religion"
+  ja-JP: "宗教"
+  zh-Hans: "宗教"
+  mn-MN: "Шашин шүтлэг"
+  uz-Latn: "Din"
+  my-MM: "ဘာသာတရား"
+  desc: "list / category_religion / label"
+  platforms: [web]
+
+club__list__category_hobby__label:
+  ko-KR: "취미"
+  en-US: "Hobby"
+  ja-JP: "趣味"
+  zh-Hans: "爱好"
+  mn-MN: "Хобби"
+  uz-Latn: "Sevimli mashg'ulot"
+  my-MM: "ဝါသနာ"
+  desc: "list / category_hobby / label"
+  platforms: [web]
+
+club__list__category_academic__label:
+  ko-KR: "학술"
+  en-US: "Academic"
+  ja-JP: "学術"
+  zh-Hans: "学术"
+  mn-MN: "Академик"
+  uz-Latn: "Akademik"
+  my-MM: "ပညာရေးဆိုင်ရာ"
+  desc: "list / category_academic / label"
+  platforms: [web]
+
+club__list__remove_recruiting_filter__content_description:
+  ko-KR: "모집 중인 동아리 필터 해제"
+  en-US: "Remove the recruiting-clubs filter"
+  ja-JP: "募集中のサークルのフィルタを解除"
+  zh-Hans: "取消招募中俱乐部筛选"
+  mn-MN: "Элсэлт авч буй клубын шүүлтүүрийг цуцлах"
+  uz-Latn: "A'zo qabul qilayotgan klublar filtrini bekor qilish"
+  my-MM: "လက်ရှိခေါ်ယူနေသော ကလပ်များကို အမှန်ခြစ်ဖြုတ်ပါ"
+  desc: "list / remove_recruiting_filter / content_description"
+  platforms: [web]
+
+club__list__apply_recruiting_filter__content_description:
+  ko-KR: "모집 중인 동아리 필터 적용"
+  en-US: "Apply filter for clubs currently recruiting"
+  ja-JP: "募集中のサークルフィルターの適用"
+  zh-Hans: "筛选正在招募的俱乐部"
+  mn-MN: "Одоогоор элсүүлж буй клубуудад шүүлтүүр хэрэглэх"
+  uz-Latn: "Hozirda a'zo qabul qilayotgan klublar uchun filtrni qo'llang"
+  my-MM: "လက်ရှိခေါ်ယူနေသော ကလပ်များအတွက် စစ်ထုတ်မှု သုံးပါ"
+  desc: "list / apply_recruiting_filter / content_description"
+  platforms: [web]
+
+club__list__create_club__button:
+  ko-KR: "동아리 생성하기"
+  en-US: "Create a club"
+  ja-JP: "サークルを作成する"
+  zh-Hans: "创建俱乐部"
+  mn-MN: "Клуб байгуулах"
+  uz-Latn: "Klub yarating"
+  my-MM: "ကလပ်တစ်ခုဖန်တီးပါ"
+  desc: "list / create_club / button"
+  platforms: [web, android]
+
+club__list__create_dialog__title:
+  ko-KR: "동아리 생성 안내사항"
+  en-US: "Club Creation Guide"
+  ja-JP: "サークル作成ガイド"
+  zh-Hans: "俱乐部创建指南"
+  mn-MN: "Клуб байгуулах гарын авлага"
+  uz-Latn: "Klub yaratish bo'yicha qo'llanma"
+  my-MM: "ကလပ်ဖန်တီးမှုလမ်းညွှန်"
+  desc: "list / create_dialog / title"
+  platforms: [android]
+
+club__list__create_dialog__description:
+  ko-KR: "동아리 생성과 정보 수정 권한은\n 최종 승인자에 의해 동시에 부여됩니다.\n 생성 요청 전, 반드시 동아리 임원진 간\n 협의를 완료해 주시기 바랍니다."
+  en-US: "The authority to create a club and edit its information is granted simultaneously by the final approver.\n\nPlease ensure that consultation among the club officers is completed before requesting creation."
+  ja-JP: "サークルの作成と情報の編集権限は、\n 最終承認者によって同時に付与されます。\n 作成依頼前、必ずサークル役員間\n 協議を完了してください。"
+  zh-Hans: "创建和编辑俱乐部信息的权限由最终审批人同时授予。\n\n请确保在申请创建俱乐部之前，已与俱乐部所有成员进行充分协商。"
+  mn-MN: "Клуб байгуулах болон түүний мэдээллийг засварлах эрх мэдлийг эцсийн батлагч нэгэн зэрэг олгоно.\n\nКлуб байгуулах хүсэлт гаргахаасаа өмнө клубын албан тушаалтнуудын хооронд зөвлөлдөх уулзалт хийгдсэн эсэхийг шалгаарай."
+  uz-Latn: "Klub yaratish va uning ma'lumotlarini tahrirlash vakolati bir vaqtning o'zida yakuniy tasdiqlovchi tomonidan beriladi.\n\nTuzishni so'rashdan oldin, iltimos, klub xodimlari o'rtasida maslahatlashuvlar o'tkazilganligiga ishonch hosil qiling."
+  my-MM: "ကလပ်တစ်ခုဖွဲ့စည်းရန်နှင့် ၎င်း၏အချက်အလက်များကို တည်းဖြတ်ရန် အခွင့်အာဏာကို နောက်ဆုံးအတည်ပြုသူက တစ်ပြိုင်နက်တည်း ပေးအပ်ထားသည်။\n\nဖန်တီးရန်တောင်းဆိုခြင်းမပြုမီ ကလပ်အရာရှိများအကြား တိုင်ပင်ဆွေးနွေးမှုပြီးစီးကြောင်း သေချာပါစေ။"
+  desc: "list / create_dialog / description"
+  platforms: [android]
+
+club__list__create_success__snackbar:
+  ko-KR: "관리자 승인 절차가 진행 후, 최종 생성됩니다."
+  en-US: "It will be finally created after the administrator approval process is completed."
+  ja-JP: "管理者承認手順が進行した後、最終作成されます。"
+  zh-Hans: "待管理员审批流程完成后，最终将创建完成。"
+  mn-MN: "Администраторын зөвшөөрлийн үйл явц дууссаны дараа үүнийг эцэст нь үүсгэх болно."
+  uz-Latn: "U nihoyat administrator tasdiqlash jarayoni tugagandan so'ng yaratiladi."
+  my-MM: "၎င်းကို စီမံခန့်ခွဲသူ၏ ခွင့်ပြုချက်လုပ်ငန်းစဉ် ပြီးဆုံးပြီးနောက် နောက်ဆုံးတွင် ဖန်တီးပေးပါမည်။"
+  desc: "list / create_success / snackbar"
+  platforms: [web, android]
+
+club__list__dislike__error:
+  ko-KR: "좋아요 취소에 실패했습니다."
+  en-US: "Failed to cancel the like."
+  ja-JP: "いいねの取り消しに失敗しました。"
+  zh-Hans: "取消点赞失败。"
+  mn-MN: "Таалагдсаныг цуцалж чадсангүй."
+  uz-Latn: "Yoqtirishni bekor qilish amalga oshmadi."
+  my-MM: "လိုက်ခ်ကို ပယ်ဖျက်၍မရပါ။"
+  desc: "list / dislike / error"
+  platforms: [android]
+
+club__list__fetch__error:
+  ko-KR: "동아리 목록을 불러오는데 실패했습니다."
+  en-US: "Failed to load the club list."
+  ja-JP: "サークルリストの読み込みに失敗しました。"
+  zh-Hans: "俱乐部列表加载失败。"
+  mn-MN: "Клубын жагсаалтыг ачаалж чадсангүй."
+  uz-Latn: "Klublar ro'yxatini yuklab bo'lmadi."
+  my-MM: "ကလပ်စာရင်းကို တင်၍မရပါ။"
+  desc: "list / fetch / error"
+  platforms: [android]
+
+club__list__like__error:
+  ko-KR: "좋아요에 실패했습니다."
+  en-US: "Failed to like."
+  ja-JP: "いいねに失敗しました。"
+  zh-Hans: "点赞失败。"
+  mn-MN: "Таалагдаж чадсангүй."
+  uz-Latn: "Yoqtirib bo'lmadi."
+  my-MM: "ကြိုက်နှစ်သက်မှု မအောင်မြင်ခဲ့ပါ။"
+  desc: "list / like / error"
+  platforms: [android]
+
+club__list__recruiting__empty:
+  ko-KR: "모집중인 동아리가 존재하지 않아요."
+  en-US: "There are no clubs currently recruiting."
+  ja-JP: "募集中のサークルは存在しません。"
+  zh-Hans: "目前没有正在招募的俱乐部。"
+  mn-MN: "Одоогоор элсэлт авч буй клуб байхгүй байна."
+  uz-Latn: "Hozircha a'zo qabul qilayotgan klublar yo'q."
+  my-MM: "လက်ရှိတွင် ခေါ်ယူမည့်ကလပ်များ မရှိသေးပါ။"
+  desc: "list / recruiting / empty"
+  platforms: [android]
+
+club__list__recruiting_toggle__label:
+  ko-KR: "모집 중인 동아리"
+  en-US: "Recruiting clubs"
+  ja-JP: "募集中のサークル"
+  zh-Hans: "招募中的俱乐部"
+  mn-MN: "Одоогоор элсэлт авч буй клубууд"
+  uz-Latn: "A'zo qabul qilayotgan klublar"
+  my-MM: "လက်ရှိခေါ်ယူနေသောကလပ်များ"
+  desc: "list / recruiting_toggle / label"
+  platforms: [web, android]
+
+club__list__recruitment_label_always__label:
+  ko-KR: "상시 모집"
+  en-US: "Always recruiting"
+  ja-JP: "常時募集"
+  zh-Hans: "常年招募"
+  mn-MN: "Байнгын элсэлт"
+  uz-Latn: "Doimiy a'zo qabul qilish"
+  my-MM: "ပုံမှန်ခေါ်ယူမှု"
+  desc: "list / recruitment_label_always / label"
+  platforms: [web, android]
+
+club__list__recruitment_label_before__label:
+  ko-KR: "모집 예정"
+  en-US: "Recruitment scheduled"
+  ja-JP: "募集予定"
+  zh-Hans: "招募计划"
+  mn-MN: "Элсэлтийн хуваарь гарсан"
+  uz-Latn: "A'zo qabul qilish rejalashtirilgan"
+  my-MM: "ခေါ်ယူရန်စီစဉ်ထားသည်"
+  desc: "list / recruitment_label_before / label"
+  platforms: [web, android]
+
+club__list__recruitment_label_dday__label:
+  ko-KR: "D-{days}"
+  en-US: "D-{days}"
+  ja-JP: "D-{days}"
+  zh-Hans: "D-{days}"
+  mn-MN: "D-{days}"
+  uz-Latn: "D-{days}"
+  my-MM: "D-{days}"
+  params: { days: int }
+  desc: "list / recruitment_label_dday / label"
+  platforms: [android]
+
+club__list__recruitment_label_finished__label:
+  ko-KR: "마감"
+  en-US: "Closed"
+  ja-JP: "締切"
+  zh-Hans: "已截止"
+  mn-MN: "Хаагдсан"
+  uz-Latn: "Yopilgan"
+  my-MM: "ပိတ်ပြီး"
+  desc: "list / recruitment_label_finished / label"
+  platforms: [web, android]
+
+club__list__search__placeholder:
+  ko-KR: "동아리 명을 입력하세요."
+  en-US: "Please enter the club name."
+  ja-JP: "サークル名を入力してください。"
+  zh-Hans: "请输入俱乐部名称。"
+  mn-MN: "Клубын нэрийг оруулна уу."
+  uz-Latn: "Iltimos, klub nomini kiriting."
+  my-MM: "ကလပ်အမည်ကို ရိုက်ထည့်ပါ။"
+  desc: "list / search / placeholder"
+  platforms: [android]
+
+club__list__search__empty:
+  ko-KR: "{keyword}에 대한\n 검색 결과가 존재하지 않아요."
+  en-US: "There are no search results for {keyword}."
+  ja-JP: "{keyword}の\n 検索結果が存在しません。"
+  zh-Hans: "没有找到与 {keyword} 相关的结果。"
+  mn-MN: "{keyword}-н хайлтын үр дүн байхгүй байна."
+  uz-Latn: "{keyword} uchun hech qanday qidiruv natijalari yo'q."
+  my-MM: "{keyword} အတွက် ရှာဖွေမှုရလဒ်များ မရှိပါ။"
+  params: { keyword: string }
+  desc: "list / search / empty"
+  platforms: [android]
+
+club__list__sort_hits__option:
+  ko-KR: "조회순"
+  en-US: "By Views"
+  ja-JP: "閲覧順"
+  zh-Hans: "按浏览量"
+  mn-MN: "Үзсэн тоогоор"
+  uz-Latn: "Ko'rishlar bo'yicha"
+  my-MM: "ကြည့်ရှုမှုများအလိုက်"
+  desc: "list / sort_hits / option"
+  platforms: [web, android]
+
+club__list__sort_none__option:
+  ko-KR: "생성순"
+  en-US: "Creation order"
+  ja-JP: "作成順"
+  zh-Hans: "创建顺序"
+  mn-MN: "Үүсгэсэн дарааллаар"
+  uz-Latn: "Yaratish tartibi"
+  my-MM: "ဖန်တီးမှု အစီအစဉ်"
+  desc: "list / sort_none / option"
+  platforms: [web, android]
+
+club__list__sort_recruitment_deadline__option:
+  ko-KR: "모집 마감순"
+  en-US: "Recruitment Deadline Order"
+  ja-JP: "募集締切順"
+  zh-Hans: "招募截止日期顺序"
+  mn-MN: "Элсэлтийн эцсийн хугацаа"
+  uz-Latn: "A'zo qabul qilishning oxirgi muddati to'g'risidagi buyruq"
+  my-MM: "ခေါ်ယူမှု နောက်ဆုံးရက် အမိန့်"
+  desc: "list / sort_recruitment_deadline / option"
+  platforms: [web, android]
+
+club__list__sort_recruitment_updated__option:
+  ko-KR: "모집 생성순"
+  en-US: "Recruitment by creation order"
+  ja-JP: "募集作成順"
+  zh-Hans: "按创建顺序"
+  mn-MN: "Үүсгэсэн дарааллаар элсэлт"
+  uz-Latn: "Yaratish buyrug'i bo'yicha a'zo qabul qilish"
+  my-MM: "ဖန်တီးမှုအစီအစဉ်အရ ခေါ်ယူခြင်း"
+  desc: "list / sort_recruitment_updated / option"
+  platforms: [web, android]
+
+club__list__toolbar__title:
+  ko-KR: "동아리"
+  en-US: "Club"
+  ja-JP: "サークル"
+  zh-Hans: "俱乐部"
+  mn-MN: "Клуб"
+  uz-Latn: "Klub"
+  my-MM: "ကလပ်"
+  desc: "list / toolbar / title"
+  platforms: [web, android]
+
+club__modify__cancel__button:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "modify / cancel / button"
+  platforms: [web, android]
+
+club__modify__save__label:
+  ko-KR: "저장하기"
+  en-US: "Save"
+  ja-JP: "保存する"
+  zh-Hans: "保存"
+  mn-MN: "Хадгалах"
+  uz-Latn: "Saqlash"
+  my-MM: "သိမ်းဆည်းပါ"
+  desc: "modify / save / label"
+  platforms: [web]
+
+club__modify__save_changes_confirm__label:
+  ko-KR: "변경 내용을 저장하시겠습니까?"
+  en-US: "Would you like to save your changes?"
+  ja-JP: "変更内容を保存しますか？"
+  zh-Hans: "您是否要保存更改？"
+  mn-MN: "Та өөрчлөлтөө хадгалахыг хүсэж байна уу?"
+  uz-Latn: "O'zgarishlarni saqlamoqchimisiz?"
+  my-MM: "သင့်ရဲ့ ပြောင်းလဲမှုတွေကို သိမ်းဆည်းချင်ပါသလား။"
+  desc: "modify / save_changes_confirm / label"
+  platforms: [web]
+
+club__modify__saved_changes_irreversible__label:
+  ko-KR: "수정한 내용은 저장되며 되돌릴 수 없습니다."
+  en-US: "Your edits are saved and cannot be undone."
+  ja-JP: "変更した内容は保存され、元に戻すことはできません。"
+  zh-Hans: "编辑内容已保存，无法撤销。"
+  mn-MN: "Засварууд хадгалагдсан бөгөөд буцаах боломжгүй."
+  uz-Latn: "Tahrirlangan ma'lumotlar saqlanadi va ularni bekor qilib bo'lmaydi."
+  my-MM: "တည်းဖြတ်မှုများကို သိမ်းဆည်းထားပြီး နောက်ပြန်လှည့်၍မရပါ။"
+  desc: "modify / saved_changes_irreversible / label"
+  platforms: [web]
+
+club__modify__continue_confirm__label:
+  ko-KR: "계속 진행하시겠습니까?"
+  en-US: "Would you like to continue?"
+  ja-JP: "続行しますか？"
+  zh-Hans: "您想继续吗？"
+  mn-MN: "Та үргэлжлүүлэхийг хүсэж байна уу?"
+  uz-Latn: "Davom etmoqchimisiz?"
+  my-MM: "ဆက်လုပ်လိုပါသလား။"
+  desc: "modify / continue_confirm / label"
+  platforms: [web]
+
+club__modify__discard_changes_confirm__label:
+  ko-KR: "변경 내용을 취소하시겠습니까?"
+  en-US: "Would you like to cancel the changes?"
+  ja-JP: "変更をキャンセルしますか？"
+  zh-Hans: "您要取消更改吗？"
+  mn-MN: "Та өөрчлөлтүүдийг цуцлахыг хүсэж байна уу?"
+  uz-Latn: "O'zgarishlarni bekor qilmoqchimisiz?"
+  my-MM: "ပြောင်းလဲမှုများကို ပယ်ဖျက်လိုပါသလား။"
+  desc: "modify / discard_changes_confirm / label"
+  platforms: [web]
+
+club__modify__unsaved_changes_lost__label:
+  ko-KR: "저장하지 않은 변경 내용은 모두 사라집니다."
+  en-US: "All unsaved changes will be lost."
+  ja-JP: "保存していない変更はすべて消えます。"
+  zh-Hans: "所有未保存的更改都将丢失。"
+  mn-MN: "Хадгалаагүй бүх өөрчлөлтүүд устах болно."
+  uz-Latn: "Saqlanmagan barcha o'zgarishlar yo'qoladi."
+  my-MM: "မသိမ်းဆည်းရသေးသော ပြောင်းလဲမှုအားလုံး ဆုံးရှုံးသွားပါမည်။"
+  desc: "modify / unsaved_changes_lost / label"
+  platforms: [web]
+
+club__modify__likes__label:
+  ko-KR: "좋아요 {count}개"
+  en-US: "{count} likes"
+  ja-JP: "いいね{count}件"
+  zh-Hans: "{count}个赞"
+  mn-MN: "{count} таалагдсан"
+  uz-Latn: "{count} ta yoqtirish"
+  my-MM: "{count} ကြိုက်နှစ်သက်မှု"
+  params: { count: int }
+  desc: "modify / likes / label"
+  platforms: [web, android]
+
+club__modify__logo__description:
+  ko-KR: "클릭하여 이미지를\n 변경해주세요.(선택)"
+  en-US: "Please click to change the image. (Optional)"
+  ja-JP: "クリックして画像を\n 変更してください。（選択）"
+  zh-Hans: "请点击更换图片。（可选）"
+  mn-MN: "Зургийг өөрчлөхийн тулд дарна уу. (Заавал биш)"
+  uz-Latn: "Rasmni o'zgartirish uchun bosing. (Ixtiyoriy)"
+  my-MM: "ပုံကိုပြောင်းလဲရန် နှိပ်ပါ။ (ရွေးချယ်နိုင်သည်)"
+  desc: "modify / logo / description"
+  platforms: [android]
+
+club__modify__save__button:
+  ko-KR: "저장"
+  en-US: "Save"
+  ja-JP: "保存"
+  zh-Hans: "保存"
+  mn-MN: "Хадгалах"
+  uz-Latn: "Saqlash"
+  my-MM: "သိမ်းရန်"
+  desc: "modify / save / button"
+  platforms: [web, android]
+
+club__modify__save__error:
+  ko-KR: "동아리 수정에 실패했습니다."
+  en-US: "Failed to edit the club."
+  ja-JP: "サークルの編集に失敗しました。"
+  zh-Hans: "编辑俱乐部信息失败。"
+  mn-MN: "Клубыг засварлаж чадсангүй."
+  uz-Latn: "Klubni tahrirlashda xatolik yuz berdi."
+  my-MM: "ကလပ်ကို တည်းဖြတ်၍မရပါ။"
+  desc: "modify / save / error"
+  platforms: [android]
+
+club__modify__save_dialog__title:
+  ko-KR: "수정 확인"
+  en-US: "Confirm edit"
+  ja-JP: "編集の確認"
+  zh-Hans: "确认编辑"
+  mn-MN: "Засварыг баталгаажуулах"
+  uz-Latn: "Tahrirni tasdiqlang"
+  my-MM: "တည်းဖြတ်မှုကို အတည်ပြုပါ"
+  desc: "modify / save_dialog / title"
+  platforms: [web, android]
+
+club__modify__save_dialog__description:
+  ko-KR: "변경 내용을 저장하시겠습니까?\n 수정한 내용은 저장되며 되돌릴 수 없습니다.\n 계속 진행하시겠습니까?"
+  en-US: "Would you like to save your changes?\n\nYour edits will be saved and cannot be undone.\n\nWould you like to continue?"
+  ja-JP: "変更内容を保存しますか？\n 変更した内容は保存され、元に戻すことはできません。\n 続行しますか？"
+  zh-Hans: "您想保存更改吗？\n\n您的编辑将被保存，且无法撤销。\n\n您想继续吗？"
+  mn-MN: "Та өөрчлөлтөө хадгалахыг хүсэж байна уу?\n\nТаны засварууд хадгалагдах бөгөөд буцаах боломжгүй.\n\nТа үргэлжлүүлэхийг хүсэж байна уу?"
+  uz-Latn: "O'zgarishlaringizni saqlamoqchimisiz?\n\nTahrirlangan ma'lumotlaringiz saqlanadi va ularni bekor qilib bo'lmaydi.\n\nDavom etmoqchimisiz?"
+  my-MM: "သင့်ရဲ့ပြောင်းလဲမှုတွေကို သိမ်းဆည်းချင်ပါသလား။\n\nသင့်ရဲ့တည်းဖြတ်မှုတွေကို သိမ်းဆည်းထားမှာဖြစ်ပြီး နောက်ပြန်လှည့်လို့မရပါဘူး။\n\nဆက်လုပ်ချင်ပါသလား။"
+  desc: "modify / save_dialog / description"
+  platforms: [android]
+
+club__modify__save_dialog__positive:
+  ko-KR: "저장"
+  en-US: "Save"
+  ja-JP: "保存"
+  zh-Hans: "保存"
+  mn-MN: "Хадгалах"
+  uz-Latn: "Saqlash"
+  my-MM: "သိမ်းရန်"
+  desc: "modify / save_dialog / positive"
+  platforms: [web, android]
+
+club__recruit_create__always_recruit__label:
+  ko-KR: "상시 모집"
+  en-US: "Always recruiting"
+  ja-JP: "常時募集"
+  zh-Hans: "常年招募"
+  mn-MN: "Байнгын элсэлт"
+  uz-Latn: "Doimiy a'zo qabul qilish"
+  my-MM: "ပုံမှန်ခေါ်ယူမှု"
+  desc: "recruit_create / always_recruit / label"
+  platforms: [web, android]
+
+club__recruit_create__cancel__button:
+  ko-KR: "생성 취소"
+  en-US: "Cancel creation"
+  ja-JP: "作成をキャンセル"
+  zh-Hans: "取消创建"
+  mn-MN: "Үүсгэхийг цуцлах"
+  uz-Latn: "Yaratishni bekor qilish"
+  my-MM: "ဖန်တီးမှုကို ပယ်ဖျက်ပါ"
+  desc: "recruit_create / cancel / button"
+  platforms: [web, android]
+
+club__recruit_create__cancel_dialog__description:
+  ko-KR: "생성을 취소하시겠어요?\n 작성하신 내용은 모두 사라져요."
+  en-US: "Would you like to cancel the creation?\n\nAll the content you wrote will disappear."
+  ja-JP: "作成をキャンセルしますか？\n 作成した内容はすべて消えます。"
+  zh-Hans: "您要取消创建吗？\n\n您创建的所有内容都将消失。"
+  mn-MN: "Та үүсгэхийг цуцлахыг хүсэж байна уу?\n\nТаны бичсэн бүх контент алга болно."
+  uz-Latn: "Yaratishni bekor qilmoqchimisiz?\n\nSiz yozgan barcha kontent yo'qoladi."
+  my-MM: "ဖန်တီးမှုကို ပယ်ဖျက်လိုပါသလား။\n\nသင်ရေးသားထားသော အကြောင်းအရာအားလုံး ပျောက်ကွယ်သွားပါမည်။"
+  desc: "recruit_create / cancel_dialog / description"
+  platforms: [web, android]
+
+club__recruit_create__cancel_dialog__positive:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "recruit_create / cancel_dialog / positive"
+  platforms: [web, android]
+
+club__recruit_create__cancel_dialog__negative:
+  ko-KR: "계속 생성"
+  en-US: "Continue creating"
+  ja-JP: "作成を続ける"
+  zh-Hans: "继续创建"
+  mn-MN: "Үргэлжлүүлэн үүсгэх"
+  uz-Latn: "Yaratishda davom eting"
+  my-MM: "ဆက်ဖန်တီးရန်"
+  desc: "recruit_create / cancel_dialog / negative"
+  platforms: [web, android]
+
+club__recruit_create__confirm_create__title:
+  ko-KR: "생성 확인"
+  en-US: "Confirm creation"
+  ja-JP: "作成確認"
+  zh-Hans: "确认创建"
+  mn-MN: "Үүсгэхийг баталгаажуулах"
+  uz-Latn: "Yaratilishni tasdiqlang"
+  my-MM: "ဖန်တီးမှုကို အတည်ပြုပါ"
+  desc: "recruit_create / confirm_create / title"
+  platforms: [web]
+
+club__recruit_create__confirm_edit__title:
+  ko-KR: "수정 확인"
+  en-US: "Confirm edit"
+  ja-JP: "編集の確認"
+  zh-Hans: "确认编辑"
+  mn-MN: "Засварыг баталгаажуулах"
+  uz-Latn: "Tahrirni tasdiqlang"
+  my-MM: "တည်းဖြတ်မှုကို အတည်ပြုပါ"
+  desc: "recruit_create / confirm_edit / title"
+  platforms: [web]
+
+club__recruit_create__delete_recruitment__title:
+  ko-KR: "모집 공고 삭제"
+  en-US: "Delete recruitment notice"
+  ja-JP: "募集通知の削除"
+  zh-Hans: "删除招募公告"
+  mn-MN: "Элсэлтийн мэдэгдлийг устгах"
+  uz-Latn: "A'zo qabul qilish to'g'risidagi bildirishnomani o'chirish"
+  my-MM: "ခေါ်ယူမှုအကြောင်းကြားစာကို ဖျက်ပါ"
+  desc: "recruit_create / delete_recruitment / title"
+  platforms: [web]
+
+club__recruit_create__save_changes_confirm__label:
+  ko-KR: "변경 내용을 저장하시겠어요?"
+  en-US: "Would you like to save your changes?"
+  ja-JP: "変更内容を保存しますか？"
+  zh-Hans: "您是否要保存更改？"
+  mn-MN: "Та өөрчлөлтөө хадгалахыг хүсэж байна уу?"
+  uz-Latn: "O'zgarishlarni saqlamoqchimisiz?"
+  my-MM: "သင့်ရဲ့ ပြောင်းလဲမှုတွေကို သိမ်းဆည်းချင်ပါသလား။"
+  desc: "recruit_create / save_changes_confirm / label"
+  platforms: [web]
+
+club__recruit_create__saved_changes_irreversible__label:
+  ko-KR: "수정한 내용은 저장되며 되돌릴 수 없어요."
+  en-US: "Your edits are saved and cannot be undone."
+  ja-JP: "変更した内容は保存され、元に戻せません。"
+  zh-Hans: "编辑内容已保存，无法撤销。"
+  mn-MN: "Засварууд хадгалагдсан бөгөөд буцаах боломжгүй."
+  uz-Latn: "Tahrirlangan ma'lumotlar saqlanadi va ularni bekor qilib bo'lmaydi."
+  my-MM: "တည်းဖြတ်မှုများကို သိမ်းဆည်းထားပြီး နောက်ပြန်လှည့်၍မရပါ။"
+  desc: "recruit_create / saved_changes_irreversible / label"
+  platforms: [web]
+
+club__recruit_create__continue_confirm__label:
+  ko-KR: "계속 진행하시겠어요?"
+  en-US: "Would you like to continue?"
+  ja-JP: "続行しますか？"
+  zh-Hans: "您想继续吗？"
+  mn-MN: "Та үргэлжлүүлэхийг хүсэж байна уу?"
+  uz-Latn: "Davom etmoqchimisiz?"
+  my-MM: "ဆက်လုပ်လိုပါသလား။"
+  desc: "recruit_create / continue_confirm / label"
+  platforms: [web]
+
+club__recruit_create__discard_changes_confirm__label:
+  ko-KR: "변경 내용을 취소하시겠어요?"
+  en-US: "Would you like to cancel the changes?"
+  ja-JP: "変更をキャンセルしてもよろしいですか？"
+  zh-Hans: "您要取消更改吗？"
+  mn-MN: "Та өөрчлөлтүүдийг цуцлахыг хүсэж байна уу?"
+  uz-Latn: "O'zgarishlarni bekor qilmoqchimisiz?"
+  my-MM: "ပြောင်းလဲမှုများကို ပယ်ဖျက်လိုပါသလား။"
+  desc: "recruit_create / discard_changes_confirm / label"
+  platforms: [web]
+
+club__recruit_create__unsaved_changes_lost__label:
+  ko-KR: "저장하지 않은 변경 내용은 모두 사라져요."
+  en-US: "All unsaved changes will disappear."
+  ja-JP: "保存していない変更はすべて消えます。"
+  zh-Hans: "所有未保存的更改都将消失。"
+  mn-MN: "Хадгалаагүй бүх өөрчлөлтүүд алга болно."
+  uz-Latn: "Saqlanmagan barcha o'zgarishlar yo'qoladi."
+  my-MM: "မသိမ်းဆည်းရသေးသော ပြောင်းလဲမှုအားလုံး ပျောက်ကွယ်သွားပါမည်။"
+  desc: "recruit_create / unsaved_changes_lost / label"
+  platforms: [web]
+
+club__recruit_create__delete_recruitment_confirm__label:
+  ko-KR: "모집 공고를 삭제하시겠어요?"
+  en-US: "Would you like to delete the recruitment notice?"
+  ja-JP: "募集のお知らせを削除しますか？"
+  zh-Hans: "您想删除招募公告吗？"
+  mn-MN: "Та элсэлтийн мэдэгдлийг устгахыг хүсэж байна уу?"
+  uz-Latn: "A'zo qabul qilish to'g'risidagi bildirishnomani o'chirib tashlamoqchimisiz?"
+  my-MM: "ခေါ်ယူမှု အကြောင်းကြားစာကို ဖျက်ပစ်ချင်ပါသလား။"
+  desc: "recruit_create / delete_recruitment_confirm / label"
+  platforms: [web]
+
+club__recruit_create__delete_irreversible__label:
+  ko-KR: "모집 공고가 삭제되며 되돌릴 수 없어요."
+  en-US: "The recruitment notice will be deleted and cannot be undone."
+  ja-JP: "募集のお知らせは削除され、元に戻せません。"
+  zh-Hans: "招募公告将被删除，且无法撤销。"
+  mn-MN: "Элсэлтийн мэдэгдлийг устгасан бөгөөд буцаах боломжгүй."
+  uz-Latn: "A'zo qabul qilish to'g'risidagi bildirishnoma o'chirildi va uni bekor qilib bo'lmaydi."
+  my-MM: "ခေါ်ယူမှုအကြောင်းကြားစာကို ဖျက်လိုက်ပါပြီ၊ ပြန်ပြင်လို့ မရတော့ပါဘူး။"
+  desc: "recruit_create / delete_irreversible / label"
+  platforms: [web]
+
+club__recruit_create__create_with_content_confirm__label:
+  ko-KR: "작성하신 내용으로\n 생성하시겠어요?"
+  en-US: "Would you like to create it using the content you wrote?"
+  ja-JP: "作成した内容で\n 作成しますか？"
+  zh-Hans: "您想用您撰写的内容来创建它吗？"
+  mn-MN: "Та бичсэн контентоо ашиглан үүнийг бүтээхийг хүсэж байна уу?"
+  uz-Latn: "Siz yozgan kontentdan foydalanib uni yaratmoqchimisiz?"
+  my-MM: "မင်းရေးထားတဲ့ အကြောင်းအရာကို အသုံးပြုပြီး ဖန်တီးချင်လား။"
+  desc: "recruit_create / create_with_content_confirm / label"
+  platforms: [web]
+
+club__recruit_create__modal_cancel__button:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "recruit_create / modal_cancel / button"
+  platforms: [web]
+
+club__recruit_create__continue__button:
+  ko-KR: "계속하기"
+  en-US: "Continue"
+  ja-JP: "続ける"
+  zh-Hans: "继续"
+  mn-MN: "Үргэлжлүүлэх"
+  uz-Latn: "Davom etish"
+  my-MM: "ဆက်လုပ်ပါ"
+  desc: "recruit_create / continue / button"
+  platforms: [web]
+
+club__recruit_create__content__placeholder:
+  ko-KR: "상세 내용을 적어주세요."
+  en-US: "Please write down the details."
+  ja-JP: "詳細を書いてください。"
+  zh-Hans: "请记下详细信息。"
+  mn-MN: "Дэлгэрэнгүй мэдээллийг бичнэ үү."
+  uz-Latn: "Iltimos, tafsilotlarni yozib qo'ying."
+  my-MM: "အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။"
+  desc: "recruit_create / content / placeholder"
+  platforms: [web, android]
+
+club__recruit_create__deadline__label:
+  ko-KR: "모집 기한"
+  en-US: "Recruitment Deadline"
+  ja-JP: "募集期限"
+  zh-Hans: "招募截止日期"
+  mn-MN: "Элсэлтийн эцсийн хугацаа"
+  uz-Latn: "A'zo qabul qilishning oxirgi muddati"
+  my-MM: "ခေါ်ယူမှု နောက်ဆုံးရက်"
+  desc: "recruit_create / deadline / label"
+  platforms: [web, android]
+
+club__recruit_create__image__description:
+  ko-KR: "클릭하여 사진을\n 업로드해주세요."
+  en-US: "Please click to upload a photo."
+  ja-JP: "クリックして写真を\n アップロードしてください。"
+  zh-Hans: "请点击上传照片。"
+  mn-MN: "Зураг байршуулахын тулд дарна уу."
+  uz-Latn: "Rasm yuklash uchun bosing."
+  my-MM: "ဓာတ်ပုံတစ်ပုံ အပ်လုဒ်လုပ်ရန် နှိပ်ပါ။"
+  desc: "recruit_create / image / description"
+  platforms: [web, android]
+
+club__recruit_create__image__caption:
+  ko-KR: "4:5 비율로 업로드 해주세요.\n 사진을 클릭하여 수정할 수 있습니다."
+  en-US: "Please upload in a 4:5 aspect ratio.\n\nYou can edit the photo by clicking on it."
+  ja-JP: "4:5の割合でアップロードしてください。\n 写真をクリックして編集できます。"
+  zh-Hans: "请上传4:5宽高比的图片。\n\n您可以点击图片进行编辑。"
+  mn-MN: "4:5 харьцаатайгаар байршуулна уу.\n\nТа зургийг дээр нь дарж засварлаж болно."
+  uz-Latn: "Iltimos, 4:5 tomonlar nisbatida yuklang.\n\nSuratni ustiga bosish orqali tahrirlashingiz mumkin."
+  my-MM: "ကျေးဇူးပြု၍ ၄:၅ အချိုးဖြင့် အပ်လုဒ်လုပ်ပါ။\n\nဓာတ်ပုံကို နှိပ်ခြင်းဖြင့် တည်းဖြတ်နိုင်ပါသည်။"
+  desc: "recruit_create / image / caption"
+  platforms: [web, android]
+
+club__recruit_create__click_or_drag_photo__label:
+  ko-KR: "클릭하거나 사진을 드래그해"
+  en-US: "Click or drag the photo"
+  ja-JP: "クリックするか写真をドラッグして"
+  zh-Hans: "点击或拖动照片"
+  mn-MN: "Зургийг дарах эсвэл чирнэ үү"
+  uz-Latn: "Suratni bosing yoki sudrab torting"
+  my-MM: "ဓာတ်ပုံကို နှိပ်ပါ သို့မဟုတ် ဆွဲယူပါ"
+  desc: "recruit_create / click_or_drag_photo / label"
+  platforms: [web]
+
+club__recruit_create__please_upload__label:
+  ko-KR: "업로드 해주세요."
+  en-US: "Please upload it."
+  ja-JP: "アップロードしてください。"
+  zh-Hans: "请上传。"
+  mn-MN: "Үүнийг байршуулна уу."
+  uz-Latn: "Iltimos, uni yuklang."
+  my-MM: "ကျေးဇူးပြု၍ အပ်လုဒ်လုပ်ပါ။"
+  desc: "recruit_create / please_upload / label"
+  platforms: [web]
+
+club__recruit_create__click_image_to_delete__content_description:
+  ko-KR: "이미지 클릭 시 삭제"
+  en-US: "Delete when you click the image"
+  ja-JP: "画像をクリックすると削除"
+  zh-Hans: "点击图片即可删除"
+  mn-MN: "Зураг дээр дарахад устгана уу"
+  uz-Latn: "Rasmni bosganingizda o'chirish"
+  my-MM: "ပုံကို နှိပ်လိုက်တဲ့အခါ ဖျက်ပစ်ပါ"
+  desc: "recruit_create / click_image_to_delete / content_description"
+  platforms: [web]
+
+club__recruit_create__club_image_preview__content_description:
+  ko-KR: "동아리 이미지 미리보기"
+  en-US: "Club Image Preview"
+  ja-JP: "サークル画像のプレビュー"
+  zh-Hans: "俱乐部图片预览"
+  mn-MN: "Клубын зургийн урьдчилсан тойм"
+  uz-Latn: "Klub rasmini oldindan ko'rish"
+  my-MM: "ကလပ်ပုံရိပ် အစမ်းကြည့်ရှုခြင်း"
+  desc: "recruit_create / club_image_preview / content_description"
+  platforms: [web]
+
+club__recruit_create__upload_club_image__content_description:
+  ko-KR: "동아리 이미지 업로드"
+  en-US: "Upload club image"
+  ja-JP: "サークル画像をアップロード"
+  zh-Hans: "上传俱乐部图片"
+  mn-MN: "Клубын зургийг байршуулах"
+  uz-Latn: "Klub rasmini yuklash"
+  my-MM: "ကလပ်ပုံကို အပ်လုဒ်လုပ်ပါ"
+  desc: "recruit_create / upload_club_image / content_description"
+  platforms: [web]
+
+club__recruit_create__create_recruitment__title:
+  ko-KR: "모집 생성"
+  en-US: "Recruitment creation"
+  ja-JP: "募集の作成"
+  zh-Hans: "创建招募"
+  mn-MN: "Элсэлт үйл ажиллагааг бий болгох"
+  uz-Latn: "A'zo qabul qilish tizimini yaratish"
+  my-MM: "ခေါ်ယူမှု ဖန်တီးခြင်း"
+  desc: "recruit_create / create_recruitment / title"
+  platforms: [web]
+
+club__recruit_create__creation_complete__label:
+  ko-KR: "생성 완료"
+  en-US: "Creation complete"
+  ja-JP: "作成完了"
+  zh-Hans: "创建完成"
+  mn-MN: "Үүсгэж дууслаа"
+  uz-Latn: "Yaratish tugallandi"
+  my-MM: "ဖန်တီးမှု ပြီးစီးပါပြီ"
+  desc: "recruit_create / creation_complete / label"
+  platforms: [web]
+
+club__recruit_create__recruitment_deadline__label:
+  ko-KR: "모집기한"
+  en-US: "Recruitment period"
+  ja-JP: "募集期限"
+  zh-Hans: "招募期限"
+  mn-MN: "Элсэлтийн хугацаа"
+  uz-Latn: "A'zo qabul qilish davri"
+  my-MM: "ခေါ်ယူမှုကာလ"
+  desc: "recruit_create / recruitment_deadline / label"
+  platforms: [web]
+
+club__recruit_create__create__label:
+  ko-KR: "생성 하기"
+  en-US: "Create"
+  ja-JP: "作成する"
+  zh-Hans: "创建"
+  mn-MN: "Үүсгэх"
+  uz-Latn: "Yaratish"
+  my-MM: "ဖန်တီးပါ"
+  desc: "recruit_create / create / label"
+  platforms: [web]
+
+club__recruit_create__request__button:
+  ko-KR: "생성 하기"
+  en-US: "Create"
+  ja-JP: "作成する"
+  zh-Hans: "创建"
+  mn-MN: "Үүсгэх"
+  uz-Latn: "Yaratish"
+  my-MM: "ဖန်တီးပါ"
+  desc: "recruit_create / request / button"
+  platforms: [web, android]
+
+club__recruit_create__request__error:
+  ko-KR: "모집 생성에 실패했습니다."
+  en-US: "Failed to create recruitment."
+  ja-JP: "募集の作成に失敗しました。"
+  zh-Hans: "创建招募失败。"
+  mn-MN: "Элсэлт үүсгэж чадсангүй."
+  uz-Latn: "A'zo qabul qilish jarayoni amalga oshmadi."
+  my-MM: "ခေါ်ယူမှု မပြုလုပ်နိုင်ခဲ့ပါ။"
+  desc: "recruit_create / request / error"
+  platforms: [android]
+
+club__recruit_create__request_dialog__description:
+  ko-KR: "작성하신 내용으로\n 생성하시겠어요?"
+  en-US: "Would you like to create it using the content you wrote?"
+  ja-JP: "作成した内容で\n 作成しますか？"
+  zh-Hans: "您想用您撰写的内容来创建它吗？"
+  mn-MN: "Та бичсэн контентоо ашиглан үүнийг бүтээхийг хүсэж байна уу?"
+  uz-Latn: "Siz yozgan kontentdan foydalanib uni yaratmoqchimisiz?"
+  my-MM: "မင်းရေးထားတဲ့ အကြောင်းအရာကို အသုံးပြုပြီး ဖန်တီးချင်လား။"
+  desc: "recruit_create / request_dialog / description"
+  platforms: [web, android]
+
+club__recruit_create__request_dialog__positive:
+  ko-KR: "생성하기"
+  en-US: "Create"
+  ja-JP: "作成する"
+  zh-Hans: "创建"
+  mn-MN: "Үүсгэх"
+  uz-Latn: "Yaratish"
+  my-MM: "ဖန်တီးပါ"
+  desc: "recruit_create / request_dialog / positive"
+  platforms: [web, android]
+
+club__recruit_create__request_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "recruit_create / request_dialog / negative"
+  platforms: [android]
+
+club__recruit_create__toolbar__title:
+  ko-KR: "동아리 모집 생성"
+  en-US: "Create club recruitment"
+  ja-JP: "サークル募集の作成"
+  zh-Hans: "创建俱乐部招募"
+  mn-MN: "Клубын элсэлт үүсгэх"
+  uz-Latn: "Klubning a'zo qabul qilishini yarating"
+  my-MM: "ကလပ်ခေါ်ယူမှုဖန်တီးပါ"
+  desc: "recruit_create / toolbar / title"
+  platforms: [android]
+
+club__recruit_create__use_post_new_recruitment__toast:
+  ko-KR: "동아리 모집이 생성되었습니다."
+  en-US: "A club recruitment has been created."
+  ja-JP: "サークル募集が作成されました。"
+  zh-Hans: "俱乐部招募已创建。"
+  mn-MN: "Клубын элсэлт үүссэн."
+  uz-Latn: "Klub uchun a'zo qabul qilish e'lon qilindi."
+  my-MM: "ကလပ်အသင်း ခေါ်ယူမှုတစ်ခု ဖန်တီးပြီးပါပြီ။"
+  desc: "recruit_create / use_post_new_recruitment / toast"
+  platforms: [web]
+
+club__recruit_modify__cancel__button:
+  ko-KR: "수정 취소"
+  en-US: "Cancel edit"
+  ja-JP: "編集をキャンセル"
+  zh-Hans: "取消编辑"
+  mn-MN: "Засварыг цуцлах"
+  uz-Latn: "Tahrirni bekor qilish"
+  my-MM: "တည်းဖြတ်မှုကို ပယ်ဖျက်ပါ"
+  desc: "recruit_modify / cancel / button"
+  platforms: [web, android]
+
+club__recruit_modify__cancel_dialog__description:
+  ko-KR: "수정을 취소하시겠어요?\n 작성하신 내용은 모두 사라져요."
+  en-US: "Would you like to cancel the edit?\n\nAll the content you wrote will be lost."
+  ja-JP: "編集をキャンセルしてもよろしいですか？\n 作成した内容はすべて消えます。"
+  zh-Hans: "您要取消编辑吗？\n\n您编辑的所有内容都将丢失。"
+  mn-MN: "Та засварыг цуцлахыг хүсэж байна уу?\n\nТаны бичсэн бүх контент устах болно."
+  uz-Latn: "Tahrirni bekor qilmoqchimisiz?\n\nSiz yozgan barcha kontent yo'qoladi."
+  my-MM: "တည်းဖြတ်မှုကို ပယ်ဖျက်လိုပါသလား။\n\nသင်ရေးသားထားသော အကြောင်းအရာအားလုံး ပျောက်ဆုံးသွားပါမည်။"
+  desc: "recruit_modify / cancel_dialog / description"
+  platforms: [android]
+
+club__recruit_modify__cancel_dialog__positive:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "recruit_modify / cancel_dialog / positive"
+  platforms: [android]
+
+club__recruit_modify__cancel_dialog__negative:
+  ko-KR: "계속 편집"
+  en-US: "Continue editing"
+  ja-JP: "編集を続ける"
+  zh-Hans: "继续编辑"
+  mn-MN: "Засварлахыг үргэлжлүүлэх"
+  uz-Latn: "Tahrirlashni davom ettirish"
+  my-MM: "ဆက်လက်တည်းဖြတ်ပါ"
+  desc: "recruit_modify / cancel_dialog / negative"
+  platforms: [android]
+
+club__recruit_modify__edit_recruitment__title:
+  ko-KR: "모집 수정"
+  en-US: "Edit recruitment"
+  ja-JP: "募集編集"
+  zh-Hans: "编辑招募"
+  mn-MN: "Элсэлтийн засвар"
+  uz-Latn: "A'zo qabul qilishni tahrirlash"
+  my-MM: "ခေါ်ယူမှု တည်းဖြတ်ခြင်း"
+  desc: "recruit_modify / edit_recruitment / title"
+  platforms: [web]
+
+club__recruit_modify__recruitment_deadline__label:
+  ko-KR: "모집기한"
+  en-US: "Recruitment period"
+  ja-JP: "募集期限"
+  zh-Hans: "招募期限"
+  mn-MN: "Элсэлтийн хугацаа"
+  uz-Latn: "A'zo qabul qilish davri"
+  my-MM: "ခေါ်ယူမှုကာလ"
+  desc: "recruit_modify / recruitment_deadline / label"
+  platforms: [web]
+
+club__recruit_modify__always_recruiting__label:
+  ko-KR: "상시 모집"
+  en-US: "Always recruiting"
+  ja-JP: "常時募集"
+  zh-Hans: "常年招募"
+  mn-MN: "Байнгын элсэлт"
+  uz-Latn: "Doimiy a'zo qabul qilish"
+  my-MM: "ပုံမှန်ခေါ်ယူမှု"
+  desc: "recruit_modify / always_recruiting / label"
+  platforms: [web]
+
+club__recruit_modify__cancel_edit__button:
+  ko-KR: "수정 취소"
+  en-US: "Cancel edit"
+  ja-JP: "編集をキャンセル"
+  zh-Hans: "取消编辑"
+  mn-MN: "Засварыг цуцлах"
+  uz-Latn: "Tahrirni bekor qilish"
+  my-MM: "တည်းဖြတ်မှုကို ပယ်ဖျက်ပါ"
+  desc: "recruit_modify / cancel_edit / button"
+  platforms: [web]
+
+club__recruit_modify__complete_edit__button:
+  ko-KR: "수정 완료"
+  en-US: "Done editing"
+  ja-JP: "編集完了"
+  zh-Hans: "编辑完成"
+  mn-MN: "Засвар дууссан"
+  uz-Latn: "Tahrirlash tugallandi"
+  my-MM: "တည်းဖြတ်ပြီးပါပြီ"
+  desc: "recruit_modify / complete_edit / button"
+  platforms: [web]
+
+club__recruit_modify__load__error:
+  ko-KR: "기존 모집 정보를 불러오지 못했습니다."
+  en-US: "Unable to load existing recruitment information."
+  ja-JP: "既存の募集情報を読み込めませんでした。"
+  zh-Hans: "无法加载现有招募信息。"
+  mn-MN: "Одоо байгаа элсэлт мэдээллийг ачаалах боломжгүй байна."
+  uz-Latn: "Mavjud a'zo qabul qilish ma'lumotlarini yuklab bo'lmadi."
+  my-MM: "လက်ရှိ ခေါ်ယူမှု အချက်အလက်များကို တင်၍မရပါ။"
+  desc: "recruit_modify / load / error"
+  platforms: [android]
+
+club__recruit_modify__request__button:
+  ko-KR: "수정 하기"
+  en-US: "Edit"
+  ja-JP: "編集する"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "recruit_modify / request / button"
+  platforms: [web, android]
+
+club__recruit_modify__request_dialog__description:
+  ko-KR: "작성하신 내용으로\n 수정하시겠어요?"
+  en-US: "Would you like to edit it with the content you wrote?"
+  ja-JP: "作成した内容で\n 編集しますか？"
+  zh-Hans: "您想用您写的内容编辑它吗？"
+  mn-MN: "Та үүнийг өөрийн бичсэн контентоор засварлахыг хүсэж байна уу?"
+  uz-Latn: "Uni o'zingiz yozgan kontent bilan tahrirlamoqchimisiz?"
+  my-MM: "မင်းရေးထားတဲ့ အကြောင်းအရာနဲ့ တည်းဖြတ်ချင်လား။"
+  desc: "recruit_modify / request_dialog / description"
+  platforms: [android]
+
+club__recruit_modify__request_dialog__positive:
+  ko-KR: "수정하기"
+  en-US: "Edit"
+  ja-JP: "編集する"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "recruit_modify / request_dialog / positive"
+  platforms: [android]
+
+club__recruit_modify__request_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "recruit_modify / request_dialog / negative"
+  platforms: [android]
+
+club__recruit_modify__use_put_club_recruitment__toast:
+  ko-KR: "동아리 모집 수정 요청이 완료되었습니다."
+  en-US: "The club recruitment edit request has been completed."
+  ja-JP: "サークル募集編集依頼が完了しました。"
+  zh-Hans: "编辑俱乐部招募的申请已完成。"
+  mn-MN: "Клубын элсэлтийн засварын хүсэлтийг биелүүлсэн."
+  uz-Latn: "Klubni a'zo qabul qilish bo'yicha tahrirlash so'rovi bajarildi."
+  my-MM: "ကလပ်အသင်း ခေါ်ယူမှု တည်းဖြတ်ချက် တောင်းဆိုမှု ပြီးမြောက်ပါပြီ။"
+  desc: "recruit_modify / use_put_club_recruitment / toast"
+  platforms: [web]
+
+club__widget__category_academic__label:
+  ko-KR: "학술"
+  en-US: "Academic"
+  ja-JP: "学術"
+  zh-Hans: "学术"
+  mn-MN: "Академик"
+  uz-Latn: "Akademik"
+  my-MM: "ပညာရေးဆိုင်ရာ"
+  desc: "widget / category_academic / label"
+  platforms: [web, android]
+
+club__widget__category_hobby__label:
+  ko-KR: "취미"
+  en-US: "Hobby"
+  ja-JP: "趣味"
+  zh-Hans: "爱好"
+  mn-MN: "Хобби"
+  uz-Latn: "Sevimli mashg'ulot"
+  my-MM: "ဝါသနာ"
+  desc: "widget / category_hobby / label"
+  platforms: [web, android]
+
+club__widget__category_performance__label:
+  ko-KR: "공연"
+  en-US: "Performance"
+  ja-JP: "公演"
+  zh-Hans: "演出"
+  mn-MN: "Тоглолт"
+  uz-Latn: "Sahna chiqishlari"
+  my-MM: "ဖျော်ဖြေပွဲ"
+  desc: "widget / category_performance / label"
+  platforms: [web, android]
+
+club__widget__category_religious__label:
+  ko-KR: "종교"
+  en-US: "Religion"
+  ja-JP: "宗教"
+  zh-Hans: "宗教"
+  mn-MN: "Шашин шүтлэг"
+  uz-Latn: "Din"
+  my-MM: "ဘာသာတရား"
+  desc: "widget / category_religious / label"
+  platforms: [web, android]
+
+club__widget__category_sports__label:
+  ko-KR: "운동"
+  en-US: "Sports"
+  ja-JP: "運動"
+  zh-Hans: "体育"
+  mn-MN: "Спорт"
+  uz-Latn: "Sport"
+  my-MM: "အားကစား"
+  desc: "widget / category_sports / label"
+  platforms: [web, android]
+
+club__widget__club_list__title:
+  ko-KR: "동아리 목록"
+  en-US: "Club List"
+  ja-JP: "サークル一覧"
+  zh-Hans: "俱乐部列表"
+  mn-MN: "Клубын жагсаалт"
+  uz-Latn: "Klublar ro'yxati"
+  my-MM: "ကလပ်စာရင်း"
+  desc: "widget / club_list / title"
+  platforms: [android]
+
+club__widget__go__button:
+  ko-KR: "바로가기"
+  en-US: "Shortcut"
+  ja-JP: "ショートカット"
+  zh-Hans: "捷径"
+  mn-MN: "Товчлол"
+  uz-Latn: "Yorliq"
+  my-MM: "အတိုကောက်"
+  desc: "widget / go / button"
+  platforms: [android]
+
+club__widget__popular_club__title:
+  ko-KR: "인기 동아리"
+  en-US: "Popular club"
+  ja-JP: "人気サークル"
+  zh-Hans: "热门俱乐部"
+  mn-MN: "Алдартай клуб"
+  uz-Latn: "Ommabop klub"
+  my-MM: "လူကြိုက်များသောကလပ်"
+  desc: "widget / popular_club / title"
+  platforms: [android]
+
+club__widget__toolbar__title:
+  ko-KR: "동아리"
+  en-US: "Club"
+  ja-JP: "サークル"
+  zh-Hans: "俱乐部"
+  mn-MN: "Клуб"
+  uz-Latn: "Klub"
+  my-MM: "ကလပ်"
+  desc: "widget / toolbar / title"
+  platforms: [android]
+
+club__common__date_picker__format:
+  ko-KR: "{year}년\n {month}월 {day}일 ({dayOfWeek})"
+  en-US: "{dayOfWeek}, {month}/{day}/{year}"
+  ja-JP: "{year}年{month}月{day}日（{dayOfWeek}）"
+  zh-Hans: "{year}年{month}月{day}日（{dayOfWeek}）"
+  mn-MN: "{year} оны {month} сарын {day} ({dayOfWeek})"
+  uz-Latn: "{year}-yil {day}.{month} ({dayOfWeek})"
+  my-MM: "{year} ခုနှစ် {month} လ {day} ရက် ({dayOfWeek})"
+  params: { year: int, month: int, day: int, dayOfWeek: string }
+  desc: "common / date_picker / format"
+  platforms: [android]
+
+club__common__dialog__positive:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "common / dialog / positive"
+  platforms: [web, android]
+
+club__common__dialog__negative:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "common / dialog / negative"
+  platforms: [web, android]
+
+club__common__image_upload__error:
+  ko-KR: "이미지 업로드에 실패했습니다."
+  en-US: "Failed to upload image."
+  ja-JP: "画像のアップロードに失敗しました。"
+  zh-Hans: "图片上传失败。"
+  mn-MN: "Зураг байршуулж чадсангүй."
+  uz-Latn: "Rasmni yuklashda xatolik yuz berdi."
+  my-MM: "ပုံကို အပ်လုဒ်လုပ်၍မရပါ။"
+  desc: "common / image_upload / error"
+  platforms: [android]
+
+club__common__login_dialog__title:
+  ko-KR: "로그인이 필요한 기능입니다."
+  en-US: "This feature requires a login."
+  ja-JP: "ログインが必要な機能です。"
+  zh-Hans: "此功能需要登录。"
+  mn-MN: "Энэ функц нь нэвтрэх шаардлагатай."
+  uz-Latn: "Bu funksiya tizimga kirishni talab qiladi."
+  my-MM: "ဤအင်္ဂါရပ်သည် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "common / login_dialog / title"
+  platforms: [android]
+
+club__common__login_dialog__description:
+  ko-KR: "로그인 하시겠어요?"
+  en-US: "Would you like to log in?"
+  ja-JP: "ログインしますか？"
+  zh-Hans: "您想登录吗？"
+  mn-MN: "Та нэвтрэхийг хүсэж байна уу?"
+  uz-Latn: "Tizimga kirishni xohlaysizmi?"
+  my-MM: "လော့ဂ်အင်ဝင်လိုပါသလား။"
+  desc: "common / login_dialog / description"
+  platforms: [android]
+
+club__common__login_dialog__positive:
+  ko-KR: "로그인하기"
+  en-US: "Log in"
+  ja-JP: "ログインする"
+  zh-Hans: "登录"
+  mn-MN: "Нэвтрэх"
+  uz-Latn: "Tizimga kirish"
+  my-MM: "လော့ဂ်အင်"
+  desc: "common / login_dialog / positive"
+  platforms: [android]
+
+club__common__required_field__error:
+  ko-KR: "필수 입력란입니다."
+  en-US: "This is a required field."
+  ja-JP: "必須フィールドです。"
+  zh-Hans: "这是必填项。"
+  mn-MN: "Энэ бол заавал бөглөх талбар юм."
+  uz-Latn: "Bu majburiy maydon."
+  my-MM: "ဒါက မဖြစ်မနေဖြည့်ရမယ့် အကွက်ပါ။"
+  desc: "common / required_field / error"
+  platforms: [web, android]
+
+club__common__time_picker__title:
+  ko-KR: "시간을 선택해주세요."
+  en-US: "Please select a time."
+  ja-JP: "時間を選択してください。"
+  zh-Hans: "请选择时间。"
+  mn-MN: "Цаг сонгоно уу."
+  uz-Latn: "Iltimos, vaqtni tanlang."
+  my-MM: "အချိန်တစ်ခု ရွေးချယ်ပါ။"
+  desc: "common / time_picker / title"
+  platforms: [web, android]
+
+club__common__time_picker__format:
+  ko-KR: "{hour}:{minute}"
+  en-US: "{hour}:{minute}"
+  ja-JP: "{hour}:{minute}"
+  zh-Hans: "{hour}:{minute}"
+  mn-MN: "{hour}:{minute}"
+  uz-Latn: "{hour}:{minute}"
+  my-MM: "{hour}:{minute}"
+  params: { hour: string, minute: string }
+  desc: "common / time_picker / format"
+  platforms: [android]
