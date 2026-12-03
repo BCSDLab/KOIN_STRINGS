@@ -1,0 +1,3092 @@
+lostitem__chat__block_check_modal__button:
+  ko-KR: "차단하기"
+  en-US: "Block"
+  ja-JP: "ブロックする"
+  zh-Hans: "屏蔽"
+  mn-MN: "Блок"
+  uz-Latn: "Blok"
+  my-MM: "ပိတ်ဆို့ခြင်း"
+  desc: "chat / block_check_modal / button"
+  platforms: [web, ios]
+
+lostitem__chat__block_user_confirm__title:
+  ko-KR: "이 사용자를 차단하시겠습니까?"
+  en-US: "Would you like to block this user?"
+  ja-JP: "このユーザーをブロックしてもよろしいですか？"
+  zh-Hans: "您想屏蔽此用户吗？"
+  mn-MN: "Та энэ хэрэглэгчийг блоклохыг хүсэж байна уу?"
+  uz-Latn: "Bu foydalanuvchini bloklamoqchimisiz?"
+  my-MM: "ဒီအသုံးပြုသူကို ပိတ်ဆို့ချင်ပါသလား။"
+  desc: "chat / block_user_confirm / title"
+  platforms: [web, ios]
+
+lostitem__chat__message__title:
+  ko-KR: "쪽지"
+  en-US: "Message"
+  ja-JP: "メッセージ"
+  zh-Hans: "私信"
+  mn-MN: "Зурвас"
+  uz-Latn: "Xabar"
+  my-MM: "မက်ဆေ့ချ်"
+  desc: "chat / message / title"
+  platforms: [web]
+
+lostitem__chat__block_message_notice__description:
+  ko-KR: "쪽지 수신 및 발신이 모두 차단됩니다."
+  en-US: "Both sending and receiving messages will be blocked."
+  ja-JP: "メッセージの受信と発信の両方がブロックされます。"
+  zh-Hans: "发送和接收私信的功能都将被阻止。"
+  mn-MN: "Мессеж илгээх болон хүлээн авахыг хоёуланг нь хаах болно."
+  uz-Latn: "Xabarlarni yuborish va qabul qilish bloklanadi."
+  my-MM: "မက်ဆေ့ချ်များ ပေးပို့ခြင်းနှင့် လက်ခံခြင်း နှစ်မျိုးလုံးကို ပိတ်ဆို့ပါမည်။"
+  desc: "chat / block_message_notice / description"
+  platforms: [web, ios]
+
+lostitem__chat__anonymous__label:
+  ko-KR: "익명"
+  en-US: "Anonymous"
+  ja-JP: "匿名"
+  zh-Hans: "匿名"
+  mn-MN: "Нэрээ нууцлах"
+  uz-Latn: "Anonim"
+  my-MM: "အမည်မဖော်လိုခြင်း"
+  desc: "chat / anonymous / label"
+  platforms: [web]
+
+lostitem__chat__no_chat_room_selected__label:
+  ko-KR: "선택된 채팅방이 없습니다."
+  en-US: "There is no selected chat room."
+  ja-JP: "選択したチャットルームはありません。"
+  zh-Hans: "当前没有选定的聊天室。"
+  mn-MN: "Сонгосон чатын өрөө байхгүй байна."
+  uz-Latn: "Tanlangan chat xonasi yo'q."
+  my-MM: "ရွေးချယ်ထားသော ချတ်ခန်း မရှိပါ။"
+  desc: "chat / no_chat_room_selected / label"
+  platforms: [web]
+
+lostitem__chat__select_chat_room_from_list__label:
+  ko-KR: "왼쪽 리스트에서 채팅방을 선택해주세요.🙇‍♂️"
+  en-US: "Please select a chat room from the list on the left. 🙇‍♂️"
+  ja-JP: "左側のリストからチャットルームを選択してください。🙇‍♂️"
+  zh-Hans: "请从左侧列表中选择一个聊天室。🙇‍♂️"
+  mn-MN: "Зүүн талын жагсаалтаас чат өрөө сонгоно уу. 🙇‍♂️"
+  uz-Latn: "Iltimos, chapdagi ro'yxatdan chat xonasini tanlang. 🙇‍♂️"
+  my-MM: "ဘယ်ဘက်စာရင်းထဲက ချတ်ခန်းတစ်ခုကို ရွေးချယ်ပါ။ 🙇‍♂️"
+  desc: "chat / select_chat_room_from_list / label"
+  platforms: [web]
+
+lostitem__chat__offline_saved_messages_only__label:
+  ko-KR: "오프라인 상태입니다. 저장된 메시지만 볼 수 있습니다."
+  en-US: "You are offline. You can only view saved messages."
+  ja-JP: "オフラインです。保存されたメッセージのみを表示できます。"
+  zh-Hans: "您目前处于离线状态，只能查看已保存的消息。"
+  mn-MN: "Та офлайн байна. Та зөвхөн хадгалсан мессежүүдийг харах боломжтой."
+  uz-Latn: "Siz oflaynsiz. Faqat saqlangan xabarlarni ko'rishingiz mumkin."
+  my-MM: "သင်သည် အော့ဖ်လိုင်းဖြစ်နေပါသည်။ သိမ်းဆည်းထားသော မက်ဆေ့ချ်များကိုသာ ကြည့်ရှုနိုင်ပါသည်။"
+  desc: "chat / offline_saved_messages_only / label"
+  platforms: [web]
+
+lostitem__chat__offline_status__placeholder:
+  ko-KR: "오프라인 상태입니다"
+  en-US: "You are offline."
+  ja-JP: "オフラインです"
+  zh-Hans: "当前处于离线状态"
+  mn-MN: "Та офлайн байна."
+  uz-Latn: "Siz oflaynsiz."
+  my-MM: "သင်သည် အော့ဖ်လိုင်းဖြစ်နေပါသည်။"
+  desc: "chat / offline_status / placeholder"
+  platforms: [web]
+
+lostitem__chat__load_chat_info_failed__error:
+  ko-KR: "유저정보 혹은 채팅방 정보를 불러오는데 실패했습니다."
+  en-US: "Failed to load user information or chat room information."
+  ja-JP: "ユーザー情報またはチャットルーム情報を読み込めませんでした。"
+  zh-Hans: "用户信息或聊天室信息加载失败。"
+  mn-MN: "Хэрэглэгчийн мэдээлэл эсвэл чатын өрөөний мэдээллийг ачаалж чадсангүй."
+  uz-Latn: "Foydalanuvchi ma'lumotlari yoki chat xonasi ma'lumotlarini yuklab bo'lmadi."
+  my-MM: "အသုံးပြုသူအချက်အလက် သို့မဟုတ် ချတ်ခန်းအချက်အလက်များကို တင်၍မရပါ။"
+  desc: "chat / load_chat_info_failed / error"
+  platforms: [web]
+
+lostitem__chat__lost_item_image__content_description:
+  ko-KR: "분실물 이미지"
+  en-US: "Lost item image"
+  ja-JP: "紛失物画像"
+  zh-Hans: "丢失物品图片"
+  mn-MN: "Алдагдсан зүйлийн зураг"
+  uz-Latn: "Yo'qolgan buyum tasviri"
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်းပုံ"
+  desc: "chat / lost_item_image / content_description"
+  platforms: [web]
+
+lostitem__chat__chat_header_menu__content_description:
+  ko-KR: "더보기"
+  en-US: "See more"
+  ja-JP: "もっと見る"
+  zh-Hans: "查看更多"
+  mn-MN: "Дэлгэрэнгүйг харах"
+  uz-Latn: "Ko'proq ko'rish"
+  my-MM: "ပိုမိုကြည့်ရှုရန်"
+  desc: "chat / chat_header_menu / content_description"
+  platforms: [web]
+
+lostitem__chat__chat_view_model__toast:
+  ko-KR: "사용자가 차단되었습니다."
+  en-US: "The user has been blocked."
+  ja-JP: "ユーザーがブロックされました。"
+  zh-Hans: "该用户已被屏蔽。"
+  mn-MN: "Хэрэглэгчийг блоклосон байна."
+  uz-Latn: "Foydalanuvchi bloklandi."
+  my-MM: "အသုံးပြုသူကို ပိတ်ဆို့ထားပါသည်။"
+  desc: "chat / chat_view_model / toast"
+  platforms: [ios]
+
+lostitem__chat__year_month_day__label:
+  ko-KR: "{year}년 {month}월 {day}일"
+  en-US: "{month}/{day}/{year}"
+  ja-JP: "{year}年{month}月{day}日"
+  zh-Hans: "{year}年{month}月{day}日"
+  mn-MN: "{year} оны {month} сарын {day}"
+  uz-Latn: "{day}.{month}.{year}"
+  my-MM: "{year} ခုနှစ် {month} လ {day} ရက်"
+  params: { year: int, month: int, day: int }
+  desc: "chat / year_month_day / label"
+  platforms: [web, ios]
+
+lostitem__chat__am__label:
+  ko-KR: "오전"
+  en-US: "AM"
+  ja-JP: "午前"
+  zh-Hans: "上午"
+  mn-MN: "Өглөө"
+  uz-Latn: "Ertalab"
+  my-MM: "မနက်ခင်း"
+  desc: "chat / am / label"
+  platforms: [web]
+
+lostitem__chat__pm__label:
+  ko-KR: "오후"
+  en-US: "PM"
+  ja-JP: "午後"
+  zh-Hans: "下午"
+  mn-MN: "Үдээс хойш"
+  uz-Latn: "Tushdan keyin"
+  my-MM: "နေ့လည်ခင်း"
+  desc: "chat / pm / label"
+  platforms: [web]
+
+lostitem__chat__yesterday__label:
+  ko-KR: "어제"
+  en-US: "Yesterday"
+  ja-JP: "昨日"
+  zh-Hans: "昨天"
+  mn-MN: "Өчигдөр"
+  uz-Latn: "Kecha"
+  my-MM: "မနေ့က"
+  desc: "chat / yesterday / label"
+  platforms: [web]
+
+lostitem__chat__month_day__label:
+  ko-KR: "{month}월 {day}일"
+  en-US: "{month}/{day}"
+  ja-JP: "{month}月{day}日"
+  zh-Hans: "{month}月{day}日"
+  mn-MN: "{month} сарын {day}"
+  uz-Latn: "{day}.{month}"
+  my-MM: "{month} လ {day} ရက်"
+  params: { month: int, day: int }
+  desc: "chat / month_day / label"
+  platforms: [web]
+
+lostitem__chat__delete_modal__button:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "chat / delete_modal / button"
+  platforms: [web]
+
+lostitem__chat__delete_modal__content_description:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "chat / delete_modal / content_description"
+  platforms: [web]
+
+lostitem__chat__use_block_lost_item_chatroom__toast:
+  ko-KR: "채팅방이 차단되었습니다."
+  en-US: "The chat room has been blocked."
+  ja-JP: "チャットルームがブロックされました。"
+  zh-Hans: "聊天室已被屏蔽。"
+  mn-MN: "Чат өрөөг хаасан байна."
+  uz-Latn: "Chat xonasi bloklandi."
+  my-MM: "ချတ်ခန်းကို ပိတ်ဆို့ထားပါသည်။"
+  desc: "chat / use_block_lost_item_chatroom / toast"
+  platforms: [web]
+
+lostitem__chat__chat_room_info_not_found__error:
+  ko-KR: "채팅방 정보가 없습니다."
+  en-US: "There is no chat room information."
+  ja-JP: "チャットルーム情報がありません。"
+  zh-Hans: "没有聊天室信息。"
+  mn-MN: "Чат өрөөний мэдээлэл байхгүй байна."
+  uz-Latn: "Chat xonasi haqida hech qanday ma'lumot yo'q."
+  my-MM: "ချတ်ခန်း အချက်အလက် မရှိပါ။"
+  desc: "chat / chat_room_info_not_found / error"
+  platforms: [web]
+
+lostitem__chat__send_message_failed__error:
+  ko-KR: "메시지 전송을 실패하였습니다"
+  en-US: "Failed to send message"
+  ja-JP: "メッセージの送信に失敗しました"
+  zh-Hans: "消息发送失败"
+  mn-MN: "Мессеж илгээж чадсангүй"
+  uz-Latn: "Xabar yuborilmadi"
+  my-MM: "မက်ဆေ့ချ်ပို့၍မရပါ"
+  desc: "chat / send_message_failed / error"
+  platforms: [web]
+
+lostitem__chat__leave_chat_room_failed__error:
+  ko-KR: "채팅방 퇴장을 실패하였습니다"
+  en-US: "Failed to leave the chat room"
+  ja-JP: "チャットルームの退出に失敗しました"
+  zh-Hans: "未能退出聊天室"
+  mn-MN: "Чат өрөөнөөс гарч чадсангүй"
+  uz-Latn: "Chat xonasidan chiqib bo'lmadi"
+  my-MM: "ချတ်ခန်းမှ ထွက်၍မရပါ"
+  desc: "chat / leave_chat_room_failed / error"
+  platforms: [web]
+
+lostitem__chat_list__navigation_item__title:
+  ko-KR: "쪽지"
+  en-US: "Message"
+  ja-JP: "メッセージ"
+  zh-Hans: "私信"
+  mn-MN: "Зурвас"
+  uz-Latn: "Xabar"
+  my-MM: "မက်ဆေ့ချ်"
+  desc: "chat_list / navigation_item / title"
+  platforms: [ios]
+
+lostitem__detail__article_list__button:
+  ko-KR: "목록"
+  en-US: "List"
+  ja-JP: "一覧"
+  zh-Hans: "列表"
+  mn-MN: "Жагсаалт"
+  uz-Latn: "Ro'yxat"
+  my-MM: "စာရင်း"
+  desc: "detail / article_list / button"
+  platforms: [web, ios, android]
+
+lostitem__detail__chat_login_dialog__title:
+  ko-KR: "쪽지를 보내려면 \n 로그인이 필요해요."
+  en-US: "You need to log in to send a message."
+  ja-JP: "メッセージを送るには \n ログインが必要です。"
+  zh-Hans: "您需要登录才能发送私信。"
+  mn-MN: "Та мессеж илгээхийн тулд нэвтрэх шаардлагатай."
+  uz-Latn: "Xabar yuborish uchun tizimga kirishingiz kerak."
+  my-MM: "မက်ဆေ့ချ်ပို့ရန် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "detail / chat_login_dialog / title"
+  platforms: [ios, android]
+
+lostitem__detail__chat_login_dialog__description:
+  ko-KR: "로그인 후 대화를 시작하세요!"
+  en-US: "Log in and start a conversation!"
+  ja-JP: "ログインして会話を始めましょう！"
+  zh-Hans: "登录并开始对话！"
+  mn-MN: "Нэвтэрч ороод яриа эхлүүлээрэй!"
+  uz-Latn: "Tizimga kiring va suhbatni boshlang!"
+  my-MM: "ဝင်ရောက်ပြီး စကားစမြည်စပြောပါ!"
+  desc: "detail / chat_login_dialog / description"
+  platforms: [ios, android]
+
+lostitem__detail__chat_login_dialog__positive:
+  ko-KR: "로그인하기"
+  en-US: "Log in"
+  ja-JP: "ログインする"
+  zh-Hans: "登录"
+  mn-MN: "Нэвтрэх"
+  uz-Latn: "Tizimga kirish"
+  my-MM: "လော့ဂ်အင်"
+  desc: "detail / chat_login_dialog / positive"
+  platforms: [web, ios, android]
+
+lostitem__detail__chat_login_dialog__negative:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "detail / chat_login_dialog / negative"
+  platforms: [web, ios, android]
+
+lostitem__detail__chat_room__button:
+  ko-KR: "쪽지 보내기"
+  en-US: "Send a message"
+  ja-JP: "メッセージを送信"
+  zh-Hans: "发送私信"
+  mn-MN: "Мессеж илгээх"
+  uz-Latn: "Xabar yuboring"
+  my-MM: "မက်ဆေ့ချ်ပို့ပါ"
+  desc: "detail / chat_room / button"
+  platforms: [web, ios, android]
+
+lostitem__detail__checkbox__placeholder:
+  ko-KR: "신고 사유를 입력해주세요."
+  en-US: "Please enter the reason for the report."
+  ja-JP: "報告理由を入力してください。"
+  zh-Hans: "请填写举报原因。"
+  mn-MN: "Гомдлын шалтгааныг оруулна уу."
+  uz-Latn: "Iltimos, shikoyat sababini kiriting."
+  my-MM: "တိုင်ကြားရသည့် အကြောင်းရင်းကို ရိုက်ထည့်ပါ။"
+  desc: "detail / checkbox / placeholder"
+  platforms: [web]
+
+lostitem__detail__report_login_required__title:
+  ko-KR: "게시글을 신고하려면\n 로그인이 필요해요."
+  en-US: "To report a post,\n\nyou need to log in."
+  ja-JP: "投稿を報告するには\n ログインが必要です。"
+  zh-Hans: "要举报帖子，\n\n您需要登录。"
+  mn-MN: "Нийтлэлд гомдол гаргахын тулд\n\nта нэвтрэх шаардлагатай."
+  uz-Latn: "Xabar berish uchun,\n\ntizimga kirishingiz kerak."
+  my-MM: "ပို့စ်တစ်ခုကို တိုင်ကြားရန်အတွက်၊\n\nသင်ဝင်ရောက်ရန် လိုအပ်ပါသည်။"
+  desc: "detail / report_login_required / title"
+  platforms: [ios]
+
+lostitem__detail__login_to_use__description:
+  ko-KR: "로그인 후 이용해주세요."
+  en-US: "Please log in to use this service."
+  ja-JP: "ログイン後にご利用ください。"
+  zh-Hans: "请登录以使用此服务。"
+  mn-MN: "Энэ үйлчилгээг ашиглахын тулд нэвтэрнэ үү."
+  uz-Latn: "Ushbu xizmatdan foydalanish uchun tizimga kiring."
+  my-MM: "ဤဝန်ဆောင်မှုကိုအသုံးပြုရန် ကျေးဇူးပြု၍ အကောင့်ဝင်ပါ။"
+  desc: "detail / login_to_use / description"
+  platforms: [web, ios]
+
+lostitem__detail__login__positive:
+  ko-KR: "로그인하기"
+  en-US: "Log in"
+  ja-JP: "ログインする"
+  zh-Hans: "登录"
+  mn-MN: "Нэвтрэх"
+  uz-Latn: "Tizimga kirish"
+  my-MM: "လော့ဂ်အင်"
+  desc: "detail / login / positive"
+  platforms: [ios]
+
+lostitem__detail__cancel__negative:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "detail / cancel / negative"
+  platforms: [web, ios]
+
+lostitem__detail__close__negative:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "detail / close / negative"
+  platforms: [web, ios]
+
+lostitem__detail__data_content__label:
+  ko-KR: "분실물 수령을 희망하시는 분은 재실 시간 내에\n {location}로 방문해 주시기 바랍니다.\n 재실 시간은 공지 사항을 참고해 주시기 바랍니다."
+  en-US: "If you wish to claim a lost item, please visit {location} during office hours.\n\nPlease refer to the notice for office hours."
+  ja-JP: "紛失物の受け取りを希望される方は、在室時間内に\n{location}までお越しください。\n在室時間はお知らせをご確認ください。"
+  zh-Hans: "如需认领失物，请在办公时间内前往{location}。\n\n办公时间请参见公告。"
+  mn-MN: "Алдсан эд зүйлээ авах бол ажлын цагаар {location} хаягаар ирнэ үү.\n\nАжлын цагийг мэдэгдлээс үзнэ үү."
+  uz-Latn: "Yo'qolgan buyumingizni olmoqchi bo'lsangiz, ish vaqtida {location} manziliga keling.\n\nIsh vaqti uchun bildirishnomaga qarang."
+  my-MM: "ပျောက်ဆုံးပစ္စည်းကို ထုတ်ယူလိုပါက ရုံးချိန်အတွင်း {location} သို့ လာရောက်ပါ။\n\nရုံးချိန်အတွက် အသိပေးစာကို ကြည့်ပါ။"
+  params: { location: string }
+  desc: "detail / data_content / label"
+  platforms: [ios]
+
+lostitem__detail__delete__title:
+  ko-KR: "삭제 시 되돌릴 수 없습니다.\n 게시글을 삭제하시겠습니까?"
+  en-US: "Deletion cannot be undone.\n\nWould you like to delete the post?"
+  ja-JP: "削除すると元に戻せません。\n 投稿を削除してもよろしいですか？"
+  zh-Hans: "删除操作无法撤销。\n\n您要删除此帖子吗？"
+  mn-MN: "Устгалтыг буцаах боломжгүй.\n\nТа бичлэгийг устгахыг хүсэж байна уу?"
+  uz-Latn: "O'chirishni bekor qilib bo'lmaydi.\n\nXabarni o'chirmoqchimisiz?"
+  my-MM: "ဖျက်ခြင်းကို ပြန်ပြင်၍မရပါ။\n\nပို့စ်ကို ဖျက်လိုပါသလား။"
+  desc: "detail / delete / title"
+  platforms: [ios, android]
+
+lostitem__detail__delete__button:
+  ko-KR: "삭제"
+  en-US: "Delete"
+  ja-JP: "削除"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ပစ်ပါ"
+  desc: "detail / delete / button"
+  platforms: [web, ios, android]
+
+lostitem__detail__delete__toast:
+  ko-KR: "게시글이 삭제되었습니다."
+  en-US: "The post has been deleted."
+  ja-JP: "投稿が削除されました。"
+  zh-Hans: "该帖子已被删除。"
+  mn-MN: "Энэ бичлэгийг устгасан байна."
+  uz-Latn: "Post o'chirib tashlandi."
+  my-MM: "ပို့စ်ကို ဖျက်လိုက်ပါပြီ။"
+  desc: "detail / delete / toast"
+  platforms: [web, android]
+
+lostitem__detail__delete__error:
+  ko-KR: "게시글 삭제에 실패했습니다."
+  en-US: "Failed to delete the post."
+  ja-JP: "投稿の削除に失敗しました。"
+  zh-Hans: "删除帖子失败。"
+  mn-MN: "Нийтлэлийг устгаж чадсангүй."
+  uz-Latn: "Postni o'chirib bo'lmadi."
+  my-MM: "ပို့စ်ကို ဖျက်၍မရပါ။"
+  desc: "detail / delete / error"
+  platforms: [android]
+
+lostitem__detail__delete_post_confirm__title:
+  ko-KR: "게시글을 삭제하시겠습니까?"
+  en-US: "Would you like to delete the post?"
+  ja-JP: "投稿を削除してもよろしいですか？"
+  zh-Hans: "您想删除该帖子吗？"
+  mn-MN: "Та бичлэгийг устгахыг хүсэж байна уу?"
+  uz-Latn: "Postni o'chirib tashlamoqchimisiz?"
+  my-MM: "ပို့စ်ကို ဖျက်ချင်ပါသလား။"
+  desc: "detail / delete_post_confirm / title"
+  platforms: [web]
+
+lostitem__detail__confirm__label:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "detail / confirm / label"
+  platforms: [web]
+
+lostitem__detail__delete__label:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "detail / delete / label"
+  platforms: [web]
+
+lostitem__detail__deleted_article__description:
+  ko-KR: "삭제된 게시글입니다."
+  en-US: "This is a deleted post."
+  ja-JP: "削除された投稿です。"
+  zh-Hans: "这是一篇已删除的帖子。"
+  mn-MN: "Энэ бол устгагдсан бичлэг байна."
+  uz-Latn: "Bu o'chirilgan post."
+  my-MM: "ဒါက ဖျက်လိုက်တဲ့ ပို့စ်ပါ။"
+  desc: "detail / deleted_article / description"
+  platforms: [android]
+
+lostitem__detail__lost_item_image__content_description:
+  ko-KR: "분실물 이미지"
+  en-US: "Lost item image"
+  ja-JP: "紛失物画像"
+  zh-Hans: "丢失物品图片"
+  mn-MN: "Алдагдсан зүйлийн зураг"
+  uz-Latn: "Yo'qolgan buyum tasviri"
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်းပုံ"
+  desc: "detail / lost_item_image / content_description"
+  platforms: [web]
+
+lostitem__detail__view_next_image__content_description:
+  ko-KR: "다음 이미지 보기"
+  en-US: "View next image"
+  ja-JP: "次の画像を見る"
+  zh-Hans: "查看下一张图片"
+  mn-MN: "Дараагийн зургийг харах"
+  uz-Latn: "Keyingi rasmni ko'rish"
+  my-MM: "နောက်ပုံတစ်ပုံကိုကြည့်ပါ"
+  desc: "detail / view_next_image / content_description"
+  platforms: [web]
+
+lostitem__detail__edit__button:
+  ko-KR: "수정"
+  en-US: "Edit"
+  ja-JP: "編集"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "detail / edit / button"
+  platforms: [web, ios, android]
+
+lostitem__detail__to_found_status__label:
+  ko-KR: "‘찾음’ 상태로"
+  en-US: "In the 'found' state"
+  ja-JP: "「発見済み」の状態に"
+  zh-Hans: "处于“已找到”状态"
+  mn-MN: "‘Олдсон’ төлөвт"
+  uz-Latn: "Topilgan holatda"
+  my-MM: "‘တွေ့ရှိ’ အခြေအနေသို့"
+  desc: "detail / to_found_status / label"
+  platforms: [web]
+
+lostitem__detail__change_confirm__label:
+  ko-KR: "변경하시겠습니까?"
+  en-US: "Would you like to change it?"
+  ja-JP: "変更しますか？"
+  zh-Hans: "您想更改吗？"
+  mn-MN: "Та үүнийг өөрчлөхийг хүсэж байна уу?"
+  uz-Latn: "Uni o'zgartirmoqchimisiz?"
+  my-MM: "ပြောင်းချင်ပါသလား။"
+  desc: "detail / change_confirm / label"
+  platforms: [web]
+
+lostitem__detail__status_change_irreversible__label:
+  ko-KR: "상태 변경 시 되돌릴 수 없습니다."
+  en-US: "The status cannot be reversed when changed."
+  ja-JP: "状態変更時に元に戻せません。"
+  zh-Hans: "状态一旦改变就无法逆转。"
+  mn-MN: "Өөрчлөгдсөн үед төлөв байдлыг буцаах боломжгүй."
+  uz-Latn: "O'zgartirilganda holatni qaytarib bo'lmaydi."
+  my-MM: "အခြေအနေပြောင်းလဲတဲ့အခါ နောက်ပြန်လှည့်လို့မရပါဘူး။"
+  desc: "detail / status_change_irreversible / label"
+  platforms: [web]
+
+lostitem__detail__change__button:
+  ko-KR: "변경하기"
+  en-US: "Change"
+  ja-JP: "変更する"
+  zh-Hans: "更改"
+  mn-MN: "Өөрчлөх"
+  uz-Latn: "O'zgartirish"
+  my-MM: "ပြောင်းလဲခြင်း"
+  desc: "detail / change / button"
+  platforms: [web]
+
+lostitem__detail__found_switch_found__label:
+  ko-KR: "주인을 찾았나요?"
+  en-US: "Did you find the owner?"
+  ja-JP: "持ち主は見つかりましたか？"
+  zh-Hans: "您找到失主了吗？"
+  mn-MN: "Эзэмшигчийг нь олсон уу?"
+  uz-Latn: "Egasini topdingizmi?"
+  my-MM: "ပိုင်ရှင်တွေ့ပြီလား။"
+  desc: "detail / found_switch_found / label"
+  platforms: [web, ios, android]
+
+lostitem__detail__found_switch_lost__label:
+  ko-KR: "물건을 찾았나요?"
+  en-US: "Did you find the item?"
+  ja-JP: "物を見つけましたか？"
+  zh-Hans: "您找到那件物品了吗？"
+  mn-MN: "Та барааг олсон уу?"
+  uz-Latn: "Buyumni topdingizmi?"
+  my-MM: "ပစ္စည်းတွေ့ပြီလား။"
+  desc: "detail / found_switch_lost / label"
+  platforms: [web, ios, android]
+
+lostitem__detail__found_toggle__content_description:
+  ko-KR: "찾음으로 변경"
+  en-US: "Change to found"
+  ja-JP: "発見済みに変更"
+  zh-Hans: "改为已找到"
+  mn-MN: "Олдсон руу өөрчлөх"
+  uz-Latn: "Topilganga o'zgartirish"
+  my-MM: "ရှာဖွေတွေ့ရှိမှုသို့ ပြောင်းလဲပါ"
+  desc: "detail / found_toggle / content_description"
+  platforms: [web]
+
+lostitem__detail__to_report_post__label:
+  ko-KR: "게시글을 신고 하려면"
+  en-US: "To report a post"
+  ja-JP: "投稿を報告するには"
+  zh-Hans: "要举报帖子"
+  mn-MN: "Нийтлэлд гомдол гаргах"
+  uz-Latn: "Xabar berish uchun"
+  my-MM: "ပို့စ်တစ်ခုကို တိုင်ကြားရန်"
+  desc: "detail / to_report_post / label"
+  platforms: [web]
+
+lostitem__detail__to_send_message__label:
+  ko-KR: "쪽지를 보내려면"
+  en-US: "To send a message"
+  ja-JP: "メッセージを送るには"
+  zh-Hans: "要发送私信"
+  mn-MN: "Зурвас илгээхийн тулд"
+  uz-Latn: "Xabar yuborish uchun"
+  my-MM: "မက်ဆေ့ချ်ပို့ရန်"
+  desc: "detail / to_send_message / label"
+  platforms: [web]
+
+lostitem__detail__withdrawn_user__label:
+  ko-KR: "탈퇴한 사용자"
+  en-US: "Deleted user"
+  ja-JP: "退会したユーザー"
+  zh-Hans: "已注销用户"
+  mn-MN: "Бүртгэлээ устгасан хэрэглэгч"
+  uz-Latn: "Hisobini o'chirgan foydalanuvchi"
+  my-MM: "အကောင့်ဖျက်ထားသော အသုံးပြုသူ"
+  desc: "detail / withdrawn_user / label"
+  platforms: [web]
+
+lostitem__detail__send_message__label:
+  ko-KR: "쪽지 보내기"
+  en-US: "Send a message"
+  ja-JP: "メッセージを送信"
+  zh-Hans: "发送私信"
+  mn-MN: "Мессеж илгээх"
+  uz-Latn: "Xabar yuboring"
+  my-MM: "မက်ဆေ့ချ်ပို့ပါ"
+  desc: "detail / send_message / label"
+  platforms: [web]
+
+lostitem__detail__student_council__label:
+  ko-KR: "총학생회"
+  en-US: "Student Council"
+  ja-JP: "総学生会"
+  zh-Hans: "学生会"
+  mn-MN: "Оюутны зөвлөл"
+  uz-Latn: "Talabalar kengashi"
+  my-MM: "ကျောင်းသားကောင်စီ"
+  desc: "detail / student_council / label"
+  platforms: [web]
+
+lostitem__detail__send_lost_item_message__button:
+  ko-KR: "분실물 쪽지 보내기"
+  en-US: "Send a message about lost items"
+  ja-JP: "紛失物のメッセージを送る"
+  zh-Hans: "发送关于丢失物品的私信"
+  mn-MN: "Алдагдсан зүйлсийн талаар мессеж илгээх"
+  uz-Latn: "Yo'qolgan narsalar haqida xabar yuboring"
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်းများအကြောင်း မက်ဆေ့ချ်တစ်ခုပို့ပါ"
+  desc: "detail / send_lost_item_message / button"
+  platforms: [web]
+
+lostitem__detail__no_posts__label:
+  ko-KR: "게시물이 없습니다."
+  en-US: "There are no posts."
+  ja-JP: "投稿はありません。"
+  zh-Hans: "暂无帖子。"
+  mn-MN: "Нийтлэл байхгүй байна."
+  uz-Latn: "Hech qanday post yo'q."
+  my-MM: "ပို့စ်များ မရှိပါ။"
+  desc: "detail / no_posts / label"
+  platforms: [web]
+
+lostitem__detail__loading__label:
+  ko-KR: "불러오는 중..."
+  en-US: "Loading..."
+  ja-JP: "読み込み中..."
+  zh-Hans: "加载中..."
+  mn-MN: "Ачааллаж байна..."
+  uz-Latn: "Yuklanmoqda..."
+  my-MM: "တင်နေသည်..."
+  desc: "detail / loading / label"
+  platforms: [web]
+
+lostitem__detail__list__button:
+  ko-KR: "목록"
+  en-US: "List"
+  ja-JP: "一覧"
+  zh-Hans: "列表"
+  mn-MN: "Жагсаалт"
+  uz-Latn: "Ro'yxat"
+  my-MM: "စာရင်း"
+  desc: "detail / list / button"
+  platforms: [android]
+
+lostitem__detail__lost_item_page_title__title:
+  ko-KR: "{typeLabel} {category} - {foundPlace} | KOIN 분실물"
+  en-US: "{typeLabel} {category} - {foundPlace} | KOIN Lost and Found"
+  ja-JP: "{typeLabel} {category} - {foundPlace} | KOIN紛失物"
+  zh-Hans: "{typeLabel} {category} - {foundPlace} | KOIN 失物招领"
+  mn-MN: "{typeLabel} {category} - {foundPlace} | KOIN Алдагдсан ба Олдсон зүйлс"
+  uz-Latn: "{typeLabel} {category} - {foundPlace} | KOIN Yo'qolgan va topilgan narsalar"
+  my-MM: "{typeLabel} {category} - {foundPlace} | KOIN ပျောက်ဆုံးခြင်းနှင့် ပြန်လည်တွေ့ရှိခြင်း"
+  params: { typeLabel: string, category: string, foundPlace: string }
+  desc: "detail / lost_item_page_title / title"
+  platforms: [web]
+
+lostitem__detail__lost_item_page_description__description:
+  ko-KR: "{foundPlace}에서 {action}한 {category}입니다."
+  en-US: "This is a {category} that was {action} at {foundPlace}."
+  ja-JP: "{foundPlace}で{action}した{category}です。"
+  zh-Hans: "这是在{foundPlace}{action}的{category}。"
+  mn-MN: "Энэ бол {foundPlace} дээр {action} {category} юм."
+  uz-Latn: "Bu {foundPlace} joyida {action} {category}."
+  my-MM: "ဒါက {foundPlace} မှာ {action} {category} ဖြစ်ပါတယ်။"
+  params: { foundPlace: string, action: string, category: string }
+  desc: "detail / lost_item_page_description / description"
+  platforms: [web]
+
+lostitem__detail__found_item_tag__label:
+  ko-KR: "[습득물]"
+  en-US: "[Found]"
+  ja-JP: "[拾得物]"
+  zh-Hans: "[拾得物]"
+  mn-MN: "[Олдсон]"
+  uz-Latn: "[Topildi]"
+  my-MM: "[တွေ့ရှိ]"
+  desc: "detail / found_item_tag / label"
+  platforms: [web]
+
+lostitem__detail__lost_item_tag__label:
+  ko-KR: "[분실물]"
+  en-US: "[Lost item]"
+  ja-JP: "[紛失物]"
+  zh-Hans: "[失物]"
+  mn-MN: "[Алдсан эд зүйл]"
+  uz-Latn: "[Yo'qolgan buyum]"
+  my-MM: "[ပျောက်ဆုံးပစ္စည်း]"
+  desc: "detail / lost_item_tag / label"
+  platforms: [web]
+
+lostitem__detail__recent_article__title:
+  ko-KR: "최근 게시물"
+  en-US: "Recent Posts"
+  ja-JP: "最近の投稿"
+  zh-Hans: "最新帖子"
+  mn-MN: "Саяхны бичлэгүүд"
+  uz-Latn: "So'nggi postlar"
+  my-MM: "မကြာသေးမီက ပို့စ်များ"
+  desc: "detail / recent_article / title"
+  platforms: [web, ios, android]
+
+lostitem__detail__report__button:
+  ko-KR: "신고하기"
+  en-US: "Report"
+  ja-JP: "報告する"
+  zh-Hans: "举报"
+  mn-MN: "Гомдол гаргах"
+  uz-Latn: "Shikoyat qilish"
+  my-MM: "တိုင်ကြားရန်"
+  desc: "detail / report / button"
+  platforms: [android]
+
+lostitem__detail__status_dialog__title:
+  ko-KR: "상태 변경 시 되돌릴 수 없습니다.\n 찾음으로 변경하시겠습니까?"
+  en-US: "The status cannot be reverted.\n\nWould you like to change it to Found?"
+  ja-JP: "状態変更時に元に戻せません。\n 発見済みに変更しますか？"
+  zh-Hans: "状态无法撤销。\n\n您想将其更改为“已找到”吗？"
+  mn-MN: "Энэ төлөвийг буцаах боломжгүй.\n\nТа үүнийг Олдсон болгож өөрчлөхийг хүсэж байна уу?"
+  uz-Latn: "Holatni qaytarib bo'lmaydi.\n\nUni \"Topildi\" ga o'zgartirmoqchimisiz?"
+  my-MM: "အခြေအနေကို ပြန်ပြောင်း၍မရပါ။\n\n\"တွေ့ရှိပြီး\" သို့ ပြောင်းလိုပါသလား။"
+  desc: "detail / status_dialog / title"
+  platforms: [web, ios, android]
+
+lostitem__detail__status_dialog__error:
+  ko-KR: "찾음으로 변경하지 못했습니다."
+  en-US: "Failed to change to found."
+  ja-JP: "発見済みに変更できませんでした。"
+  zh-Hans: "未能更改为已找到。"
+  mn-MN: "Олдсон болгож өөрчилж чадсангүй."
+  uz-Latn: "Topilgan holatga oʻzgartirish amalga oshmadi."
+  my-MM: "တွေ့ရှိပြီးအခြေအနေသို့ ပြောင်း၍မရပါ။"
+  desc: "detail / status_dialog / error"
+  platforms: [android]
+
+lostitem__detail__visit_during_office_hours__description:
+  ko-KR: "분실물 수령을 희망하시는 분은 재실 시간 내에\n {location}해 주시기 바랍니다."
+  en-US: "If you wish to claim a lost item, please visit {location} during office hours."
+  ja-JP: "紛失物の受け取りを希望される方は、在室時間内に\n{location}までお越しください。"
+  zh-Hans: "如需认领失物，请在办公时间内前往{location}。"
+  mn-MN: "Алдсан эд зүйлээ авах бол ажлын цагаар {location} хаягаар ирнэ үү."
+  uz-Latn: "Yo'qolgan buyumingizni olmoqchi bo'lsangiz, ish vaqtida {location} manziliga keling."
+  my-MM: "ပျောက်ဆုံးပစ္စည်းကို ထုတ်ယူလိုပါက ရုံးချိန်အတွင်း {location} သို့ လာရောက်ပါ။"
+  params: { location: string }
+  desc: "detail / visit_during_office_hours / description"
+  platforms: [web, android]
+
+lostitem__detail__check_notice_for_office_hours__description:
+  ko-KR: "재실 시간은 공지 사항을 참고해 주시기 바랍니다."
+  en-US: "Please refer to the notice for office hours."
+  ja-JP: "在室時間はお知らせをご覧ください。"
+  zh-Hans: "办公时间请参见公告。"
+  mn-MN: "Ажлын цагийг мэдэгдлээс үзнэ үү."
+  uz-Latn: "Ish vaqti uchun e'longa qarang."
+  my-MM: "ရုံးချိန်အတွက် အသိပေးချက်ကို ကြည့်ပါ။"
+  desc: "detail / check_notice_for_office_hours / description"
+  platforms: [web, android]
+
+lostitem__detail__use_post_found_lost_item__toast:
+  ko-KR: "상태가 변경되었습니다."
+  en-US: "The status has changed."
+  ja-JP: "状態が変更されました。"
+  zh-Hans: "状态已改变。"
+  mn-MN: "Статус өөрчлөгдсөн."
+  uz-Latn: "Holat o'zgardi."
+  my-MM: "အခြေအနေက ပြောင်းလဲသွားပါပြီ။"
+  desc: "detail / use_post_found_lost_item / toast"
+  platforms: [web]
+
+lostitem__entry__found_count__description:
+  ko-KR: "지금까지 {count}명이 분실물을 찾았어요."
+  en-US: "So far, {count} people have found their lost items."
+  ja-JP: "これまで{count}人が紛失物を見つけました。"
+  zh-Hans: "到目前为止，已有 {count} 人找到了丢失的物品。"
+  mn-MN: "Одоогоор {count} хүн алдагдсан зүйлсээ олжээ."
+  uz-Latn: "Hozirgacha {count} kishi yo'qolgan buyumlarini topdi."
+  my-MM: "ယခုအချိန်အထိ လူ {count} ဦးသည် ပျောက်ဆုံးသွားသောပစ္စည်းများကို ရှာတွေ့ပြီးပါပြီ။"
+  params: { count: int }
+  desc: "entry / found_count / description"
+  platforms: [android]
+
+lostitem__entry__post_count__description:
+  ko-KR: "{count}개의 분실물이 주인을 찾고 있어요."
+  en-US: "{count} lost items are looking for their owners."
+  ja-JP: "{count}個の紛失物が持ち主を探しています。"
+  zh-Hans: "{count} 件丢失物品正在寻找失主。"
+  mn-MN: "Алдагдсан {count} зүйл эзнээ хайж байна."
+  uz-Latn: "Yo'qolgan {count} ta buyum egalarini qidirmoqda."
+  my-MM: "ပျောက်ဆုံးသွားသော ပစ္စည်း {count} ခုသည် ၎င်းတို့၏ပိုင်ရှင်များကို ရှာဖွေနေပါသည်။"
+  params: { count: int }
+  desc: "entry / post_count / description"
+  platforms: [android]
+
+lostitem__keyword__add__button:
+  ko-KR: "추가"
+  en-US: "Add"
+  ja-JP: "追加"
+  zh-Hans: "添加"
+  mn-MN: "Нэмэх"
+  uz-Latn: "Qo'shish"
+  my-MM: "ထည့်ရန်"
+  desc: "keyword / add / button"
+  platforms: [ios, android]
+
+lostitem__keyword__add__error:
+  ko-KR: "키워드 추가에 실패했습니다."
+  en-US: "Failed to add keywords."
+  ja-JP: "キーワードの追加に失敗しました。"
+  zh-Hans: "添加关键词失败。"
+  mn-MN: "Түлхүүр үгсийг нэмж чадсангүй."
+  uz-Latn: "Kalit so'zlarni qo'shib bo'lmadi."
+  my-MM: "သော့ချက်စာလုံးများ ထည့်၍မရပါ။"
+  desc: "keyword / add / error"
+  platforms: [android]
+
+lostitem__keyword__add_blank__error:
+  ko-KR: "키워드에 공백은 포함할 수 없습니다."
+  en-US: "Keywords cannot contain spaces."
+  ja-JP: "キーワードにスペースを含めることはできません。"
+  zh-Hans: "关键词不能包含空格。"
+  mn-MN: "Түлхүүр үгс хоосон зай агуулж болохгүй."
+  uz-Latn: "Kalit so'zlar bo'sh joy qoldirmasligi kerak."
+  my-MM: "သော့ချက်စာလုံးများတွင် နေရာလွတ်များ ပါဝင်၍မရပါ။"
+  desc: "keyword / add_blank / error"
+  platforms: [android]
+
+lostitem__keyword__add_duplicate__error:
+  ko-KR: "이미 추가되어 있는 키워드입니다."
+  en-US: "This is a keyword that has already been added."
+  ja-JP: "すでに追加されているキーワードです。"
+  zh-Hans: "这是一个已经添加过的关键词。"
+  mn-MN: "Энэ бол аль хэдийн нэмэгдсэн түлхүүр үг юм."
+  uz-Latn: "Bu allaqachon qo'shilgan kalit so'z."
+  my-MM: "ဒါက ထည့်သွင်းပြီးသား သော့ချက်စာလုံးပါ။"
+  desc: "keyword / add_duplicate / error"
+  platforms: [android]
+
+lostitem__keyword__add_length__error:
+  ko-KR: "키워드 길이는 2글자 이상, 20글자 이하입니다."
+  en-US: "Keyword length is 2 characters or more and 20 characters or less."
+  ja-JP: "キーワードの長さは2文字以上、20文字以下です。"
+  zh-Hans: "关键词长度为 2 个字符以上，20 个字符以下。"
+  mn-MN: "Түлхүүр үгийн урт нь 2 ба түүнээс дээш тэмдэгт, 20 ба түүнээс бага тэмдэгт байна."
+  uz-Latn: "Kalit so'z uzunligi 2 ta yoki undan ko'p belgi va 20 ta yoki undan kam belgidan iborat."
+  my-MM: "သော့ချက်စာလုံးအရှည်သည် အက္ခရာ ၂ လုံး သို့မဟုတ် ထို့ထက်ပို၍ အက္ခရာ ၂၀ သို့မဟုတ် ထို့ထက်နည်းသည်။"
+  desc: "keyword / add_length / error"
+  platforms: [ios, android]
+
+lostitem__keyword__add_limit__error:
+  ko-KR: "키워드는 최대 10개까지 추가할 수 있습니다."
+  en-US: "You can add up to 10 keywords."
+  ja-JP: "キーワードは最大10個まで追加できます。"
+  zh-Hans: "您最多可以添加 10 个关键词。"
+  mn-MN: "Та 10 хүртэлх түлхүүр үг нэмж болно."
+  uz-Latn: "Siz 10 tagacha kalit so'z qo'shishingiz mumkin."
+  my-MM: "သော့ချက်စာလုံး ၁၀ ခုအထိ ထည့်နိုင်သည်။"
+  desc: "keyword / add_limit / error"
+  platforms: [ios, android]
+
+lostitem__keyword__add_required__error:
+  ko-KR: "키워드를 입력해주세요."
+  en-US: "Please enter keywords."
+  ja-JP: "キーワードを入力してください。"
+  zh-Hans: "请输入关键词。"
+  mn-MN: "Түлхүүр үгсийг оруулна уу."
+  uz-Latn: "Iltimos, kalit so'zlarni kiriting."
+  my-MM: "ကျေးဇူးပြု၍ သော့ချက်စာလုံးများ ရိုက်ထည့်ပါ။"
+  desc: "keyword / add_required / error"
+  platforms: [android]
+
+lostitem__keyword__delete__error:
+  ko-KR: "키워드 삭제에 실패했습니다."
+  en-US: "Failed to delete keywords."
+  ja-JP: "キーワードの削除に失敗しました。"
+  zh-Hans: "删除关键词失败。"
+  mn-MN: "Түлхүүр үгсийг устгаж чадсангүй."
+  uz-Latn: "Kalit so'zlarni o'chirib bo'lmadi."
+  my-MM: "သော့ချက်စာလုံးများကို ဖျက်၍မရပါ။"
+  desc: "keyword / delete / error"
+  platforms: [android]
+
+lostitem__keyword__input__placeholder:
+  ko-KR: "잃어버린 물건을 입력해 주세요."
+  en-US: "Please enter the lost item."
+  ja-JP: "紛失したものを入力してください。"
+  zh-Hans: "请填写丢失物品的信息。"
+  mn-MN: "Алдагдсан зүйлээ оруулна уу."
+  uz-Latn: "Iltimos, yo'qolgan narsani kiriting."
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်းကို ရိုက်ထည့်ပါ။"
+  desc: "keyword / input / placeholder"
+  platforms: [ios, android]
+
+lostitem__keyword__login_dialog__title:
+  ko-KR: "키워드 알림을 받으려면\n 로그인이 필요해요."
+  en-US: "To receive keyword alerts,\n\nyou need to log in."
+  ja-JP: "キーワード通知を受け取るには\n ログインが必要です。"
+  zh-Hans: "要接收关键词通知，\n\n您需要登录。"
+  mn-MN: "Түлхүүр үгийн мэдэгдэл хүлээн авахын тулд\n\nта нэвтрэх шаардлагатай."
+  uz-Latn: "Kalit so'zlar haqida bildirishnomalarni olish uchun,\n\nsiz tizimga kirishingiz kerak."
+  my-MM: "သော့ချက်စာလုံးအကြောင်းကြားချက်များကိုလက်ခံရရှိရန်၊\n\nသင်ဝင်ရောက်ရန်လိုအပ်သည်။"
+  desc: "keyword / login_dialog / title"
+  platforms: [ios, android]
+
+lostitem__keyword__login_dialog__description:
+  ko-KR: "로그인 후 간편하게 분실물 키워드\n 알림을 받아보세요!"
+  en-US: "Log in and easily receive lost item keyword notifications!"
+  ja-JP: "ログイン後に簡単に紛失物キーワード\n 通知を受け取る！"
+  zh-Hans: "登录即可轻松接收失物招领关键词通知！"
+  mn-MN: "Нэвтэрч ороод алдагдсан зүйлийн түлхүүр үгийн мэдэгдлийг хялбархан хүлээн аваарай!"
+  uz-Latn: "Tizimga kiring va yo'qolgan buyum kalit so'z bildirishnomalarini osongina oling!"
+  my-MM: "ဝင်ရောက်ပြီး ပျောက်ဆုံးသွားသောပစ္စည်း သော့ချက်စာလုံးအကြောင်းကြားချက်များကို အလွယ်တကူရယူလိုက်ပါ။"
+  desc: "keyword / login_dialog / description"
+  platforms: [ios, android]
+
+lostitem__keyword__my_keyword__title:
+  ko-KR: "내 키워드"
+  en-US: "My Keywords"
+  ja-JP: "私のキーワード"
+  zh-Hans: "我的关键词"
+  mn-MN: "Миний түлхүүр үгс"
+  uz-Latn: "Mening kalit so'zlarim"
+  my-MM: "ကျွန်ုပ်၏ သော့ချက်စာလုံးများ"
+  desc: "keyword / my_keyword / title"
+  platforms: [ios, android]
+
+lostitem__keyword__my_keyword__description:
+  ko-KR: "키워드는 최대 10개까지 추가 가능합니다."
+  en-US: "You can add up to 10 keywords."
+  ja-JP: "キーワードは最大10個まで追加できます。"
+  zh-Hans: "您最多可以添加 10 个关键词。"
+  mn-MN: "Та 10 хүртэлх түлхүүр үг нэмж болно."
+  uz-Latn: "Siz 10 tagacha kalit so'z qo'shishingiz mumkin."
+  my-MM: "သော့ချက်စာလုံး ၁၀ ခုအထိ ထည့်နိုင်သည်။"
+  desc: "keyword / my_keyword / description"
+  platforms: [ios, android]
+
+lostitem__keyword__my_keyword__count:
+  ko-KR: "{count}/10"
+  en-US: "{count}/10"
+  ja-JP: "{count}/10"
+  zh-Hans: "{count}/10"
+  mn-MN: "{count}/10"
+  uz-Latn: "{count}/10"
+  my-MM: "{count}/10"
+  params: { count: int }
+  desc: "keyword / my_keyword / count"
+  platforms: [android]
+
+lostitem__keyword__my_keyword_notice__title:
+  ko-KR: "내 키워드"
+  en-US: "My Keywords"
+  ja-JP: "私のキーワード"
+  zh-Hans: "我的关键词"
+  mn-MN: "Миний түлхүүр үгс"
+  uz-Latn: "Mening kalit so'zlarim"
+  my-MM: "ကျွန်ုပ်၏ သော့ချက်စာလုံးများ"
+  desc: "keyword / my_keyword_notice / title"
+  platforms: [android]
+
+lostitem__keyword__notification__title:
+  ko-KR: "키워드 알림"
+  en-US: "Keyword alerts"
+  ja-JP: "キーワード通知"
+  zh-Hans: "关键词通知"
+  mn-MN: "Түлхүүр үгийн мэдэгдэл"
+  uz-Latn: "Kalit so'z bildirishnomalari"
+  my-MM: "သော့ချက်စာလုံး အကြောင်းကြားချက်များ"
+  desc: "keyword / notification / title"
+  platforms: [ios, android]
+
+lostitem__keyword__notification__error:
+  ko-KR: "알림 설정 변경에 실패했습니다."
+  en-US: "Failed to change notification settings."
+  ja-JP: "通知設定の変更に失敗しました。"
+  zh-Hans: "更改通知设置失败。"
+  mn-MN: "Мэдэгдлийн тохиргоог өөрчилж чадсангүй."
+  uz-Latn: "Bildirishnoma sozlamalarini o'zgartirib bo'lmadi."
+  my-MM: "အကြောင်းကြားချက်ဆက်တင်များကို ပြောင်းလဲ၍မရပါ။"
+  desc: "keyword / notification / error"
+  platforms: [android]
+
+lostitem__keyword__notification_notice__title:
+  ko-KR: "키워드 알림"
+  en-US: "Keyword alerts"
+  ja-JP: "キーワード通知"
+  zh-Hans: "关键词通知"
+  mn-MN: "Түлхүүр үгийн мэдэгдэл"
+  uz-Latn: "Kalit so'z bildirishnomalari"
+  my-MM: "သော့ချက်စာလုံး အကြောင်းကြားချက်များ"
+  desc: "keyword / notification_notice / title"
+  platforms: [android]
+
+lostitem__keyword__notification_switch__title:
+  ko-KR: "분실물 키워드 알림받기"
+  en-US: "Get lost item keyword notifications"
+  ja-JP: "紛失物のキーワード通知を受け取る"
+  zh-Hans: "获取丢失物品关键词通知"
+  mn-MN: "Алдагдсан зүйлийн түлхүүр үгийн мэдэгдлийг авах"
+  uz-Latn: "Yo'qolgan buyum kalit so'z bildirishnomalarini oling"
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်း သော့ချက်စာလုံး အသိပေးချက်များ ရယူပါ"
+  desc: "keyword / notification_switch / title"
+  platforms: [ios, android]
+
+lostitem__keyword__notification_switch__description:
+  ko-KR: "키워드가 포함된 분실물 게시글의 알림을 받습니다."
+  en-US: "Receive notifications for lost and found posts containing keywords."
+  ja-JP: "キーワードを含む紛失物の投稿から通知を受け取ります。"
+  zh-Hans: "接收包含关键词的失物招领通知。"
+  mn-MN: "Түлхүүр үг агуулсан алдагдсан болон олдсон бичлэгүүдийн талаар мэдэгдэл хүлээн авах."
+  uz-Latn: "Kalit so'zlarni o'z ichiga olgan yo'qolgan va topilgan postlar haqida bildirishnomalarni oling."
+  my-MM: "သော့ချက်စာလုံးများပါရှိသော ပျောက်ဆုံးသွားသောနှင့် တွေ့ရှိထားသော ပို့စ်များအတွက် အကြောင်းကြားချက်များကို ရယူပါ။"
+  desc: "keyword / notification_switch / description"
+  platforms: [ios, android]
+
+lostitem__keyword__suggestion__title:
+  ko-KR: "추천 키워드"
+  en-US: "Recommended Keywords"
+  ja-JP: "おすすめキーワード"
+  zh-Hans: "推荐关键词"
+  mn-MN: "Санал болгож буй түлхүүр үгс"
+  uz-Latn: "Tavsiya etilgan kalit so'zlar"
+  my-MM: "အကြံပြုထားသော သော့ချက်စာလုံးများ"
+  desc: "keyword / suggestion / title"
+  platforms: [ios, android]
+
+lostitem__keyword__toolbar__title:
+  ko-KR: "분실물 키워드 관리"
+  en-US: "Lost and Found Keyword Management"
+  ja-JP: "紛失物のキーワード管理"
+  zh-Hans: "失物招领关键词管理"
+  mn-MN: "Алдагдсан ба Олдсон Түлхүүр үгийн менежмент"
+  uz-Latn: "Yo'qotilgan va topilgan kalit so'zlarni boshqarish"
+  my-MM: "ပျောက်ဆုံးပြီး ပြန်တွေ့သော သော့ချက်စာလုံး စီမံခန့်ခွဲမှု"
+  desc: "keyword / toolbar / title"
+  platforms: [ios, android]
+
+lostitem__list__articles__empty:
+  ko-KR: "게시글이 존재하지 않습니다."
+  en-US: "There are no posts."
+  ja-JP: "投稿は存在しません。"
+  zh-Hans: "暂无帖子。"
+  mn-MN: "Нийтлэл байхгүй байна."
+  uz-Latn: "Hech qanday post yo'q."
+  my-MM: "ပို့စ်များ မရှိပါ။"
+  desc: "list / articles / empty"
+  platforms: [android]
+
+lostitem__list__bottom_sheet_close__button:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "list / bottom_sheet_close / button"
+  platforms: [web, ios, android]
+
+lostitem__list__dropdown_item_all__label:
+  ko-KR: "모두보기"
+  en-US: "View All"
+  ja-JP: "全て見る"
+  zh-Hans: "查看全部"
+  mn-MN: "Бүгдийг харах"
+  uz-Latn: "Barchasini ko'rish"
+  my-MM: "အားလုံးကြည့်ရန်"
+  desc: "list / dropdown_item_all / label"
+  platforms: [ios, android]
+
+lostitem__list__dropdown_item_found__label:
+  ko-KR: "습득물"
+  en-US: "Found item"
+  ja-JP: "拾得物"
+  zh-Hans: "拾得物"
+  mn-MN: "Олдвор"
+  uz-Latn: "Topilma"
+  my-MM: "တွေ့ရှိပစ္စည်း"
+  desc: "list / dropdown_item_found / label"
+  platforms: [web, ios, android]
+
+lostitem__list__dropdown_item_lost__label:
+  ko-KR: "분실물"
+  en-US: "Lost item"
+  ja-JP: "紛失物"
+  zh-Hans: "失物"
+  mn-MN: "Алдсан эд зүйл"
+  uz-Latn: "Yo'qolgan buyum"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း"
+  desc: "list / dropdown_item_lost / label"
+  platforms: [web, ios, android]
+
+lostitem__list__fab__button:
+  ko-KR: "글쓰기"
+  en-US: "Write"
+  ja-JP: "投稿する"
+  zh-Hans: "发帖"
+  mn-MN: "Бичих"
+  uz-Latn: "Yozish"
+  my-MM: "ရေးသားခြင်း"
+  desc: "list / fab / button"
+  platforms: [web, ios, android]
+
+lostitem__list__fab_found__button:
+  ko-KR: "주인을 찾아요"
+  en-US: "Looking for the owner"
+  ja-JP: "持ち主を探しています"
+  zh-Hans: "寻找失主"
+  mn-MN: "Эзэмшигчийг хайж байна"
+  uz-Latn: "Egasini qidiryapman"
+  my-MM: "ပိုင်ရှင်ကိုရှာနေတာ"
+  desc: "list / fab_found / button"
+  platforms: [web, ios, android]
+
+lostitem__list__fab_lost__button:
+  ko-KR: "잃어버렸어요"
+  en-US: "I lost it"
+  ja-JP: "なくしました"
+  zh-Hans: "我把它弄丢了"
+  mn-MN: "Би үүнийг алдсан"
+  uz-Latn: "Men uni yo'qotib qo'ydim"
+  my-MM: "ကျွန်တော် ပျောက်သွားပြီ"
+  desc: "list / fab_lost / button"
+  platforms: [web, ios, android]
+
+lostitem__list__fab_sheet__title:
+  ko-KR: "유형을 선택해주세요"
+  en-US: "Please select a type"
+  ja-JP: "タイプを選択してください"
+  zh-Hans: "请选择一种类型"
+  mn-MN: "Төрөл сонгоно уу"
+  uz-Latn: "Iltimos, turini tanlang"
+  my-MM: "အမျိုးအစားတစ်ခု ရွေးချယ်ပါ"
+  desc: "list / fab_sheet / title"
+  platforms: [web, ios, android]
+
+lostitem__list__fab_sheet_found__button:
+  ko-KR: "주인을 찾아요"
+  en-US: "Looking for the owner"
+  ja-JP: "持ち主を探しています"
+  zh-Hans: "寻找失主"
+  mn-MN: "Эзэмшигчийг хайж байна"
+  uz-Latn: "Egasini qidiryapman"
+  my-MM: "ပိုင်ရှင်ကိုရှာနေတာ"
+  desc: "list / fab_sheet_found / button"
+  platforms: [web, ios, android]
+
+lostitem__list__fab_sheet_lost__button:
+  ko-KR: "잃어버렸어요"
+  en-US: "I lost it"
+  ja-JP: "なくしました"
+  zh-Hans: "我把它弄丢了"
+  mn-MN: "Би үүнийг алдсан"
+  uz-Latn: "Men uni yo'qotib qo'ydim"
+  my-MM: "ကျွန်တော် ပျောက်သွားပြီ"
+  desc: "list / fab_sheet_lost / button"
+  platforms: [web, android]
+
+lostitem__list__fab_write__button:
+  ko-KR: "글쓰기"
+  en-US: "Write"
+  ja-JP: "投稿する"
+  zh-Hans: "发帖"
+  mn-MN: "Бичих"
+  uz-Latn: "Yozish"
+  my-MM: "ရေးသားခြင်း"
+  desc: "list / fab_write / button"
+  platforms: [android]
+
+lostitem__list__filter__title:
+  ko-KR: "필터"
+  en-US: "Filter"
+  ja-JP: "フィルター"
+  zh-Hans: "筛选"
+  mn-MN: "Шүүлтүүр"
+  uz-Latn: "Filtr"
+  my-MM: "စစ်ထုတ်ကိရိယာ"
+  desc: "list / filter / title"
+  platforms: [web, ios, android]
+
+lostitem__list__filter_all__label:
+  ko-KR: "전체"
+  en-US: "All"
+  ja-JP: "すべて"
+  zh-Hans: "全部"
+  mn-MN: "Бүгд"
+  uz-Latn: "Barchasi"
+  my-MM: "အားလုံး"
+  desc: "list / filter_all / label"
+  platforms: [web, ios, android]
+
+lostitem__list__filter_apply__button:
+  ko-KR: "적용하기"
+  en-US: "Apply"
+  ja-JP: "適用する"
+  zh-Hans: "应用"
+  mn-MN: "Хэрэглэх"
+  uz-Latn: "Qo'llash"
+  my-MM: "အသုံးပြုရန်"
+  desc: "list / filter_apply / button"
+  platforms: [web, android]
+
+lostitem__list__filter_card__label:
+  ko-KR: "카드"
+  en-US: "Card"
+  ja-JP: "カード"
+  zh-Hans: "卡片"
+  mn-MN: "Карт"
+  uz-Latn: "Karta"
+  my-MM: "ကတ်"
+  desc: "list / filter_card / label"
+  platforms: [ios, android]
+
+lostitem__list__filter_category__title:
+  ko-KR: "물품 카테고리"
+  en-US: "Item Category"
+  ja-JP: "物品カテゴリ"
+  zh-Hans: "物品类别"
+  mn-MN: "Зүйлийн ангилал"
+  uz-Latn: "Buyum toifasi"
+  my-MM: "ပစ္စည်းအမျိုးအစား"
+  desc: "list / filter_category / title"
+  platforms: [web, ios, android]
+
+lostitem__list__filter_condition__title:
+  ko-KR: "물품 상태"
+  en-US: "Item condition"
+  ja-JP: "物品の状態"
+  zh-Hans: "物品状况"
+  mn-MN: "Зүйлийн нөхцөл байдал"
+  uz-Latn: "Buyum holati"
+  my-MM: "ပစ္စည်းအခြေအနေ"
+  desc: "list / filter_condition / title"
+  platforms: [web, ios, android]
+
+lostitem__list__filter_electronic__label:
+  ko-KR: "전자제품"
+  en-US: "Electronic products"
+  ja-JP: "電子製品"
+  zh-Hans: "电子产品"
+  mn-MN: "Электрон бүтээгдэхүүн"
+  uz-Latn: "Elektron mahsulotlar"
+  my-MM: "အီလက်ထရွန်းနစ်ထုတ်ကုန်များ"
+  desc: "list / filter_electronic / label"
+  platforms: [ios, android]
+
+lostitem__list__filter_finding__label:
+  ko-KR: "찾는중"
+  en-US: "Searching"
+  ja-JP: "探しています"
+  zh-Hans: "寻找中"
+  mn-MN: "Хайлт хийж байна"
+  uz-Latn: "Qidirilmoqda"
+  my-MM: "ရှာဖွေနေသည်"
+  desc: "list / filter_finding / label"
+  platforms: [ios, android]
+
+lostitem__list__filter_found__label:
+  ko-KR: "습득물"
+  en-US: "Found item"
+  ja-JP: "拾得物"
+  zh-Hans: "拾得物"
+  mn-MN: "Олдвор"
+  uz-Latn: "Topilma"
+  my-MM: "တွေ့ရှိပစ္စည်း"
+  desc: "list / filter_found / label"
+  platforms: [web, android]
+
+lostitem__list__filter_id_card__label:
+  ko-KR: "신분증"
+  en-US: "ID"
+  ja-JP: "身分証明書"
+  zh-Hans: "身份证件"
+  mn-MN: "ID"
+  uz-Latn: "ID"
+  my-MM: "အိုင်ဒီ"
+  desc: "list / filter_id_card / label"
+  platforms: [ios, android]
+
+lostitem__list__filter_index__label:
+  ko-KR: "목록"
+  en-US: "List"
+  ja-JP: "一覧"
+  zh-Hans: "列表"
+  mn-MN: "Жагсаалт"
+  uz-Latn: "Ro'yxat"
+  my-MM: "စာရင်း"
+  desc: "list / filter_index / label"
+  platforms: [web, ios, android]
+
+lostitem__list__filter_lost__label:
+  ko-KR: "분실물"
+  en-US: "Lost item"
+  ja-JP: "紛失物"
+  zh-Hans: "失物"
+  mn-MN: "Алдсан эд зүйл"
+  uz-Latn: "Yo'qolgan buyum"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း"
+  desc: "list / filter_lost / label"
+  platforms: [android]
+
+lostitem__list__filter_my_post__label:
+  ko-KR: "내 게시물"
+  en-US: "My posts"
+  ja-JP: "私の投稿"
+  zh-Hans: "我的帖子"
+  mn-MN: "Миний бичлэгүүд"
+  uz-Latn: "Mening postlarim"
+  my-MM: "ကျွန်တော့်ရဲ့ ပို့စ်တွေ"
+  desc: "list / filter_my_post / label"
+  platforms: [android]
+
+lostitem__list__filter_other__label:
+  ko-KR: "기타"
+  en-US: "Other"
+  ja-JP: "その他"
+  zh-Hans: "其他"
+  mn-MN: "Бусад"
+  uz-Latn: "Boshqa"
+  my-MM: "အခြား"
+  desc: "list / filter_other / label"
+  platforms: [ios, android]
+
+lostitem__list__filter_reset__button:
+  ko-KR: "초기화"
+  en-US: "Reset"
+  ja-JP: "初期化"
+  zh-Hans: "重置"
+  mn-MN: "Дахин тохируулах"
+  uz-Latn: "Qayta o'rnatish"
+  my-MM: "ပြန်လည်သတ်မှတ်ခြင်း"
+  desc: "list / filter_reset / button"
+  platforms: [web, android]
+
+lostitem__list__filter_state_found__label:
+  ko-KR: "찾음"
+  en-US: "Found"
+  ja-JP: "発見済み"
+  zh-Hans: "已找到"
+  mn-MN: "Олдсон"
+  uz-Latn: "Topildi"
+  my-MM: "တွေ့ရှိပြီး"
+  desc: "list / filter_state_found / label"
+  platforms: [ios, android]
+
+lostitem__list__filter_type__title:
+  ko-KR: "물품 종류"
+  en-US: "Item types"
+  ja-JP: "物品の種類"
+  zh-Hans: "物品类型"
+  mn-MN: "Зүйлийн төрлүүд"
+  uz-Latn: "Buyum turlari"
+  my-MM: "ပစ္စည်းအမျိုးအစားများ"
+  desc: "list / filter_type / title"
+  platforms: [web, ios, android]
+
+lostitem__list__filter_wallet__label:
+  ko-KR: "지갑"
+  en-US: "Wallet"
+  ja-JP: "財布"
+  zh-Hans: "钱包"
+  mn-MN: "Түрийвч"
+  uz-Latn: "Hamyon"
+  my-MM: "ပိုက်ဆံအိတ်"
+  desc: "list / filter_wallet / label"
+  platforms: [ios, android]
+
+lostitem__list__item__date:
+  ko-KR: "{first} {second}"
+  en-US: "{first} {second}"
+  ja-JP: "{first} {second}"
+  zh-Hans: "{first} {second}"
+  mn-MN: "{first} {second}"
+  uz-Latn: "{first} {second}"
+  my-MM: "{first} {second}"
+  params: { first: string, second: string }
+  desc: "list / item / date"
+  platforms: [android]
+
+lostitem__list__keyword_add__button:
+  ko-KR: "새 키워드 추가"
+  en-US: "Add new keywords"
+  ja-JP: "新しいキーワードを追加"
+  zh-Hans: "添加新关键词"
+  mn-MN: "Шинэ түлхүүр үгс нэмэх"
+  uz-Latn: "Yangi kalit so'zlarni qo'shing"
+  my-MM: "သော့ချက်စာလုံးအသစ်များ ထည့်ပါ"
+  desc: "list / keyword_add / button"
+  platforms: [ios, android]
+
+lostitem__list__keyword_row__title:
+  ko-KR: "키워드 알림 설정"
+  en-US: "Keyword notification settings"
+  ja-JP: "キーワード通知の設定"
+  zh-Hans: "关键词通知设置"
+  mn-MN: "Түлхүүр үгийн мэдэгдлийн тохиргоо"
+  uz-Latn: "Kalit so'z bildirishnomalari sozlamalari"
+  my-MM: "သော့ချက်စာလုံး အကြောင်းကြားချက် ဆက်တင်များ"
+  desc: "list / keyword_row / title"
+  platforms: [android]
+
+lostitem__list__keyword_row_add__button:
+  ko-KR: "새 키워드 추가"
+  en-US: "Add new keywords"
+  ja-JP: "新しいキーワードを追加"
+  zh-Hans: "添加新关键词"
+  mn-MN: "Шинэ түлхүүр үгс нэмэх"
+  uz-Latn: "Yangi kalit so'zlarni qo'shing"
+  my-MM: "သော့ချက်စာလုံးအသစ်များ ထည့်ပါ"
+  desc: "list / keyword_row_add / button"
+  platforms: [android]
+
+lostitem__list__keyword_row_see_all__button:
+  ko-KR: "모두보기"
+  en-US: "View All"
+  ja-JP: "全て見る"
+  zh-Hans: "查看全部"
+  mn-MN: "Бүгдийг харах"
+  uz-Latn: "Barchasini ko'rish"
+  my-MM: "အားလုံးကြည့်ရန်"
+  desc: "list / keyword_row_see_all / button"
+  platforms: [android]
+
+lostitem__list__list__toast:
+  ko-KR: "로그인이 필요한 기능입니다."
+  en-US: "This feature requires a login."
+  ja-JP: "ログインが必要な機能です。"
+  zh-Hans: "此功能需要登录。"
+  mn-MN: "Энэ функц нь нэвтрэх шаардлагатай."
+  uz-Latn: "Bu funksiya tizimga kirishni talab qiladi."
+  my-MM: "ဤအင်္ဂါရပ်သည် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "list / list / toast"
+  platforms: [ios]
+
+lostitem__list__title__title:
+  ko-KR: "제목"
+  en-US: "Title"
+  ja-JP: "タイトル"
+  zh-Hans: "标题"
+  mn-MN: "Гарчиг"
+  uz-Latn: "Sarlavha"
+  my-MM: "ခေါင်းစဉ်"
+  desc: "list / title / title"
+  platforms: [web]
+
+lostitem__list__category__label:
+  ko-KR: "분류"
+  en-US: "Category"
+  ja-JP: "分類"
+  zh-Hans: "分类"
+  mn-MN: "Ангилал"
+  uz-Latn: "Toifa"
+  my-MM: "အမျိုးအစား"
+  desc: "list / category / label"
+  platforms: [web]
+
+lostitem__list__author__label:
+  ko-KR: "작성자"
+  en-US: "Author"
+  ja-JP: "投稿者"
+  zh-Hans: "作者"
+  mn-MN: "Зохиогч"
+  uz-Latn: "Muallif"
+  my-MM: "စာရေးသူ"
+  desc: "list / author / label"
+  platforms: [web]
+
+lostitem__list__date__label:
+  ko-KR: "날짜"
+  en-US: "Date"
+  ja-JP: "日付"
+  zh-Hans: "日期"
+  mn-MN: "Огноо"
+  uz-Latn: "Sana"
+  my-MM: "ရက်စွဲ"
+  desc: "list / date / label"
+  platforms: [web]
+
+lostitem__list__lost_item_list_empty_view__label:
+  ko-KR: "조건에 맞는 게시글이 없어요."
+  en-US: "There are no posts that meet the criteria."
+  ja-JP: "条件に合った投稿がありません。"
+  zh-Hans: "没有符合条件的帖子。"
+  mn-MN: "Шалгуурт нийцсэн бичлэг байхгүй байна."
+  uz-Latn: "Mezonlarga javob beradigan postlar yo'q."
+  my-MM: "သတ်မှတ်ချက်နှင့် ကိုက်ညီသော ပို့စ်များ မရှိပါ။"
+  desc: "list / lost_item_list_empty_view / label"
+  platforms: [ios]
+
+lostitem__list__required_field_notice__label:
+  ko-KR: "* 표시는 필수 입력란입니다."
+  en-US: "* indicates a required field."
+  ja-JP: "*表示は必須フィールドです。"
+  zh-Hans: "* 表示必填项。"
+  mn-MN: "* нь заавал бөглөх талбарыг заана."
+  uz-Latn: "* majburiy maydonni bildiradi."
+  my-MM: "* သည် မဖြစ်မနေဖြည့်ရမည့်အကွက်ကို ညွှန်ပြသည်။"
+  desc: "list / required_field_notice / label"
+  platforms: [web]
+
+lostitem__list__cancel__label:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "list / cancel / label"
+  platforms: [web]
+
+lostitem__list__write_post__title:
+  ko-KR: "게시글을 작성하기"
+  en-US: "Write a post"
+  ja-JP: "投稿を書く"
+  zh-Hans: "写一篇帖子"
+  mn-MN: "Нийтлэл бичих"
+  uz-Latn: "Post yozing"
+  my-MM: "ပို့စ်တစ်ခုရေးပါ"
+  desc: "list / write_post / title"
+  platforms: [web]
+
+lostitem__list__view_my_posts__title:
+  ko-KR: "내 게시물을 보기"
+  en-US: "View my posts"
+  ja-JP: "私の投稿を見る"
+  zh-Hans: "查看我的帖子"
+  mn-MN: "Миний бичлэгүүдийг үзэх"
+  uz-Latn: "Mening postlarimni ko'rish"
+  my-MM: "ကျွန်ုပ်၏ ပို့စ်များကို ကြည့်ရှုပါ"
+  desc: "list / view_my_posts / title"
+  platforms: [web]
+
+lostitem__list__login_to_view_my_posts__description:
+  ko-KR: "내가 작성한 게시물을 보려면 로그인이 필요해요."
+  en-US: "You need to log in to view the posts I wrote."
+  ja-JP: "私が書いた投稿を見るにはログインが必要です。"
+  zh-Hans: "您需要登录才能查看我写的帖子。"
+  mn-MN: "Миний бичсэн бичлэгүүдийг үзэхийн тулд та нэвтрэх шаардлагатай."
+  uz-Latn: "Men yozgan postlarni ko'rish uchun tizimga kirishingiz kerak."
+  my-MM: "ကျွန်တော်/ကျွန်မရေးထားတဲ့ ပို့စ်တွေကို ကြည့်ဖို့ လော့ဂ်အင်ဝင်ဖို့ လိုပါတယ်။"
+  desc: "list / login_to_view_my_posts / description"
+  platforms: [web]
+
+lostitem__list__write_post_menu__content_description:
+  ko-KR: "글쓰기 메뉴"
+  en-US: "Writing menu"
+  ja-JP: "投稿メニュー"
+  zh-Hans: "发帖菜单"
+  mn-MN: "Бичих цэс"
+  uz-Latn: "Yozish menyusi"
+  my-MM: "ရေးသားမီနူး"
+  desc: "list / write_post_menu / content_description"
+  platforms: [web]
+
+lostitem__list__my_filter_login_dialog__title:
+  ko-KR: "내 게시물 필터는\n 로그인이 필요해요."
+  en-US: "My post filter requires a login."
+  ja-JP: "私の投稿フィルタは\n ログインが必要です。"
+  zh-Hans: "我的帖子筛选功能需要登录。"
+  mn-MN: "Миний бичлэгийн шүүлтүүр нэвтрэх шаардлагатай."
+  uz-Latn: "Mening post filtrim tizimga kirishni talab qiladi."
+  my-MM: "ကျွန်တော့်ရဲ့ ပို့စ် စစ်ထုတ်မှု က လော့ဂ်အင် ဝင်ဖို့ လိုအပ်ပါတယ်။"
+  desc: "list / my_filter_login_dialog / title"
+  platforms: [android]
+
+lostitem__list__my_filter_login_dialog__description:
+  ko-KR: "로그인 후 이용하세요!"
+  en-US: "Please log in to use this!"
+  ja-JP: "ログイン後ご利用ください！"
+  zh-Hans: "请登录后使用此功能！"
+  mn-MN: "Үүнийг ашиглахын тулд нэвтэрнэ үү!"
+  uz-Latn: "Buni ishlatish uchun tizimga kiring!"
+  my-MM: "၎င်းကိုအသုံးပြုရန် အကောင့်ဝင်ပါ။"
+  desc: "list / my_filter_login_dialog / description"
+  platforms: [android]
+
+lostitem__list__my_filter_login_dialog__positive:
+  ko-KR: "로그인하기"
+  en-US: "Log in"
+  ja-JP: "ログインする"
+  zh-Hans: "登录"
+  mn-MN: "Нэвтрэх"
+  uz-Latn: "Tizimga kirish"
+  my-MM: "လော့ဂ်အင်"
+  desc: "list / my_filter_login_dialog / positive"
+  platforms: [web, ios, android]
+
+lostitem__list__my_filter_login_dialog__negative:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "list / my_filter_login_dialog / negative"
+  platforms: [web, ios, android]
+
+lostitem__list__reported_article__description:
+  ko-KR: "신고에 의해 숨김 처리 되었습니다."
+  en-US: "It has been hidden due to a report."
+  ja-JP: "報告により非表示になりました。"
+  zh-Hans: "由于举报，该内容已被隐藏。"
+  mn-MN: "Гомдлын улмаас нуусан байна."
+  uz-Latn: "Shikoyat tufayli yashirildi."
+  my-MM: "တိုင်ကြားမှုကြောင့် ဝှက်ထားခဲ့သည်။"
+  desc: "list / reported_article / description"
+  platforms: [web, ios, android]
+
+lostitem__list__reported_article__toast:
+  ko-KR: "신고된 게시글을 더 이상 볼 수 없습니다."
+  en-US: "You can no longer view reported posts."
+  ja-JP: "報告された投稿は表示されなくなりました。"
+  zh-Hans: "您将无法查看已被举报的帖子。"
+  mn-MN: "Та цаашид гомдол гаргасан нийтлэлүүдийг үзэх боломжгүй."
+  uz-Latn: "Siz endi xabar qilingan postlarni ko'ra olmaysiz."
+  my-MM: "တိုင်ကြားထားသော ပို့စ်များကို သင်ကြည့်ရှုနိုင်တော့မည်မဟုတ်ပါ။"
+  desc: "list / reported_article / toast"
+  platforms: [web, ios, android]
+
+lostitem__list__search__placeholder:
+  ko-KR: "검색어를 입력해주세요."
+  en-US: "Please enter a search term."
+  ja-JP: "検索語を入力してください。"
+  zh-Hans: "请输入搜索词。"
+  mn-MN: "Хайлтын үг оруулна уу."
+  uz-Latn: "Iltimos, qidiruv so'zini kiriting."
+  my-MM: "ရှာဖွေမှု အသုံးအနှုန်းတစ်ခု ရိုက်ထည့်ပါ။"
+  desc: "list / search / placeholder"
+  platforms: [web, ios, android]
+
+lostitem__list__see_all__button:
+  ko-KR: "모두보기"
+  en-US: "View All"
+  ja-JP: "全て見る"
+  zh-Hans: "查看全部"
+  mn-MN: "Бүгдийг харах"
+  uz-Latn: "Barchasini ko'rish"
+  my-MM: "အားလုံးကြည့်ရန်"
+  desc: "list / see_all / button"
+  platforms: [android]
+
+lostitem__list__write_login_dialog__title:
+  ko-KR: "게시글을 작성 하려면\n 로그인이 필요해요."
+  en-US: "To write a post,\n\nyou need to log in."
+  ja-JP: "投稿を作成するには\n ログインが必要です。"
+  zh-Hans: "要发表帖子，\n\n您需要登录。"
+  mn-MN: "Нийтлэл бичихийн тулд\n\nта нэвтрэх шаардлагатай."
+  uz-Latn: "Post yozish uchun,\n\nsiz tizimga kirishingiz kerak."
+  my-MM: "ပို့စ်တစ်ခုရေးသားရန်အတွက်၊\n\nသင်ဝင်ရောက်ရန် လိုအပ်ပါသည်။"
+  desc: "list / write_login_dialog / title"
+  platforms: [ios, android]
+
+lostitem__list__write_login_dialog__description:
+  ko-KR: "로그인 후 글을 작성해주세요!"
+  en-US: "Please log in to write a post!"
+  ja-JP: "ログイン後に書いてください！"
+  zh-Hans: "请登录后发表帖子！"
+  mn-MN: "Нийтлэл бичихийн тулд нэвтэрнэ үү!"
+  uz-Latn: "Post yozish uchun tizimga kiring!"
+  my-MM: "ပို့စ်ရေးရန် အကောင့်ဝင်ပါ။"
+  desc: "list / write_login_dialog / description"
+  platforms: [web, ios, android]
+
+lostitem__modify__done__button:
+  ko-KR: "수정 완료"
+  en-US: "Done editing"
+  ja-JP: "編集完了"
+  zh-Hans: "编辑完成"
+  mn-MN: "Засвар дууссан"
+  uz-Latn: "Tahrirlash tugallandi"
+  my-MM: "တည်းဖြတ်ပြီးပါပြီ"
+  desc: "modify / done / button"
+  platforms: [web, ios, android]
+
+lostitem__modify__done__toast:
+  ko-KR: "게시글 수정이 완료되었습니다."
+  en-US: "The post has been edited."
+  ja-JP: "投稿の編集が完了しました。"
+  zh-Hans: "帖子已编辑。"
+  mn-MN: "Нийтлэлийг засварласан байна."
+  uz-Latn: "Post tahrirlandi."
+  my-MM: "ပို့စ်ကို တည်းဖြတ်ပြီးပါပြီ။"
+  desc: "modify / done / toast"
+  platforms: [web, android]
+
+lostitem__modify__done__error:
+  ko-KR: "글 수정에 실패했습니다."
+  en-US: "Failed to edit the post."
+  ja-JP: "投稿の編集に失敗しました。"
+  zh-Hans: "帖子编辑失败。"
+  mn-MN: "Нийтлэлийг засварлаж чадсангүй."
+  uz-Latn: "Postni tahrirlashda xatolik yuz berdi."
+  my-MM: "ပို့စ်ကို တည်းဖြတ်၍မရပါ။"
+  desc: "modify / done / error"
+  platforms: [android]
+
+lostitem__modify__etc_button__button:
+  ko-KR: "그 외"
+  en-US: "Others"
+  ja-JP: "その他"
+  zh-Hans: "其他"
+  mn-MN: "Бусад"
+  uz-Latn: "Boshqalar"
+  my-MM: "အခြားသူများ"
+  desc: "modify / etc_button / button"
+  platforms: [ios]
+
+lostitem__modify__edit_lost_item__label:
+  ko-KR: "장소 미상"
+  en-US: "Location unknown"
+  ja-JP: "場所不明"
+  zh-Hans: "地点未知"
+  mn-MN: "Байршил тодорхойгүй"
+  uz-Latn: "Joylashuv noma'lum"
+  my-MM: "တည်နေရာ မသိရ"
+  desc: "modify / edit_lost_item / label"
+  platforms: [web, ios]
+
+lostitem__modify__edit_lost_item_header_view__label:
+  ko-KR: "물건을 찾아요"
+  en-US: "I am looking for an item."
+  ja-JP: "物を探しています"
+  zh-Hans: "我正在寻找一件物品。"
+  mn-MN: "Би нэг зүйл хайж байна."
+  uz-Latn: "Men biror narsa qidiryapman."
+  my-MM: "ပစ္စည်းတစ်ခု ရှာနေတယ်။"
+  desc: "modify / edit_lost_item_header_view / label"
+  platforms: [ios]
+
+lostitem__modify__edit_lost_item_images_view__label:
+  ko-KR: "사진"
+  en-US: "Picture"
+  ja-JP: "写真"
+  zh-Hans: "照片"
+  mn-MN: "Зураг"
+  uz-Latn: "Rasm"
+  my-MM: "ပုံ"
+  desc: "modify / edit_lost_item_images_view / label"
+  platforms: [ios]
+
+lostitem__modify__edit_found_item__title:
+  ko-KR: "습득물 수정"
+  en-US: "Edit found item"
+  ja-JP: "拾得物の編集"
+  zh-Hans: "编辑拾得物"
+  mn-MN: "Олдсон зүйлсийг засварлах"
+  uz-Latn: "Topilgan buyumni tahrirlash"
+  my-MM: "တွေ့ရှိထားသော အရာများကို တည်းဖြတ်ပါ"
+  desc: "modify / edit_found_item / title"
+  platforms: [web]
+
+lostitem__modify__edit_lost_item__title:
+  ko-KR: "분실물 수정"
+  en-US: "Edit lost item"
+  ja-JP: "紛失物の編集"
+  zh-Hans: "编辑丢失物品"
+  mn-MN: "Алдагдсан зүйлсийг засварлах"
+  uz-Latn: "Yo'qolgan buyumni tahrirlash"
+  my-MM: "ပျောက်ဆုံးနေသောပစ္စည်းများကို တည်းဖြတ်ခြင်း"
+  desc: "modify / edit_lost_item / title"
+  platforms: [web]
+
+lostitem__modify__describe_found_item__description:
+  ko-KR: "습득한 물건을 자세히 설명해주세요!"
+  en-US: "Please describe the found item in detail!"
+  ja-JP: "拾得したものを詳しく説明してください！"
+  zh-Hans: "请详细描述所发现的物品！"
+  mn-MN: "Олдсон зүйлийг дэлгэрэнгүй тайлбарлана уу!"
+  uz-Latn: "Iltimos, topilgan buyumni batafsil tasvirlab bering!"
+  my-MM: "တွေ့ရှိခဲ့တဲ့ ပစ္စည်းကို အသေးစိတ်ဖော်ပြပါ။"
+  desc: "modify / describe_found_item / description"
+  platforms: [web]
+
+lostitem__modify__describe_lost_item__description:
+  ko-KR: "분실한 물건을 자세히 설명해주세요!"
+  en-US: "Please describe the lost item in detail!"
+  ja-JP: "紛失したものを詳しく説明してください！"
+  zh-Hans: "请详细描述丢失的物品！"
+  mn-MN: "Алдагдсан зүйлээ дэлгэрэнгүй тайлбарлана уу!"
+  uz-Latn: "Iltimos, yo'qolgan buyumni batafsil tasvirlab bering!"
+  my-MM: "ပျောက်ဆုံးသွားတဲ့ပစ္စည်းကို အသေးစိတ်ရှင်းပြပါ။"
+  desc: "modify / describe_lost_item / description"
+  platforms: [web]
+
+lostitem__modify__found_item__label:
+  ko-KR: "습득물"
+  en-US: "Found item"
+  ja-JP: "拾得物"
+  zh-Hans: "拾得物"
+  mn-MN: "Олдвор"
+  uz-Latn: "Topilma"
+  my-MM: "တွေ့ရှိပစ္စည်း"
+  desc: "modify / found_item / label"
+  platforms: [web]
+
+lostitem__modify__text_view_placeholder__placeholder:
+  ko-KR: "물품이나 분실 장소에 대한 추가 설명이 있다면 작성해주세요."
+  en-US: "Please write down any additional details regarding the item or the location where it was lost."
+  ja-JP: "商品や紛失場所に関する追加の説明がある場合は、記入してください。"
+  zh-Hans: "请记下有关该物品或其丢失地点的任何其他详细信息。"
+  mn-MN: "Тухайн зүйл эсвэл алдагдсан газрын талаар нэмэлт мэдээлэл бичиж өгнө үү."
+  uz-Latn: "Iltimos, buyum yoki uning yo'qolgan joyi haqida qo'shimcha ma'lumotlarni yozib qo'ying."
+  my-MM: "ပစ္စည်း သို့မဟုတ် ပျောက်ဆုံးသွားသည့်နေရာနှင့်ပတ်သက်သည့် နောက်ထပ်အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။"
+  desc: "modify / text_view_placeholder / placeholder"
+  platforms: [ios]
+
+lostitem__report__header__title:
+  ko-KR: "신고 이유를 선택해주세요."
+  en-US: "Please select the reason for the report."
+  ja-JP: "報告理由を選択してください。"
+  zh-Hans: "请选择举报原因。"
+  mn-MN: "Гомдлын шалтгааныг сонгоно уу."
+  uz-Latn: "Iltimos, shikoyat sababini tanlang."
+  my-MM: "တိုင်ကြားမှုအတွက် အကြောင်းရင်းကို ရွေးချယ်ပါ။"
+  desc: "report / header / title"
+  platforms: [web, ios, android]
+
+lostitem__report__header__description:
+  ko-KR: "접수된 신고는 관계자 확인 하에 블라인드 처리됩니다.\n 블라인드 처리까지 시간이 소요될 수 있습니다."
+  en-US: "Received reports will be hidden upon verification by relevant personnel.\n\nIt may take some time for the information to be hidden."
+  ja-JP: "受け取った報告は、関係者確認の下でブラインドされます。\n ブラインド処理に時間がかかる場合があります。"
+  zh-Hans: "收到的举报经相关人员核实后将被隐藏。\n\n信息隐藏可能需要一些时间。"
+  mn-MN: "Холбогдох ажилтнууд баталгаажуулсны дараа хүлээн авсан тайланг нуух болно.\n\nМэдээллийг нуухад хэсэг хугацаа шаардагдаж магадгүй."
+  uz-Latn: "Qabul qilingan shikoyatlar tegishli xodimlar tomonidan tekshirilgandan so'ng yashiriladi.\n\nMa'lumotlarning yashirilishi biroz vaqt talab qilishi mumkin."
+  my-MM: "သက်ဆိုင်ရာဝန်ထမ်းများမှ အတည်ပြုချက်ရရှိပြီးသည်နှင့် ရရှိလာသောအစီရင်ခံစာများကို ဝှက်ထားပါမည်။\n\nအချက်အလက်များကို ဝှက်ထားရန် အချိန်အနည်းငယ်ကြာနိုင်ပါသည်။"
+  desc: "report / header / description"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_inappropriate_language__title:
+  ko-KR: "욕설"
+  en-US: "Profanity"
+  ja-JP: "暴言"
+  zh-Hans: "辱骂"
+  mn-MN: "Хараалын үг"
+  uz-Latn: "Haqorat so'zlar"
+  my-MM: "ဆဲဆိုခြင်း"
+  desc: "report / reason_inappropriate_language / title"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_inappropriate_language__description:
+  ko-KR: "욕설, 성적인 언어, 비방하는 글이 포함된 글입니다."
+  en-US: "This post contains profanity, sexual language, and slander."
+  ja-JP: "悪口、性的な言葉、誹謗中傷を含む文章。"
+  zh-Hans: "本帖包含粗俗语言、性暗示语言和诽谤内容。"
+  mn-MN: "Энэ бичлэгт хараалын үг, бэлгийн харьцааны үг хэллэг, гүтгэлэг агуулагдсан байна."
+  uz-Latn: "Ushbu postda haqoratli so'zlar, shahvoniy til va tuhmat mavjud."
+  my-MM: "ဤပို့စ်တွင် ညစ်ညမ်းသောစကားများ၊ လိင်ပိုင်းဆိုင်ရာဘာသာစကားနှင့် အသရေဖျက်မှုများ ပါဝင်သည်။"
+  desc: "report / reason_inappropriate_language / description"
+  platforms: [ios, android]
+
+lostitem__report__reason_off_topic__title:
+  ko-KR: "주제에 맞지 않음"
+  en-US: "Not on topic"
+  ja-JP: "トピックに合わない"
+  zh-Hans: "与主题无关"
+  mn-MN: "Сэдэв дээр биш"
+  uz-Latn: "Mavzu bo'yicha emas"
+  my-MM: "အကြောင်းအရာနဲ့ မဆိုင်ဘူး"
+  desc: "report / reason_off_topic / title"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_off_topic__description:
+  ko-KR: "분실물과 관련 없는 글입니다."
+  en-US: "This post is unrelated to lost items."
+  ja-JP: "紛失物と関係のない文です。"
+  zh-Hans: "这篇帖子与失物招领无关。"
+  mn-MN: "Энэ бичлэг нь алдагдсан эд зүйлстэй холбоогүй болно."
+  uz-Latn: "Bu post yo'qolgan narsalar bilan bog'liq emas."
+  my-MM: "ဒီပို့စ်က ပျောက်ဆုံးသွားတဲ့ပစ္စည်းတွေနဲ့ မသက်ဆိုင်ပါဘူး။"
+  desc: "report / reason_off_topic / description"
+  platforms: [ios, android]
+
+lostitem__report__reason_other__title:
+  ko-KR: "기타"
+  en-US: "Other"
+  ja-JP: "その他"
+  zh-Hans: "其他"
+  mn-MN: "Бусад"
+  uz-Latn: "Boshqa"
+  my-MM: "အခြား"
+  desc: "report / reason_other / title"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_other__placeholder:
+  ko-KR: "신고 사유를 입력해주세요."
+  en-US: "Please enter the reason for the report."
+  ja-JP: "報告理由を入力してください。"
+  zh-Hans: "请填写举报原因。"
+  mn-MN: "Гомдлын шалтгааныг оруулна уу."
+  uz-Latn: "Iltimos, shikoyat sababini kiriting."
+  my-MM: "တိုင်ကြားရသည့် အကြောင်းရင်းကို ရိုက်ထည့်ပါ။"
+  desc: "report / reason_other / placeholder"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_privacy__title:
+  ko-KR: "개인정보"
+  en-US: "Personal information"
+  ja-JP: "個人情報"
+  zh-Hans: "个人信息"
+  mn-MN: "Хувийн мэдээлэл"
+  uz-Latn: "Shaxsiy ma'lumot"
+  my-MM: "ကိုယ်ပိုင်သတင်းအချက်အလက်များ"
+  desc: "report / reason_privacy / title"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_privacy__description:
+  ko-KR: "개인정보가 포함된 글입니다."
+  en-US: "This post contains personal information."
+  ja-JP: "個人情報を含む記事です。"
+  zh-Hans: "此帖包含个人信息。"
+  mn-MN: "Энэ бичлэгт хувийн мэдээлэл агуулагдсан байна."
+  uz-Latn: "Ushbu postda shaxsiy ma'lumotlar mavjud."
+  my-MM: "ဤပို့စ်တွင် ကိုယ်ရေးကိုယ်တာအချက်အလက်များ ပါဝင်သည်။"
+  desc: "report / reason_privacy / description"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_spam__title:
+  ko-KR: "스팸"
+  en-US: "Spam"
+  ja-JP: "スパム"
+  zh-Hans: "垃圾信息"
+  mn-MN: "Спам"
+  uz-Latn: "Spam"
+  my-MM: "စပမ်း"
+  desc: "report / reason_spam / title"
+  platforms: [web, ios, android]
+
+lostitem__report__reason_spam__description:
+  ko-KR: "광고가 포함된 글입니다."
+  en-US: "This post contains advertisements."
+  ja-JP: "広告を含む記事。"
+  zh-Hans: "本帖包含广告。"
+  mn-MN: "Энэ бичлэгт зар сурталчилгаа багтсан болно."
+  uz-Latn: "Ushbu postda reklamalar mavjud."
+  my-MM: "ဤပို့စ်တွင် ကြော်ငြာများ ပါဝင်သည်။"
+  desc: "report / reason_spam / description"
+  platforms: [ios, android]
+
+lostitem__report__unrelated_to_lost_item__title:
+  ko-KR: "분실물과 관련 없는 내용입니다."
+  en-US: "This content is unrelated to lost items."
+  ja-JP: "紛失物と関係のない内容です。"
+  zh-Hans: "此内容与失物招领无关。"
+  mn-MN: "Энэ контент нь алдагдсан зүйлстэй холбоогүй байна."
+  uz-Latn: "Bu kontent yo'qolgan narsalar bilan bog'liq emas."
+  my-MM: "ဤအကြောင်းအရာသည် ပျောက်ဆုံးသွားသောပစ္စည်းများနှင့် မသက်ဆိုင်ပါ။"
+  desc: "report / unrelated_to_lost_item / title"
+  platforms: [web]
+
+lostitem__report__promotional_post__title:
+  ko-KR: "홍보성 글입니다."
+  en-US: "This is a promotional post."
+  ja-JP: "宣伝文です。"
+  zh-Hans: "这是一篇推广帖。"
+  mn-MN: "Энэ бол сурталчилгааны бичлэг юм."
+  uz-Latn: "Bu reklama posti."
+  my-MM: "ဒါက ပရိုမိုးရှင်းပို့စ်တစ်ခုပါ။"
+  desc: "report / promotional_post / title"
+  platforms: [web]
+
+lostitem__report__abusive_content__title:
+  ko-KR: "비방, 모욕 등이 포함된 글입니다."
+  en-US: "This post contains slander, insults, etc."
+  ja-JP: "誹謗中傷、侮辱などを含む記事です。"
+  zh-Hans: "这篇文章包含诽谤、侮辱等内容。"
+  mn-MN: "Энэ бичлэгт гүтгэлэг, доромжлол гэх мэт зүйлс багтсан байна."
+  uz-Latn: "Bu postda tuhmat, haqorat va boshqalar mavjud."
+  my-MM: "ဤပို့စ်တွင် အသရေဖျက်မှု၊ စော်ကားမှု စသည်တို့ ပါဝင်သည်။"
+  desc: "report / abusive_content / title"
+  platforms: [web]
+
+lostitem__report__select_report_reason__error:
+  ko-KR: "신고 사유를 선택해주세요."
+  en-US: "Please select the reason for the report."
+  ja-JP: "報告理由を選択してください。"
+  zh-Hans: "请选择举报原因。"
+  mn-MN: "Гомдлын шалтгааныг сонгоно уу."
+  uz-Latn: "Iltimos, shikoyat sababini tanlang."
+  my-MM: "တိုင်ကြားမှုအတွက် အကြောင်းရင်းကို ရွေးချယ်ပါ။"
+  desc: "report / select_report_reason / error"
+  platforms: [web]
+
+lostitem__report__submit__button:
+  ko-KR: "신고하기"
+  en-US: "Report"
+  ja-JP: "報告する"
+  zh-Hans: "举报"
+  mn-MN: "Гомдол гаргах"
+  uz-Latn: "Shikoyat qilish"
+  my-MM: "တိုင်ကြားရန်"
+  desc: "report / submit / button"
+  platforms: [web, ios, android]
+
+lostitem__report__submit__toast:
+  ko-KR: "게시글이 신고되었습니다."
+  en-US: "The post has been reported."
+  ja-JP: "投稿が報告されました。"
+  zh-Hans: "该帖子已被举报。"
+  mn-MN: "Энэ бичлэгт гомдол гаргасан."
+  uz-Latn: "Post haqida xabar berildi."
+  my-MM: "ပို့စ်ကို သတင်းပို့ပြီးပါပြီ။"
+  desc: "report / submit / toast"
+  platforms: [web, ios, android]
+
+lostitem__report__submit__error:
+  ko-KR: "신고 중 오류가 발생했습니다. 다시 시도해주세요."
+  en-US: "An error occurred while reporting. Please try again."
+  ja-JP: "報告中にエラーが発生しました。もう一度お試しください。"
+  zh-Hans: "举报过程中发生错误，请重试。"
+  mn-MN: "Гомдол гаргах явцад алдаа гарлаа. Дахин оролдоно уу."
+  uz-Latn: "Xabar berishda xatolik yuz berdi. Qaytadan urinib ko'ring."
+  my-MM: "တိုင်ကြားနေစဉ် အမှားအယွင်းတစ်ခု ဖြစ်ပွားခဲ့သည်။ ကျေးဇူးပြု၍ ထပ်မံကြိုးစားပါ။"
+  desc: "report / submit / error"
+  platforms: [web, android]
+
+lostitem__report__toolbar__title:
+  ko-KR: "게시글 신고하기"
+  en-US: "Report post"
+  ja-JP: "投稿を報告する"
+  zh-Hans: "举报帖子"
+  mn-MN: "Нийтлэлд гомдол гаргах"
+  uz-Latn: "Post haqida xabar berish"
+  my-MM: "ပို့စ်ကို တိုင်ကြားပါ"
+  desc: "report / toolbar / title"
+  platforms: [web, ios, android]
+
+lostitem__search__input__error:
+  ko-KR: "검색어를 입력해주세요."
+  en-US: "Please enter a search term."
+  ja-JP: "検索語を入力してください。"
+  zh-Hans: "请输入搜索词。"
+  mn-MN: "Хайлтын үг оруулна уу."
+  uz-Latn: "Iltimos, qidiruv so'zini kiriting."
+  my-MM: "ရှာဖွေမှု အသုံးအနှုန်းတစ်ခု ရိုက်ထည့်ပါ။"
+  desc: "search / input / error"
+  platforms: [android]
+
+lostitem__write__add_item__button:
+  ko-KR: "물품 추가"
+  en-US: "Add items"
+  ja-JP: "商品を追加"
+  zh-Hans: "添加物品"
+  mn-MN: "Зүйлс нэмэх"
+  uz-Latn: "Buyum qo'shish"
+  my-MM: "ပစ္စည်းများထည့်ပါ"
+  desc: "write / add_item / button"
+  platforms: [web, ios, android]
+
+lostitem__write__card__label:
+  ko-KR: "카드"
+  en-US: "Card"
+  ja-JP: "カード"
+  zh-Hans: "卡片"
+  mn-MN: "Карт"
+  uz-Latn: "Karta"
+  my-MM: "ကတ်"
+  desc: "write / card / label"
+  platforms: [ios]
+
+lostitem__write__unknown_location__label:
+  ko-KR: "장소 미상"
+  en-US: "Location unknown"
+  ja-JP: "場所不明"
+  zh-Hans: "地点未知"
+  mn-MN: "Байршил тодорхойгүй"
+  uz-Latn: "Joylashuv noma'lum"
+  my-MM: "တည်နေရာ မသိရ"
+  desc: "write / unknown_location / label"
+  platforms: [web, ios]
+
+lostitem__write__lost_date_not_entered__label:
+  ko-KR: "분실일자가 입력되지 않았습니다."
+  en-US: "The date of loss was not entered."
+  ja-JP: "紛失日が入力されていません。"
+  zh-Hans: "未输入丢失日期。"
+  mn-MN: "Алдагдсан огноог оруулаагүй байна."
+  uz-Latn: "Yo'qolgan sana kiritilmagan."
+  my-MM: "ပျောက်ဆုံးသည့်ရက်စွဲကို ထည့်မထားပါ။"
+  desc: "write / lost_date_not_entered / label"
+  platforms: [ios]
+
+lostitem__write__found_date_not_entered__label:
+  ko-KR: "습득일자가 입력되지 않았습니다."
+  en-US: "The date found was not entered."
+  ja-JP: "拾得日が入力されていません。"
+  zh-Hans: "未输入拾得日期。"
+  mn-MN: "Олсон огноог оруулаагүй байна."
+  uz-Latn: "Topilgan sana kiritilmagan."
+  my-MM: "တွေ့ရှိသည့်ရက်စွဲကို ထည့်မထားပါ။"
+  desc: "write / found_date_not_entered / label"
+  platforms: [ios]
+
+lostitem__write__lost_location_not_entered__label:
+  ko-KR: "분실장소가 입력되지 않았습니다."
+  en-US: "The location of the loss was not entered."
+  ja-JP: "紛失場所が入力されていません。"
+  zh-Hans: "未填写丢失地点。"
+  mn-MN: "Алдагдсан газрыг оруулаагүй."
+  uz-Latn: "Yo'qotish joyi kiritilmagan."
+  my-MM: "ပျောက်ဆုံးသည့်နေရာကို ထည့်မထားပါ။"
+  desc: "write / lost_location_not_entered / label"
+  platforms: [ios]
+
+lostitem__write__found_location_not_entered__label:
+  ko-KR: "습득장소가 입력되지 않았습니다."
+  en-US: "The location found was not entered."
+  ja-JP: "拾得場所が入力されていません。"
+  zh-Hans: "未输入拾得地点。"
+  mn-MN: "Олсон газрыг оруулаагүй байна."
+  uz-Latn: "Topilgan joy kiritilmagan."
+  my-MM: "တွေ့ရှိသည့်နေရာကို ထည့်မထားပါ။"
+  desc: "write / found_location_not_entered / label"
+  platforms: [ios]
+
+lostitem__write__enter_lost_location__placeholder:
+  ko-KR: "분실 장소를 입력해주세요."
+  en-US: "Please enter the location where it was lost."
+  ja-JP: "紛失場所を入力してください。"
+  zh-Hans: "请填写丢失地点。"
+  mn-MN: "Алдагдсан байршлыг оруулна уу."
+  uz-Latn: "Iltimos, yo'qolgan joyni kiriting."
+  my-MM: "ပျောက်ဆုံးသွားသည့်နေရာကို ရိုက်ထည့်ပါ။"
+  desc: "write / enter_lost_location / placeholder"
+  platforms: [ios]
+
+lostitem__write__enter_found_location__placeholder:
+  ko-KR: "습득 장소를 입력해주세요."
+  en-US: "Please enter the location where it was found."
+  ja-JP: "拾得場所を入力してください。"
+  zh-Hans: "请输入拾得地点。"
+  mn-MN: "Олсон газрыг оруулна уу."
+  uz-Latn: "Topilgan joyni kiriting."
+  my-MM: "တွေ့ရှိသည့်နေရာကို ရိုက်ထည့်ပါ။"
+  desc: "write / enter_found_location / placeholder"
+  platforms: [ios]
+
+lostitem__write__describe_item_or_lost_location__placeholder:
+  ko-KR: "물품이나 분실 장소에 대한 추가 설명이 있다면 작성해주세요."
+  en-US: "Please write down any additional details regarding the item or the location where it was lost."
+  ja-JP: "商品や紛失場所に関する追加の説明がある場合は、記入してください。"
+  zh-Hans: "请记下有关该物品或其丢失地点的任何其他详细信息。"
+  mn-MN: "Тухайн зүйл эсвэл алдагдсан газрын талаар нэмэлт мэдээлэл бичиж өгнө үү."
+  uz-Latn: "Iltimos, buyum yoki uning yo'qolgan joyi haqida qo'shimcha ma'lumotlarni yozib qo'ying."
+  my-MM: "ပစ္စည်း သို့မဟုတ် ပျောက်ဆုံးသွားသည့်နေရာနှင့်ပတ်သက်သည့် နောက်ထပ်အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။"
+  desc: "write / describe_item_or_lost_location / placeholder"
+  platforms: [web, ios]
+
+lostitem__write__describe_item_or_found_location__placeholder:
+  ko-KR: "물품이나 습득 장소에 대한 추가 설명이 있다면 작성해주세요."
+  en-US: "Please write down any additional details regarding the item or the location where it was found."
+  ja-JP: "商品や拾得場所についてのさらなる説明がある場合は、記入してください。"
+  zh-Hans: "请记下有关该物品或其发现地点的任何其他详细信息。"
+  mn-MN: "Тухайн зүйл эсвэл олдсон байршлын талаар нэмэлт мэдээлэл бичнэ үү."
+  uz-Latn: "Iltimos, buyum yoki uning topilgan joyi haqida qo'shimcha ma'lumotlarni yozib qo'ying."
+  my-MM: "ပစ္စည်း သို့မဟုတ် တွေ့ရှိခဲ့သည့်နေရာနှင့်ပတ်သက်သည့် နောက်ထပ်အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။"
+  desc: "write / describe_item_or_found_location / placeholder"
+  platforms: [ios]
+
+lostitem__write__register_photo__button:
+  ko-KR: "사진 등록하기"
+  en-US: "Upload Photo"
+  ja-JP: "写真を登録する"
+  zh-Hans: "上传照片"
+  mn-MN: "Зураг байршуулах"
+  uz-Latn: "Surat yuklash"
+  my-MM: "ဓာတ်ပုံတင်ပါ"
+  desc: "write / register_photo / button"
+  platforms: [ios]
+
+lostitem__write__photo__label:
+  ko-KR: "사진"
+  en-US: "Picture"
+  ja-JP: "写真"
+  zh-Hans: "照片"
+  mn-MN: "Зураг"
+  uz-Latn: "Rasm"
+  my-MM: "ပုံ"
+  desc: "write / photo / label"
+  platforms: [web, ios]
+
+lostitem__write__item_type__label:
+  ko-KR: "품목"
+  en-US: "Item"
+  ja-JP: "アイテム"
+  zh-Hans: "物品"
+  mn-MN: "Зүйл"
+  uz-Latn: "Buyum"
+  my-MM: "ပစ္စည်း"
+  desc: "write / item_type / label"
+  platforms: [ios]
+
+lostitem__write__select_item_type__label:
+  ko-KR: "품목을 선택해주세요."
+  en-US: "Please select an item."
+  ja-JP: "アイテムを選択してください。"
+  zh-Hans: "请选择一项。"
+  mn-MN: "Зүйл сонгоно уу."
+  uz-Latn: "Iltimos, buyumni tanlang."
+  my-MM: "ကျေးဇူးပြု၍ ပစ္စည်းတစ်ခုကို ရွေးချယ်ပါ။"
+  desc: "write / select_item_type / label"
+  platforms: [ios]
+
+lostitem__write__content__label:
+  ko-KR: "내용"
+  en-US: "Details"
+  ja-JP: "内容"
+  zh-Hans: "内容"
+  mn-MN: "Дэлгэрэнгүй"
+  uz-Latn: "Tafsilot"
+  my-MM: "အသေးစိတ်"
+  desc: "write / content / label"
+  platforms: [ios]
+
+lostitem__write__add_lost_item_header__label:
+  ko-KR: "표시는 필수 입력항목입니다."
+  en-US: "Marked fields are required."
+  ja-JP: "表示は必須入力項目です。"
+  zh-Hans: "标记为必填项。"
+  mn-MN: "Заавал бөглөх талбар гэж тэмдэглэсэн."
+  uz-Latn: "Belgilangan maydon to'ldirish shart."
+  my-MM: "မှတ်သားထားသော ကွက်လပ်သည် မဖြစ်မနေဖြည့်ရမည့် ကွက်လပ်ဖြစ်သည်။"
+  desc: "write / add_lost_item_header / label"
+  platforms: [ios]
+
+lostitem__write__calendar__content_description:
+  ko-KR: "이전 달"
+  en-US: "Previous month"
+  ja-JP: "前月"
+  zh-Hans: "上个月"
+  mn-MN: "Өмнөх сар"
+  uz-Latn: "Oldingi oy"
+  my-MM: "ယခင်လ"
+  desc: "write / calendar / content_description"
+  platforms: [web]
+
+lostitem__write__enter_lost_date__button:
+  ko-KR: "분실 일자를 입력해주세요."
+  en-US: "Please enter the date it was lost."
+  ja-JP: "紛失日を入力してください。"
+  zh-Hans: "请输入丢失日期。"
+  mn-MN: "Алдагдсан огноог оруулна уу."
+  uz-Latn: "Yo'qolgan sanani kiriting."
+  my-MM: "ပျောက်ဆုံးသည့်ရက်စွဲကို ရိုက်ထည့်ပါ။"
+  desc: "write / enter_lost_date / button"
+  platforms: [ios]
+
+lostitem__write__enter_found_date__button:
+  ko-KR: "습득 일자를 입력해주세요."
+  en-US: "Please enter the date found."
+  ja-JP: "拾得日を入力してください。"
+  zh-Hans: "请输入拾得日期。"
+  mn-MN: "Олсон огноог оруулна уу."
+  uz-Latn: "Topilgan sanani kiriting."
+  my-MM: "တွေ့ရှိသည့်ရက်စွဲကို ရိုက်ထည့်ပါ။"
+  desc: "write / enter_found_date / button"
+  platforms: [ios]
+
+lostitem__write__lost_date__label:
+  ko-KR: "분실 일자"
+  en-US: "Date lost"
+  ja-JP: "紛失日"
+  zh-Hans: "丢失日期"
+  mn-MN: "Алдагдсан огноо"
+  uz-Latn: "Yo'qolgan sana"
+  my-MM: "ပျောက်ဆုံးသည့်ရက်စွဲ"
+  desc: "write / lost_date / label"
+  platforms: [ios]
+
+lostitem__write__found_date__label:
+  ko-KR: "습득 일자"
+  en-US: "Date found"
+  ja-JP: "拾得日"
+  zh-Hans: "拾得日期"
+  mn-MN: "Олсон огноо"
+  uz-Latn: "Topilgan sana"
+  my-MM: "တွေ့ရှိသည့်ရက်စွဲ"
+  desc: "write / found_date / label"
+  platforms: [ios]
+
+lostitem__write__date_picker_confirm__button:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "write / date_picker_confirm / button"
+  platforms: [web, ios, android]
+
+lostitem__write__date_picker_reset__button:
+  ko-KR: "초기화"
+  en-US: "Reset"
+  ja-JP: "初期化"
+  zh-Hans: "重置"
+  mn-MN: "Дахин тохируулах"
+  uz-Latn: "Qayta o'rnatish"
+  my-MM: "ပြန်လည်သတ်မှတ်ခြင်း"
+  desc: "write / date_picker_reset / button"
+  platforms: [web, android]
+
+lostitem__write__done__button:
+  ko-KR: "작성 완료"
+  en-US: "Writing complete"
+  ja-JP: "作成完了"
+  zh-Hans: "填写完成"
+  mn-MN: "Бичиж дууслаа"
+  uz-Latn: "Yozuv tugallandi"
+  my-MM: "ရေးသားခြင်း ပြီးစီးပါပြီ"
+  desc: "write / done / button"
+  platforms: [web, ios, android]
+
+lostitem__write__done__error:
+  ko-KR: "글 작성에 실패했습니다."
+  en-US: "Failed to write the post."
+  ja-JP: "書き込みに失敗しました。"
+  zh-Hans: "帖子发布失败。"
+  mn-MN: "Нийтлэлийг бичиж чадсангүй."
+  uz-Latn: "Postni yozib bo'lmadi."
+  my-MM: "ပို့စ်ရေးတာ မအောင်မြင်ဘူး။"
+  desc: "write / done / error"
+  platforms: [android]
+
+lostitem__write__form_content__label:
+  ko-KR: "습득한 물건에 대한 설명을 적어주세요."
+  en-US: "Please write a description of the found item."
+  ja-JP: "拾得したものの説明を書いてください。"
+  zh-Hans: "请描述一下捡到的物品。"
+  mn-MN: "Олдсон зүйлийн тайлбарыг бичнэ үү."
+  uz-Latn: "Iltimos, topilgan buyumning tavsifini yozing."
+  my-MM: "တွေ့ရှိသောပစ္စည်း၏ ဖော်ပြချက်ကို ရေးပါ။"
+  desc: "write / form_content / label"
+  platforms: [web]
+
+lostitem__write__form_content__error:
+  ko-KR: "최대 {maxLength}자까지 입력 가능합니다."
+  en-US: "You can enter up to {maxLength} characters."
+  ja-JP: "最大{maxLength}文字まで入力可能です。"
+  zh-Hans: "您最多可以输入{maxLength}个字符。"
+  mn-MN: "Та {maxLength} хүртэлх тэмдэгт оруулж болно."
+  uz-Latn: "Siz {maxLength} belgigacha kiritishingiz mumkin."
+  my-MM: "စာလုံး {maxLength} အထိ ရိုက်ထည့်နိုင်ပါသည်။"
+  params: { maxLength: int }
+  desc: "write / form_content / error"
+  platforms: [web]
+
+lostitem__write__form_found_place__placeholder:
+  ko-KR: "예상되는 분실 장소가 있다면 입력해주세요."
+  en-US: "Please enter any expected locations where the loss occurred."
+  ja-JP: "予想される紛失場所がある場合は入力してください。"
+  zh-Hans: "请填写预计的丢失地点。"
+  mn-MN: "Алдагдал гарсан гэж үзэж буй байршлуудыг оруулна уу."
+  uz-Latn: "Iltimos, yo'qotish sodir bo'lgan barcha kutilgan joylarni kiriting."
+  my-MM: "ဆုံးရှုံးမှုဖြစ်ပွားခဲ့သည့် မျှော်လင့်ထားသည့်နေရာများကို ထည့်သွင်းပါ။"
+  desc: "write / form_found_place / placeholder"
+  platforms: [web]
+
+lostitem__write__lost_item_image__content_description:
+  ko-KR: "분실물 이미지"
+  en-US: "Lost item image"
+  ja-JP: "紛失物画像"
+  zh-Hans: "丢失物品图片"
+  mn-MN: "Алдагдсан зүйлийн зураг"
+  uz-Latn: "Yo'qolgan buyum tasviri"
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်းပုံ"
+  desc: "write / lost_item_image / content_description"
+  platforms: [web]
+
+lostitem__write__delete_image__content_description:
+  ko-KR: "이미지 삭제"
+  en-US: "Delete image"
+  ja-JP: "画像の削除"
+  zh-Hans: "删除图片"
+  mn-MN: "Зургийг устгах"
+  uz-Latn: "Rasmni o'chirish"
+  my-MM: "ပုံကို ဖျက်ပါ"
+  desc: "write / delete_image / content_description"
+  platforms: [web]
+
+lostitem__write__found_date__title:
+  ko-KR: "습득 일자"
+  en-US: "Date found"
+  ja-JP: "拾得日"
+  zh-Hans: "拾得日期"
+  mn-MN: "Олсон огноо"
+  uz-Latn: "Topilgan sana"
+  my-MM: "တွေ့ရှိသည့်ရက်စွဲ"
+  desc: "write / found_date / title"
+  platforms: [web, ios, android]
+
+lostitem__write__found_date__placeholder:
+  ko-KR: "습득 일자를 입력해주세요."
+  en-US: "Please enter the date found."
+  ja-JP: "拾得日を入力してください。"
+  zh-Hans: "请输入拾得日期。"
+  mn-MN: "Олсон огноог оруулна уу."
+  uz-Latn: "Topilgan sanani kiriting."
+  my-MM: "တွေ့ရှိသည့်ရက်စွဲကို ရိုက်ထည့်ပါ။"
+  desc: "write / found_date / placeholder"
+  platforms: [web, ios, android]
+
+lostitem__write__found_date__error:
+  ko-KR: "습득일자가 입력되지 않았습니다."
+  en-US: "The date found was not entered."
+  ja-JP: "拾得日が入力されていません。"
+  zh-Hans: "未输入拾得日期。"
+  mn-MN: "Олсон огноог оруулаагүй байна."
+  uz-Latn: "Topilgan sana kiritilmagan."
+  my-MM: "တွေ့ရှိသည့်ရက်စွဲကို ထည့်မထားပါ။"
+  desc: "write / found_date / error"
+  platforms: [web, ios, android]
+
+lostitem__write__found_location__title:
+  ko-KR: "습득 장소"
+  en-US: "Location found"
+  ja-JP: "拾得場所"
+  zh-Hans: "拾得地点"
+  mn-MN: "Олсон газар"
+  uz-Latn: "Topilgan joy"
+  my-MM: "တွေ့ရှိသည့်နေရာ"
+  desc: "write / found_location / title"
+  platforms: [web, ios, android]
+
+lostitem__write__found_location__placeholder:
+  ko-KR: "습득 장소를 입력해주세요."
+  en-US: "Please enter the location where it was found."
+  ja-JP: "拾得場所を入力してください。"
+  zh-Hans: "请输入拾得地点。"
+  mn-MN: "Олсон газрыг оруулна уу."
+  uz-Latn: "Topilgan joyni kiriting."
+  my-MM: "တွေ့ရှိသည့်နေရာကို ရိုက်ထည့်ပါ။"
+  desc: "write / found_location / placeholder"
+  platforms: [web, ios, android]
+
+lostitem__write__found_location__error:
+  ko-KR: "습득장소가 입력되지 않았습니다."
+  en-US: "The location found was not entered."
+  ja-JP: "拾得場所が入力されていません。"
+  zh-Hans: "未输入拾得地点。"
+  mn-MN: "Олсон газрыг оруулаагүй байна."
+  uz-Latn: "Topilgan joy kiritilmagan."
+  my-MM: "တွေ့ရှိသည့်နေရာကို ထည့်မထားပါ။"
+  desc: "write / found_location / error"
+  platforms: [web, ios, android]
+
+lostitem__write__header__caption:
+  ko-KR: "표시는 필수 입력 항목입니다."
+  en-US: "Marked fields are required."
+  ja-JP: "表示は必須入力項目です。"
+  zh-Hans: "标记为必填项。"
+  mn-MN: "Заавал бөглөх талбар гэж тэмдэглэсэн."
+  uz-Latn: "Belgilangan maydon to'ldirish shart."
+  my-MM: "မှတ်သားထားသော ကွက်လပ်သည် မဖြစ်မနေဖြည့်ရမည့် ကွက်လပ်ဖြစ်သည်။"
+  desc: "write / header / caption"
+  platforms: [ios, android]
+
+lostitem__write__header_found__title:
+  ko-KR: "주인을 찾아요"
+  en-US: "Looking for the owner"
+  ja-JP: "持ち主を探しています"
+  zh-Hans: "寻找失主"
+  mn-MN: "Эзэмшигчийг хайж байна"
+  uz-Latn: "Egasini qidiryapman"
+  my-MM: "ပိုင်ရှင်ကိုရှာနေတာ"
+  desc: "write / header_found / title"
+  platforms: [web, ios, android]
+
+lostitem__write__header_found__description:
+  ko-KR: "습득한 물건을 자세히 설명해주세요!"
+  en-US: "Please describe the found item in detail!"
+  ja-JP: "拾得したものを詳しく説明してください！"
+  zh-Hans: "请详细描述所发现的物品！"
+  mn-MN: "Олдсон зүйлийг дэлгэрэнгүй тайлбарлана уу!"
+  uz-Latn: "Iltimos, topilgan buyumni batafsil tasvirlab bering!"
+  my-MM: "တွေ့ရှိခဲ့တဲ့ ပစ္စည်းကို အသေးစိတ်ဖော်ပြပါ။"
+  desc: "write / header_found / description"
+  platforms: [web, ios, android]
+
+lostitem__write__header_lost__title:
+  ko-KR: "잃어버렸어요"
+  en-US: "I lost it"
+  ja-JP: "なくしました"
+  zh-Hans: "我把它弄丢了"
+  mn-MN: "Би үүнийг алдсан"
+  uz-Latn: "Men uni yo'qotib qo'ydim"
+  my-MM: "ကျွန်တော် ပျောက်သွားပြီ"
+  desc: "write / header_lost / title"
+  platforms: [web, ios, android]
+
+lostitem__write__header_lost__description:
+  ko-KR: "분실한 물건을 자세히 설명해주세요!"
+  en-US: "Please describe the lost item in detail!"
+  ja-JP: "紛失したものを詳しく説明してください！"
+  zh-Hans: "请详细描述丢失的物品！"
+  mn-MN: "Алдагдсан зүйлээ дэлгэрэнгүй тайлбарлана уу!"
+  uz-Latn: "Iltimos, yo'qolgan buyumni batafsil tasvirlab bering!"
+  my-MM: "ပျောက်ဆုံးသွားတဲ့ပစ္စည်းကို အသေးစိတ်ရှင်းပြပါ။"
+  desc: "write / header_lost / description"
+  platforms: [web, ios, android]
+
+lostitem__write__image_upload__button:
+  ko-KR: "사진 등록하기"
+  en-US: "Upload Photo"
+  ja-JP: "写真を登録する"
+  zh-Hans: "上传照片"
+  mn-MN: "Зураг байршуулах"
+  uz-Latn: "Surat yuklash"
+  my-MM: "ဓာတ်ပုံတင်ပါ"
+  desc: "write / image_upload / button"
+  platforms: [web, ios, android]
+
+lostitem__write__image_upload__error:
+  ko-KR: "사진 업로드에 실패했습니다."
+  en-US: "Failed to upload photo."
+  ja-JP: "写真のアップロードに失敗しました。"
+  zh-Hans: "照片上传失败。"
+  mn-MN: "Зураг байршуулж чадсангүй."
+  uz-Latn: "Surat yuklanmadi."
+  my-MM: "ဓာတ်ပုံတင်၍မရပါ။"
+  desc: "write / image_upload / error"
+  platforms: [android]
+
+lostitem__write__image_upload_found__description:
+  ko-KR: "습득물 사진을 업로드해주세요."
+  en-US: "Please upload a photo of the found item."
+  ja-JP: "拾得物の写真をアップロードしてください。"
+  zh-Hans: "请上传拾获物品的照片。"
+  mn-MN: "Олдсон зүйлийн зургийг байршуулна уу."
+  uz-Latn: "Iltimos, topilgan buyumning rasmini yuklang."
+  my-MM: "တွေ့ရှိသောပစ္စည်း၏ ဓာတ်ပုံကို အပ်လုဒ်လုပ်ပါ။"
+  desc: "write / image_upload_found / description"
+  platforms: [web, ios, android]
+
+lostitem__write__image_upload_invalid__error:
+  ko-KR: "이미지가 아닙니다."
+  en-US: "This is not an image file."
+  ja-JP: "画像ではありません。"
+  zh-Hans: "这不是一张图片。"
+  mn-MN: "Энэ бол дүрс биш."
+  uz-Latn: "Bu rasm emas."
+  my-MM: "၎င်းသည် ပုံရိပ်တစ်ခု မဟုတ်ပါ။"
+  desc: "write / image_upload_invalid / error"
+  platforms: [android]
+
+lostitem__write__image_upload_lost__description:
+  ko-KR: "분실물 사진을 업로드해주세요."
+  en-US: "Please upload a photo of the lost item."
+  ja-JP: "紛失物の写真をアップロードしてください。"
+  zh-Hans: "请上传丢失物品的照片。"
+  mn-MN: "Алдагдсан зүйлийн зургийг байршуулна уу."
+  uz-Latn: "Iltimos, yo'qolgan buyumning rasmini yuklang."
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်း၏ ဓာတ်ပုံကို အပ်လုဒ်လုပ်ပါ။"
+  desc: "write / image_upload_lost / description"
+  platforms: [web, ios, android]
+
+lostitem__write__image_upload_max__error:
+  ko-KR: "더 이상 사진을 추가할 수 없습니다."
+  en-US: "You can no longer add photos."
+  ja-JP: "もう写真を追加できません。"
+  zh-Hans: "您无法再添加照片。"
+  mn-MN: "Та цаашид зураг нэмэх боломжгүй."
+  uz-Latn: "Siz endi rasmlar qo'sha olmaysiz."
+  my-MM: "ဓာတ်ပုံတွေ ထပ်ထည့်လို့ မရတော့ပါဘူး။"
+  desc: "write / image_upload_max / error"
+  platforms: [web, android]
+
+lostitem__write__lost_item_number__label:
+  ko-KR: "분실물 {number}"
+  en-US: "Lost item {number}"
+  ja-JP: "紛失物 {number}"
+  zh-Hans: "失物 {number}"
+  mn-MN: "Алдсан эд зүйл {number}"
+  uz-Latn: "Yo'qolgan buyum {number}"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း {number}"
+  params: { number: int }
+  desc: "write / lost_item_number / label"
+  platforms: [ios]
+
+lostitem__write__found_item_number__label:
+  ko-KR: "습득물 {number}"
+  en-US: "Found item {number}"
+  ja-JP: "拾得物 {number}"
+  zh-Hans: "拾得物 {number}"
+  mn-MN: "Олдсон эд зүйл {number}"
+  uz-Latn: "Topilma {number}"
+  my-MM: "တွေ့ရှိပစ္စည်း {number}"
+  params: { number: int }
+  desc: "write / found_item_number / label"
+  platforms: [ios]
+
+lostitem__write__item_type__title:
+  ko-KR: "품목"
+  en-US: "Item"
+  ja-JP: "アイテム"
+  zh-Hans: "物品"
+  mn-MN: "Зүйл"
+  uz-Latn: "Buyum"
+  my-MM: "ပစ္စည်း"
+  desc: "write / item_type / title"
+  platforms: [web, ios, android]
+
+lostitem__write__item_type__placeholder:
+  ko-KR: "품목을 선택해주세요."
+  en-US: "Please select an item."
+  ja-JP: "アイテムを選択してください。"
+  zh-Hans: "请选择一项。"
+  mn-MN: "Зүйл сонгоно уу."
+  uz-Latn: "Iltimos, buyumni tanlang."
+  my-MM: "ကျေးဇူးပြု၍ ပစ္စည်းတစ်ခုကို ရွေးချယ်ပါ။"
+  desc: "write / item_type / placeholder"
+  platforms: [ios, android]
+
+lostitem__write__item_type__error:
+  ko-KR: "품목이 선택되지 않았습니다."
+  en-US: "The item was not selected."
+  ja-JP: "アイテムが選択されていません。"
+  zh-Hans: "未选择该物品。"
+  mn-MN: "Энэ зүйлийг сонгоогүй байна."
+  uz-Latn: "Buyum tanlanmagan."
+  my-MM: "အရာကို ရွေးချယ်မထားပါ။"
+  desc: "write / item_type / error"
+  platforms: [web, ios, android]
+
+lostitem__write__id_card__label:
+  ko-KR: "신분증"
+  en-US: "ID"
+  ja-JP: "身分証明書"
+  zh-Hans: "身份证件"
+  mn-MN: "ID"
+  uz-Latn: "ID"
+  my-MM: "အိုင်ဒီ"
+  desc: "write / id_card / label"
+  platforms: [ios]
+
+lostitem__write__wallet__label:
+  ko-KR: "지갑"
+  en-US: "Wallet"
+  ja-JP: "財布"
+  zh-Hans: "钱包"
+  mn-MN: "Түрийвч"
+  uz-Latn: "Hamyon"
+  my-MM: "ပိုက်ဆံအိတ်"
+  desc: "write / wallet / label"
+  platforms: [ios]
+
+lostitem__write__electronics__label:
+  ko-KR: "전자제품"
+  en-US: "Electronic products"
+  ja-JP: "電子製品"
+  zh-Hans: "电子产品"
+  mn-MN: "Электрон бүтээгдэхүүн"
+  uz-Latn: "Elektron mahsulotlar"
+  my-MM: "အီလက်ထရွန်းနစ်ထုတ်ကုန်များ"
+  desc: "write / electronics / label"
+  platforms: [ios]
+
+lostitem__write__lost_location__label:
+  ko-KR: "분실 장소"
+  en-US: "Lost location"
+  ja-JP: "紛失場所"
+  zh-Hans: "丢失地点"
+  mn-MN: "Алдагдсан байршил"
+  uz-Latn: "Yo'qolgan joylashuv"
+  my-MM: "ပျောက်ဆုံးသွားသောနေရာ"
+  desc: "write / lost_location / label"
+  platforms: [ios]
+
+lostitem__write__found_location__label:
+  ko-KR: "습득 장소"
+  en-US: "Location found"
+  ja-JP: "拾得場所"
+  zh-Hans: "拾得地点"
+  mn-MN: "Олсон газар"
+  uz-Latn: "Topilgan joy"
+  my-MM: "တွေ့ရှိသည့်နေရာ"
+  desc: "write / found_location / label"
+  platforms: [ios]
+
+lostitem__write__lost_date__title:
+  ko-KR: "분실 일자"
+  en-US: "Date lost"
+  ja-JP: "紛失日"
+  zh-Hans: "丢失日期"
+  mn-MN: "Алдагдсан огноо"
+  uz-Latn: "Yo'qolgan sana"
+  my-MM: "ပျောက်ဆုံးသည့်ရက်စွဲ"
+  desc: "write / lost_date / title"
+  platforms: [web, ios, android]
+
+lostitem__write__lost_date__placeholder:
+  ko-KR: "분실 일자를 입력해주세요."
+  en-US: "Please enter the date it was lost."
+  ja-JP: "紛失日を入力してください。"
+  zh-Hans: "请输入丢失日期。"
+  mn-MN: "Алдагдсан огноог оруулна уу."
+  uz-Latn: "Yo'qolgan sanani kiriting."
+  my-MM: "ပျောက်ဆုံးသည့်ရက်စွဲကို ရိုက်ထည့်ပါ။"
+  desc: "write / lost_date / placeholder"
+  platforms: [web, ios, android]
+
+lostitem__write__lost_date__error:
+  ko-KR: "분실일자가 입력되지 않았습니다."
+  en-US: "The date of loss was not entered."
+  ja-JP: "紛失日が入力されていません。"
+  zh-Hans: "未输入丢失日期。"
+  mn-MN: "Алдагдсан огноог оруулаагүй байна."
+  uz-Latn: "Yo'qolgan sana kiritilmagan."
+  my-MM: "ပျောက်ဆုံးသည့်ရက်စွဲကို ထည့်မထားပါ။"
+  desc: "write / lost_date / error"
+  platforms: [web, ios, android]
+
+lostitem__write__lost_item_form__content_description:
+  ko-KR: "분실물 삭제"
+  en-US: "Delete lost items"
+  ja-JP: "紛失物の削除"
+  zh-Hans: "删除丢失物品"
+  mn-MN: "Алдагдсан зүйлсийг устгах"
+  uz-Latn: "Yo'qolgan narsalarni o'chirish"
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်းများကိုဖျက်ပါ"
+  desc: "write / lost_item_form / content_description"
+  platforms: [web]
+
+lostitem__write__lost_item_write_bottom_sheet__content_description:
+  ko-KR: "글쓰기 유형 선택"
+  en-US: "Select post type"
+  ja-JP: "投稿タイプの選択"
+  zh-Hans: "选择发帖类型"
+  mn-MN: "Бичих төрлийг сонгоно уу"
+  uz-Latn: "Yozish turini tanlang"
+  my-MM: "ရေးသားမှုအမျိုးအစားကို ရွေးချယ်ပါ"
+  desc: "write / lost_item_write_bottom_sheet / content_description"
+  platforms: [web]
+
+lostitem__write__lost_item_write_page__error:
+  ko-KR: "물품을 추가해주세요."
+  en-US: "Please add items."
+  ja-JP: "商品を追加してください。"
+  zh-Hans: "请添加物品。"
+  mn-MN: "Зүйлс нэмнэ үү."
+  uz-Latn: "Iltimos, buyumlarni qo'shing."
+  my-MM: "ကျေးဇူးပြု၍ ပစ္စည်းများကိုထည့်ပါ။"
+  desc: "write / lost_item_write_page / error"
+  platforms: [web]
+
+lostitem__write__lost_location__title:
+  ko-KR: "분실 장소"
+  en-US: "Lost location"
+  ja-JP: "紛失場所"
+  zh-Hans: "丢失地点"
+  mn-MN: "Алдагдсан байршил"
+  uz-Latn: "Yo'qolgan joylashuv"
+  my-MM: "ပျောက်ဆုံးသွားသောနေရာ"
+  desc: "write / lost_location / title"
+  platforms: [web, ios, android]
+
+lostitem__write__lost_location__placeholder:
+  ko-KR: "분실 장소를 입력해주세요."
+  en-US: "Please enter the location where it was lost."
+  ja-JP: "紛失場所を入力してください。"
+  zh-Hans: "请填写丢失地点。"
+  mn-MN: "Алдагдсан байршлыг оруулна уу."
+  uz-Latn: "Iltimos, yo'qolgan joyni kiriting."
+  my-MM: "ပျောက်ဆုံးသွားသည့်နေရာကို ရိုက်ထည့်ပါ။"
+  desc: "write / lost_location / placeholder"
+  platforms: [ios, android]
+
+lostitem__write__mobile_date_picker__label:
+  ko-KR: "년"
+  en-US: "Year"
+  ja-JP: "年"
+  zh-Hans: "年"
+  mn-MN: "Жил"
+  uz-Latn: "Yil"
+  my-MM: "နှစ်"
+  desc: "write / mobile_date_picker / label"
+  platforms: [web]
+
+lostitem__write__more_description__title:
+  ko-KR: "내용"
+  en-US: "Details"
+  ja-JP: "内容"
+  zh-Hans: "内容"
+  mn-MN: "Дэлгэрэнгүй"
+  uz-Latn: "Tafsilot"
+  my-MM: "အသေးစိတ်"
+  desc: "write / more_description / title"
+  platforms: [web, ios, android]
+
+lostitem__write__more_description__placeholder:
+  ko-KR: "물품이나 습득 장소에 대한 추가 설명이 있다면 작성해주세요."
+  en-US: "Please write down any additional details regarding the item or the location where it was found."
+  ja-JP: "商品や拾得場所についてのさらなる説明がある場合は、記入してください。"
+  zh-Hans: "请记下有关该物品或其发现地点的任何其他详细信息。"
+  mn-MN: "Тухайн зүйл эсвэл олдсон байршлын талаар нэмэлт мэдээлэл бичнэ үү."
+  uz-Latn: "Iltimos, buyum yoki uning topilgan joyi haqida qo'shimcha ma'lumotlarni yozib qo'ying."
+  my-MM: "ပစ္စည်း သို့မဟုတ် တွေ့ရှိခဲ့သည့်နေရာနှင့်ပတ်သက်သည့် နောက်ထပ်အသေးစိတ်အချက်အလက်များကို ရေးမှတ်ထားပါ။"
+  desc: "write / more_description / placeholder"
+  platforms: [ios, android]
+
+lostitem__write__upload_lost_item_photo__label:
+  ko-KR: "분실물 사진을 업로드해주세요."
+  en-US: "Please upload a photo of the lost item."
+  ja-JP: "紛失物の写真をアップロードしてください。"
+  zh-Hans: "请上传丢失物品的照片。"
+  mn-MN: "Алдагдсан зүйлийн зургийг байршуулна уу."
+  uz-Latn: "Iltimos, yo'qolgan buyumning rasmini yuklang."
+  my-MM: "ပျောက်ဆုံးသွားသောပစ္စည်း၏ ဓာတ်ပုံကို အပ်လုဒ်လုပ်ပါ။"
+  desc: "write / upload_lost_item_photo / label"
+  platforms: [ios]
+
+lostitem__write__upload_found_item_photo__label:
+  ko-KR: "습득물 사진을 업로드해주세요."
+  en-US: "Please upload a photo of the found item."
+  ja-JP: "拾得物の写真をアップロードしてください。"
+  zh-Hans: "请上传拾获物品的照片。"
+  mn-MN: "Олдсон зүйлийн зургийг байршуулна уу."
+  uz-Latn: "Iltimos, topilgan buyumning rasmini yuklang."
+  my-MM: "တွေ့ရှိသောပစ္စည်း၏ ဓာတ်ပုံကို အပ်လုဒ်လုပ်ပါ။"
+  desc: "write / upload_found_item_photo / label"
+  platforms: [ios]
+
+lostitem__write__post_lost_item__title:
+  ko-KR: "습득물 신고"
+  en-US: "Report found"
+  ja-JP: "拾得物の報告"
+  zh-Hans: "报告拾得物"
+  mn-MN: "Олдсон эд зүйлийг мэдүүлэх"
+  uz-Latn: "Topilgan buyum haqida xabar berish"
+  my-MM: "တွေ့ရှိပစ္စည်း တင်ပြရန်"
+  desc: "write / post_lost_item / title"
+  platforms: [ios]
+
+lostitem__write__post_lost_item_view_model__toast:
+  ko-KR: "게시글 작성이 완료되었습니다."
+  en-US: "The post has been published."
+  ja-JP: "投稿の作成が完了しました。"
+  zh-Hans: "帖子发布完成。"
+  mn-MN: "Нийтлэл нийтлэгдлээ."
+  uz-Latn: "Post e'lon qilindi."
+  my-MM: "ပို့စ်တင်ပြီးပါပြီ။"
+  desc: "write / post_lost_item_view_model / toast"
+  platforms: [web, ios]
+
+lostitem__write__describe_found_item__label:
+  ko-KR: "습득한 물건을 자세히 설명해주세요!"
+  en-US: "Please describe the found item in detail!"
+  ja-JP: "拾得したものを詳しく説明してください！"
+  zh-Hans: "请详细描述所发现的物品！"
+  mn-MN: "Олдсон зүйлийг дэлгэрэнгүй тайлбарлана уу!"
+  uz-Latn: "Iltimos, topilgan buyumni batafsil tasvirlab bering!"
+  my-MM: "တွေ့ရှိခဲ့တဲ့ ပစ္စည်းကို အသေးစိတ်ဖော်ပြပါ။"
+  desc: "write / describe_found_item / label"
+  platforms: [ios]
+
+lostitem__write__describe_lost_item__label:
+  ko-KR: "분실한 물건을 자세히 설명해주세요!"
+  en-US: "Please describe the lost item in detail!"
+  ja-JP: "紛失したものを詳しく説明してください！"
+  zh-Hans: "请详细描述丢失的物品！"
+  mn-MN: "Алдагдсан зүйлээ дэлгэрэнгүй тайлбарлана уу!"
+  uz-Latn: "Iltimos, yo'qolgan buyumni batafsil tasvirlab bering!"
+  my-MM: "ပျောက်ဆုံးသွားတဲ့ပစ္စည်းကို အသေးစိတ်ရှင်းပြပါ။"
+  desc: "write / describe_lost_item / label"
+  platforms: [ios]
+
+lostitem__write__toolbar__title:
+  ko-KR: "분실물 신고"
+  en-US: "Report lost item"
+  ja-JP: "紛失物の報告"
+  zh-Hans: "报告丢失物品"
+  mn-MN: "Алдсан эд зүйлийг мэдүүлэх"
+  uz-Latn: "Yo'qolgan buyum haqida xabar berish"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း တင်ပြရန်"
+  desc: "write / toolbar / title"
+  platforms: [web, ios, android]
+
+lostitem__write__toolbar_found__title:
+  ko-KR: "습득물 신고"
+  en-US: "Report found"
+  ja-JP: "拾得物の報告"
+  zh-Hans: "报告拾得物"
+  mn-MN: "Олдсон эд зүйлийг мэдүүлэх"
+  uz-Latn: "Topilgan buyum haqida xabar berish"
+  my-MM: "တွေ့ရှိပစ္စည်း တင်ပြရန်"
+  desc: "write / toolbar_found / title"
+  platforms: [web, ios, android]
+
+lostitem__write__toolbar_lost__title:
+  ko-KR: "분실물 신고"
+  en-US: "Report lost item"
+  ja-JP: "紛失物の報告"
+  zh-Hans: "报告丢失物品"
+  mn-MN: "Алдсан эд зүйлийг мэдүүлэх"
+  uz-Latn: "Yo'qolgan buyum haqida xabar berish"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း တင်ပြရန်"
+  desc: "write / toolbar_lost / title"
+  platforms: [ios, android]
+
+lostitem__common__board_lost_and_found__label:
+  ko-KR: "분실물"
+  en-US: "Lost item"
+  ja-JP: "紛失物"
+  zh-Hans: "失物"
+  mn-MN: "Алдсан эд зүйл"
+  uz-Latn: "Yo'qolgan buyum"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း"
+  desc: "common / board_lost_and_found / label"
+  platforms: [web, android]
+
+lostitem__common__category_card__label:
+  ko-KR: "카드"
+  en-US: "Card"
+  ja-JP: "カード"
+  zh-Hans: "卡片"
+  mn-MN: "Карт"
+  uz-Latn: "Karta"
+  my-MM: "ကတ်"
+  desc: "common / category_card / label"
+  platforms: [web, ios, android]
+
+lostitem__common__category_electronic__label:
+  ko-KR: "전자제품"
+  en-US: "Electronic products"
+  ja-JP: "電子製品"
+  zh-Hans: "电子产品"
+  mn-MN: "Электрон бүтээгдэхүүн"
+  uz-Latn: "Elektron mahsulotlar"
+  my-MM: "အီလက်ထရွန်းနစ်ထုတ်ကုန်များ"
+  desc: "common / category_electronic / label"
+  platforms: [web, ios, android]
+
+lostitem__common__category_id__label:
+  ko-KR: "신분증"
+  en-US: "ID"
+  ja-JP: "身分証明書"
+  zh-Hans: "身份证件"
+  mn-MN: "ID"
+  uz-Latn: "ID"
+  my-MM: "အိုင်ဒီ"
+  desc: "common / category_id / label"
+  platforms: [web, ios, android]
+
+lostitem__common__category_other__label:
+  ko-KR: "기타"
+  en-US: "Other"
+  ja-JP: "その他"
+  zh-Hans: "其他"
+  mn-MN: "Бусад"
+  uz-Latn: "Boshqa"
+  my-MM: "အခြား"
+  desc: "common / category_other / label"
+  platforms: [web, ios, android]
+
+lostitem__common__category_wallet__label:
+  ko-KR: "지갑"
+  en-US: "Wallet"
+  ja-JP: "財布"
+  zh-Hans: "钱包"
+  mn-MN: "Түрийвч"
+  uz-Latn: "Hamyon"
+  my-MM: "ပိုက်ဆံအိတ်"
+  desc: "common / category_wallet / label"
+  platforms: [web, ios, android]
+
+lostitem__common__found_item__label:
+  ko-KR: "습득물"
+  en-US: "Found item"
+  ja-JP: "拾得物"
+  zh-Hans: "拾得物"
+  mn-MN: "Олдвор"
+  uz-Latn: "Topilma"
+  my-MM: "တွေ့ရှိပစ္စည်း"
+  desc: "common / found_item / label"
+  platforms: [web, ios, android]
+
+lostitem__common__lost_and_found__title:
+  ko-KR: "분실물"
+  en-US: "Lost item"
+  ja-JP: "紛失物"
+  zh-Hans: "失物"
+  mn-MN: "Алдсан эд зүйл"
+  uz-Latn: "Yo'qolgan buyum"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း"
+  desc: "common / lost_and_found / title"
+  platforms: [web, ios, android]
+
+lostitem__common__lost_item__label:
+  ko-KR: "분실물"
+  en-US: "Lost item"
+  ja-JP: "紛失物"
+  zh-Hans: "失物"
+  mn-MN: "Алдсан эд зүйл"
+  uz-Latn: "Yo'qolgan buyum"
+  my-MM: "ပျောက်ဆုံးပစ္စည်း"
+  desc: "common / lost_item / label"
+  platforms: [web, android]
+
+lostitem__common__status_chip_finding__label:
+  ko-KR: "찾는중"
+  en-US: "Searching"
+  ja-JP: "探しています"
+  zh-Hans: "寻找中"
+  mn-MN: "Хайлт хийж байна"
+  uz-Latn: "Qidirilmoqda"
+  my-MM: "ရှာဖွေနေသည်"
+  desc: "common / status_chip_finding / label"
+  platforms: [web, ios, android]
+
+lostitem__common__status_chip_found__label:
+  ko-KR: "찾음"
+  en-US: "Found"
+  ja-JP: "発見済み"
+  zh-Hans: "已找到"
+  mn-MN: "Олдсон"
+  uz-Latn: "Topildi"
+  my-MM: "တွေ့ရှိပြီး"
+  desc: "common / status_chip_found / label"
+  platforms: [web, ios, android]
