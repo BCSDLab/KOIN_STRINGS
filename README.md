@@ -20,7 +20,7 @@ KOIN_STRINGS/
 키 하나에 언어별 문구, 설명, 자리표시자 타입을 적습니다.
 
 ```yaml
-recruitment_list_elapsed_minutes:
+recruitment__list__elapsed_minutes__format:
   ko-KR: "{minutes}분 전"
   en-US: "{minutes} min ago"
   params: { minutes: int }
@@ -38,7 +38,7 @@ recruitment_list_elapsed_minutes:
 
 ## 키 규칙
 
-- 키는 `영역_화면_의미` 순서이고, 단어는 [glossary.md](glossary.md)에서만 고릅니다.
+- 키는 `영역__화면__항목__의미` 순서이고, 칸 사이는 밑줄 두 개(`__`)로 나눕니다. 영역·화면·의미는 [glossary.md](glossary.md)의 단어만 쓰고, 항목은 화면 안의 구성요소 이름을 소문자 snake_case로 직접 짓습니다(칸 안의 단어는 밑줄 하나로 잇습니다).
 - 화면에 한 덩어리로 보이는 문구 하나가 키 하나입니다. 문장을 조각내 이어 붙이지 않습니다.
 - 글자가 같아도 쓰임이 다르면 키를 나눕니다.
 - 서버가 내려주는 값은 넣지 않습니다. 번역은 다국어 서버가 맡습니다.
