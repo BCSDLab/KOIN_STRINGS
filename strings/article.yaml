@@ -1,0 +1,1047 @@
+article__detail__ai_summary__title:
+  ko-KR: "AI 요약"
+  en-US: "AI Summary"
+  ja-JP: "AIまとめ"
+  zh-Hans: "人工智能概要"
+  mn-MN: "Хиймэл оюун ухааны хураангуй"
+  uz-Latn: "Sun'iy intellekt haqida qisqacha ma'lumot"
+  my-MM: "AI အကျဉ်းချုပ်"
+  desc: "detail / ai_summary / title"
+  platforms: [web, ios, android]
+
+article__detail__ai_summary__empty:
+  ko-KR: "요약할 내용이 없어요."
+  en-US: "There is nothing to summarize."
+  ja-JP: "要約する内容はありません。"
+  zh-Hans: "没有什么可总结的。"
+  mn-MN: "Дүгнэж хэлэх зүйл алга."
+  uz-Latn: "Xulosa qiladigan hech narsa yo'q."
+  my-MM: "အကျဉ်းချုပ်ပြောစရာ ဘာမှမရှိပါဘူး။"
+  desc: "detail / ai_summary / empty"
+  platforms: [web, ios, android]
+
+article__detail__ai_summary__loading:
+  ko-KR: "요약중..."
+  en-US: "Summarizing..."
+  ja-JP: "要約中..."
+  zh-Hans: "正在总结..."
+  mn-MN: "Дүгнэж байна..."
+  uz-Latn: "Xulosa qilinmoqda..."
+  my-MM: "အကျဉ်းချုပ်ခြင်း..."
+  desc: "detail / ai_summary / loading"
+  platforms: [web, ios, android]
+
+article__detail__attachment__title:
+  ko-KR: "첨부파일"
+  en-US: "Attachment"
+  ja-JP: "添付ファイル"
+  zh-Hans: "附件"
+  mn-MN: "Хавсралт"
+  uz-Latn: "Ilova"
+  my-MM: "ပူးတွဲပါ"
+  desc: "detail / attachment / title"
+  platforms: [web, ios, android]
+
+article__detail__data__label:
+  ko-KR: "{fileName} 다운로드 완료\n  {path}에 저장\n"
+  en-US: "{fileName} Download complete\n\nSaved to {path}"
+  ja-JP: "{fileName} ダウンロード完了\n{path}に保存"
+  zh-Hans: "{fileName} 下载完成\n\n保存到 {path}"
+  mn-MN: "{fileName} Татаж дууссан\n\n{path} руу хадгалсан"
+  uz-Latn: "{fileName} yuklab olindi\n\n{path} ga saqlandi"
+  my-MM: "{fileName} ဒေါင်းလုဒ်လုပ်ပြီးပါပြီ\n\n{path} သို့ သိမ်းဆည်းပြီး"
+  params: { fileName: string, path: string }
+  desc: "detail / data / label"
+  platforms: [ios]
+
+article__detail__download_complete__toast:
+  ko-KR: "다운로드가 완료되었습니다."
+  en-US: "The download is complete."
+  ja-JP: "ダウンロードが完了しました。"
+  zh-Hans: "下载已完成。"
+  mn-MN: "Татаж авах ажиллагаа дууссан."
+  uz-Latn: "Yuklab olish tugallandi."
+  my-MM: "ဒေါင်းလုဒ် ပြီးပါပြီ။"
+  desc: "detail / download_complete / toast"
+  platforms: [android]
+
+article__detail__download_progress__label:
+  ko-KR: "다운로드 중"
+  en-US: "Downloading"
+  ja-JP: "ダウンロード中"
+  zh-Hans: "下载中"
+  mn-MN: "Татаж авч байна"
+  uz-Latn: "Yuklab olinmoqda"
+  my-MM: "ဒေါင်းလုဒ်လုပ်နေသည်"
+  desc: "detail / download_progress / label"
+  platforms: [android]
+
+article__detail__download_start__toast:
+  ko-KR: "파일을 다운로드합니다."
+  en-US: "Download the file."
+  ja-JP: "ファイルをダウンロードします。"
+  zh-Hans: "下载文件。"
+  mn-MN: "Файлыг татаж авах."
+  uz-Latn: "Faylni yuklab oling."
+  my-MM: "ဖိုင်ကို ဒေါင်းလုဒ်လုပ်ပါ။"
+  desc: "detail / download_start / toast"
+  platforms: [android]
+
+article__detail__hot_article__title:
+  ko-KR: "인기있는 게시글"
+  en-US: "Popular posts"
+  ja-JP: "人気のある投稿"
+  zh-Hans: "热门帖子"
+  mn-MN: "Алдартай бичлэгүүд"
+  uz-Latn: "Ommabop postlar"
+  my-MM: "လူကြိုက်များသော ပို့စ်များ"
+  desc: "detail / hot_article / title"
+  platforms: [android]
+
+article__detail__list__button:
+  ko-KR: "목록"
+  en-US: "List"
+  ja-JP: "一覧"
+  zh-Hans: "列表"
+  mn-MN: "Жагсаалт"
+  uz-Latn: "Ro'yxat"
+  my-MM: "စာရင်း"
+  desc: "detail / list / button"
+  platforms: [web, ios, android]
+
+article__detail__previous_post__label:
+  ko-KR: "이전 글"
+  en-US: "Previous post"
+  ja-JP: "前の記事"
+  zh-Hans: "上一篇"
+  mn-MN: "Өмнөх бичлэг"
+  uz-Latn: "Oldingi post"
+  my-MM: "ယခင်ပို့စ်"
+  desc: "detail / previous_post / label"
+  platforms: [web]
+
+article__detail__next_post__label:
+  ko-KR: "다음 글"
+  en-US: "Next post"
+  ja-JP: "次の記事"
+  zh-Hans: "下一篇文章"
+  mn-MN: "Дараагийн бичлэг"
+  uz-Latn: "Keyingi post"
+  my-MM: "နောက်ပို့စ်"
+  desc: "detail / next_post / label"
+  platforms: [web]
+
+article__detail__go_to_notice_detail__content_description:
+  ko-KR: "공지사항 상세 이동"
+  en-US: "Go to Announcement Details"
+  ja-JP: "お知らせ詳細へ移動"
+  zh-Hans: "前往公告详情"
+  mn-MN: "Зарлалын дэлгэрэнгүй мэдээлэл рүү очих"
+  uz-Latn: "E'lon tafsilotlariga o'ting"
+  my-MM: "ကြေငြာချက်အသေးစိတ်သို့သွားပါ"
+  desc: "detail / go_to_notice_detail / content_description"
+  platforms: [web]
+
+article__detail__navigation_item__title:
+  ko-KR: "게시판"
+  en-US: "Bulletin board"
+  ja-JP: "掲示板"
+  zh-Hans: "公告板"
+  mn-MN: "Зарлалын самбар"
+  uz-Latn: "E'lonlar taxtasi"
+  my-MM: "အသိပေးဘုတ်"
+  desc: "detail / navigation_item / title"
+  platforms: [ios]
+
+article__detail__notice_data_view_controller__label:
+  ko-KR: "인기있는 공지"
+  en-US: "Popular Notices"
+  ja-JP: "人気のお知らせ"
+  zh-Hans: "热门公告"
+  mn-MN: "Алдартай мэдэгдлүүд"
+  uz-Latn: "Ommabop xabarlar"
+  my-MM: "လူကြိုက်များသော အသိပေးချက်များ"
+  desc: "detail / notice_data_view_controller / label"
+  platforms: [web, ios]
+
+article__detail__original_link__button:
+  ko-KR: "원본 글 바로가기"
+  en-US: "Go to original post"
+  ja-JP: "オリジナルの記事へのショートカット"
+  zh-Hans: "前往原文"
+  mn-MN: "Анхны бичлэг рүү очих"
+  uz-Latn: "Asl postga o'tish"
+  my-MM: "မူရင်းပို့စ်သို့သွားပါ"
+  desc: "detail / original_link / button"
+  platforms: [ios, android]
+
+article__detail__portal_link__button:
+  ko-KR: "아우누리 바로가기"
+  en-US: "Go to Aunuri"
+  ja-JP: "アウヌリへ移動"
+  zh-Hans: "前往奥努里"
+  mn-MN: "Аунури руу явна уу"
+  uz-Latn: "Aunuriga o'tish"
+  my-MM: "အွန်နူရီကိုသွားပါ"
+  desc: "detail / portal_link / button"
+  platforms: [ios, android]
+
+article__detail__stems_link__button:
+  ko-KR: "학생종합경력개발 바로가기"
+  en-US: "Go to Student Comprehensive Career Development"
+  ja-JP: "学生総合キャリア開発ショートカット"
+  zh-Hans: "前往学生综合职业发展中心"
+  mn-MN: "Оюутны цогц карьерын хөгжил рүү очно уу"
+  uz-Latn: "Talabalarning keng qamrovli karyera rivojlanishiga o'ting"
+  my-MM: "ကျောင်းသားဘက်စုံ အလုပ်အကိုင် ဖွံ့ဖြိုးတိုးတက်ရေးသို့ သွားပါ"
+  desc: "detail / stems_link / button"
+  platforms: [ios, android]
+
+article__keyword__add__button:
+  ko-KR: "추가"
+  en-US: "Add"
+  ja-JP: "追加"
+  zh-Hans: "添加"
+  mn-MN: "Нэмэх"
+  uz-Latn: "Qo'shish"
+  my-MM: "ထည့်ရန်"
+  desc: "keyword / add / button"
+  platforms: [ios, android]
+
+article__keyword__add_blank__error:
+  ko-KR: "키워드에 공백은 포함할 수 없습니다."
+  en-US: "Keywords cannot contain spaces."
+  ja-JP: "キーワードにスペースを含めることはできません。"
+  zh-Hans: "关键词不能包含空格。"
+  mn-MN: "Түлхүүр үгс хоосон зай агуулж болохгүй."
+  uz-Latn: "Kalit so'zlar bo'sh joy qoldirmasligi kerak."
+  my-MM: "သော့ချက်စာလုံးများတွင် နေရာလွတ်များ ပါဝင်၍မရပါ။"
+  desc: "keyword / add_blank / error"
+  platforms: [android]
+
+article__keyword__add_duplicate__error:
+  ko-KR: "이미 추가되어 있는 키워드입니다."
+  en-US: "This is a keyword that has already been added."
+  ja-JP: "すでに追加されているキーワードです。"
+  zh-Hans: "这是一个已经添加过的关键词。"
+  mn-MN: "Энэ бол аль хэдийн нэмэгдсэн түлхүүр үг юм."
+  uz-Latn: "Bu allaqachon qo'shilgan kalit so'z."
+  my-MM: "ဒါက ထည့်သွင်းပြီးသား သော့ချက်စာလုံးပါ။"
+  desc: "keyword / add_duplicate / error"
+  platforms: [ios, android]
+
+article__keyword__add_length__error:
+  ko-KR: "키워드 길이는 2글자 이상, 20글자 이하입니다."
+  en-US: "Keyword length is 2 characters or more and 20 characters or less."
+  ja-JP: "キーワードの長さは2文字以上、20文字以下です。"
+  zh-Hans: "关键词长度为 2 个字符以上，20 个字符以下。"
+  mn-MN: "Түлхүүр үгийн урт нь 2 ба түүнээс дээш тэмдэгт, 20 ба түүнээс бага тэмдэгт байна."
+  uz-Latn: "Kalit so'z uzunligi 2 ta yoki undan ko'p belgi va 20 ta yoki undan kam belgidan iborat."
+  my-MM: "သော့ချက်စာလုံးအရှည်သည် အက္ခရာ ၂ လုံး သို့မဟုတ် ထို့ထက်ပို၍ အက္ခရာ ၂၀ သို့မဟုတ် ထို့ထက်နည်းသည်။"
+  desc: "keyword / add_length / error"
+  platforms: [ios, android]
+
+article__keyword__add_limit__error:
+  ko-KR: "키워드는 최대 10개까지 추가할 수 있습니다."
+  en-US: "You can add up to 10 keywords."
+  ja-JP: "キーワードは最大10個まで追加できます。"
+  zh-Hans: "您最多可以添加 10 个关键词。"
+  mn-MN: "Та 10 хүртэлх түлхүүр үг нэмж болно."
+  uz-Latn: "Siz 10 tagacha kalit so'z qo'shishingiz mumkin."
+  my-MM: "သော့ချက်စာလုံး ၁၀ ခုအထိ ထည့်နိုင်သည်။"
+  desc: "keyword / add_limit / error"
+  platforms: [ios, android]
+
+article__keyword__add_required__error:
+  ko-KR: "키워드를 입력해주세요."
+  en-US: "Please enter keywords."
+  ja-JP: "キーワードを入力してください。"
+  zh-Hans: "请输入关键词。"
+  mn-MN: "Түлхүүр үгсийг оруулна уу."
+  uz-Latn: "Iltimos, kalit so'zlarni kiriting."
+  my-MM: "ကျေးဇူးပြု၍ သော့ချက်စာလုံးများ ရိုက်ထည့်ပါ။"
+  desc: "keyword / add_required / error"
+  platforms: [android]
+
+article__keyword__input__placeholder:
+  ko-KR: "키워드를 입력해주세요."
+  en-US: "Please enter keywords."
+  ja-JP: "キーワードを入力してください。"
+  zh-Hans: "请输入关键词。"
+  mn-MN: "Түлхүүр үгсийг оруулна уу."
+  uz-Latn: "Iltimos, kalit so'zlarni kiriting."
+  my-MM: "ကျေးဇူးပြု၍ သော့ချက်စာလုံးများ ရိုက်ထည့်ပါ။"
+  desc: "keyword / input / placeholder"
+  platforms: [ios, android]
+
+article__keyword__login_dialog__title:
+  ko-KR: "키워드 알림을 받으려면\n 로그인이 필요해요."
+  en-US: "To receive keyword alerts,\n\nyou need to log in."
+  ja-JP: "キーワード通知を受け取るには\n ログインが必要です。"
+  zh-Hans: "要接收关键词通知，\n\n您需要登录。"
+  mn-MN: "Түлхүүр үгийн мэдэгдэл хүлээн авахын тулд\n\nта нэвтрэх шаардлагатай."
+  uz-Latn: "Kalit so'zlar haqida bildirishnomalarni olish uchun,\n\nsiz tizimga kirishingiz kerak."
+  my-MM: "သော့ချက်စာလုံးအကြောင်းကြားချက်များကိုလက်ခံရရှိရန်၊\n\nသင်ဝင်ရောက်ရန်လိုအပ်သည်။"
+  desc: "keyword / login_dialog / title"
+  platforms: [ios, android]
+
+article__keyword__login_dialog__description:
+  ko-KR: "로그인 후 간편하게 공지사항 키워드\n 알림을 받아보세요!"
+  en-US: "Log in and easily receive notifications for announcement keywords!"
+  ja-JP: "ログイン後に簡単にお知らせキーワード\n 通知を受け取る！"
+  zh-Hans: "登录即可轻松接收公告关键词通知！"
+  mn-MN: "Нэвтэрч ороод зарын түлхүүр үгсийн мэдэгдлийг хялбархан хүлээн аваарай!"
+  uz-Latn: "Tizimga kiring va e'lon kalit so'zlari uchun bildirishnomalarni osongina oling!"
+  my-MM: "လော့ဂ်အင်ဝင်ပြီး ကြေငြာချက်သော့ချက်စာလုံးများအတွက် အကြောင်းကြားချက်များကို အလွယ်တကူ ရယူလိုက်ပါ။"
+  desc: "keyword / login_dialog / description"
+  platforms: [ios, android]
+
+article__keyword__manage_notice_keyword__positive:
+  ko-KR: "로그인하기"
+  en-US: "Log in"
+  ja-JP: "ログインする"
+  zh-Hans: "登录"
+  mn-MN: "Нэвтрэх"
+  uz-Latn: "Tizimga kirish"
+  my-MM: "လော့ဂ်အင်"
+  desc: "keyword / manage_notice_keyword / positive"
+  platforms: [ios]
+
+article__keyword__manage_notice_keyword__negative:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "keyword / manage_notice_keyword / negative"
+  platforms: [ios]
+
+article__keyword__turn_on_notification__label:
+  ko-KR: "알림 켜기"
+  en-US: "Turn on notifications"
+  ja-JP: "通知をオンにする"
+  zh-Hans: "开启通知"
+  mn-MN: "Мэдэгдлүүдийг асаах"
+  uz-Latn: "Bildirishnomalarni yoqish"
+  my-MM: "အကြောင်းကြားချက်များကို ဖွင့်ပါ"
+  desc: "keyword / turn_on_notification / label"
+  platforms: [ios]
+
+article__keyword__turn_off_notification__label:
+  ko-KR: "알림 끄기"
+  en-US: "Turn off notifications"
+  ja-JP: "通知をオフにする"
+  zh-Hans: "关闭通知"
+  mn-MN: "Мэдэгдлүүдийг унтраах"
+  uz-Latn: "Bildirishnomalarni o'chirib qo'ying"
+  my-MM: "အသိပေးချက်များကို ပိတ်ပါ"
+  desc: "keyword / turn_off_notification / label"
+  platforms: [ios]
+
+article__keyword__my_keyword__title:
+  ko-KR: "내 키워드"
+  en-US: "My Keywords"
+  ja-JP: "私のキーワード"
+  zh-Hans: "我的关键词"
+  mn-MN: "Миний түлхүүр үгс"
+  uz-Latn: "Mening kalit so'zlarim"
+  my-MM: "ကျွန်ုပ်၏ သော့ချက်စာလုံးများ"
+  desc: "keyword / my_keyword / title"
+  platforms: [ios, android]
+
+article__keyword__my_keyword__description:
+  ko-KR: "키워드는 최대 10개까지 추가 가능합니다."
+  en-US: "You can add up to 10 keywords."
+  ja-JP: "キーワードは最大10個まで追加できます。"
+  zh-Hans: "您最多可以添加 10 个关键词。"
+  mn-MN: "Та 10 хүртэлх түлхүүр үг нэмж болно."
+  uz-Latn: "Siz 10 tagacha kalit so'z qo'shishingiz mumkin."
+  my-MM: "သော့ချက်စာလုံး ၁၀ ခုအထိ ထည့်နိုင်သည်။"
+  desc: "keyword / my_keyword / description"
+  platforms: [ios, android]
+
+article__keyword__notification__title:
+  ko-KR: "키워드 알림"
+  en-US: "Keyword alerts"
+  ja-JP: "キーワード通知"
+  zh-Hans: "关键词通知"
+  mn-MN: "Түлхүүр үгийн мэдэгдэл"
+  uz-Latn: "Kalit so'z bildirishnomalari"
+  my-MM: "သော့ချက်စာလုံး အကြောင်းကြားချက်များ"
+  desc: "keyword / notification / title"
+  platforms: [ios, android]
+
+article__keyword__notification__description:
+  ko-KR: "키워드가 포함된 게시물의 알림을 받을 수 있습니다."
+  en-US: "You can receive notifications for posts containing keywords."
+  ja-JP: "キーワードを含む投稿から通知を受け取ることができます。"
+  zh-Hans: "您可以接收包含关键词的帖子通知。"
+  mn-MN: "Та түлхүүр үг агуулсан нийтлэлүүдийн талаар мэдэгдэл хүлээн авах боломжтой."
+  uz-Latn: "Kalit so'zlarni o'z ichiga olgan postlar uchun bildirishnomalar olishingiz mumkin."
+  my-MM: "သော့ချက်စာလုံးများပါ၀င်သော ပို့စ်များအတွက် အကြောင်းကြားချက်များကို သင်လက်ခံရရှိနိုင်ပါသည်။"
+  desc: "keyword / notification / description"
+  platforms: [ios, android]
+
+article__keyword__notification_permission__toast:
+  ko-KR: "설정에서 알림 권한을 허용해주세요"
+  en-US: "Please allow notification permissions in Settings."
+  ja-JP: "設定で通知権限を許可してください"
+  zh-Hans: "请在设置中允许通知权限。"
+  mn-MN: "Тохиргоо хэсэгт мэдэгдлийн зөвшөөрлийг зөвшөөрнө үү."
+  uz-Latn: "Sozlamalar orqali bildirishnomalarga ruxsat bering."
+  my-MM: "ဆက်တင်များတွင် အကြောင်းကြားချက်ခွင့်ပြုချက်များကို ခွင့်ပြုပါ။"
+  desc: "keyword / notification_permission / toast"
+  platforms: [android]
+
+article__keyword__notification_switch__label:
+  ko-KR: "키워드 알림받기"
+  en-US: "Get keyword notifications"
+  ja-JP: "キーワード通知を受け取る"
+  zh-Hans: "获取关键词通知"
+  mn-MN: "Түлхүүр үгийн мэдэгдэл авах"
+  uz-Latn: "Kalit so'z bildirishnomalarini oling"
+  my-MM: "သော့ချက်စာလုံး အကြောင်းကြားချက်များ ရယူပါ"
+  desc: "keyword / notification_switch / label"
+  platforms: [ios, android]
+
+article__keyword__suggestion__title:
+  ko-KR: "추천 키워드"
+  en-US: "Recommended Keywords"
+  ja-JP: "おすすめキーワード"
+  zh-Hans: "推荐关键词"
+  mn-MN: "Санал болгож буй түлхүүр үгс"
+  uz-Latn: "Tavsiya etilgan kalit so'zlar"
+  my-MM: "အကြံပြုထားသော သော့ချက်စာလုံးများ"
+  desc: "keyword / suggestion / title"
+  platforms: [ios, android]
+
+article__keyword__toolbar__title:
+  ko-KR: "키워드 관리"
+  en-US: "Keyword Management"
+  ja-JP: "キーワード管理"
+  zh-Hans: "关键词管理"
+  mn-MN: "Түлхүүр үгийн менежмент"
+  uz-Latn: "Kalit so'zlarni boshqarish"
+  my-MM: "သော့ချက်စာလုံး စီမံခန့်ခွဲမှု"
+  desc: "keyword / toolbar / title"
+  platforms: [ios, android]
+
+article__list__article_list__label:
+  ko-KR: "신고에 의해 숨김 처리 되었습니다."
+  en-US: "It has been hidden due to a report."
+  ja-JP: "報告により非表示になりました。"
+  zh-Hans: "由于举报，该内容已被隐藏。"
+  mn-MN: "Гомдлын улмаас нуусан байна."
+  uz-Latn: "Shikoyat tufayli yashirildi."
+  my-MM: "တိုင်ကြားမှုကြောင့် ဝှက်ထားခဲ့သည်။"
+  desc: "list / article_list / label"
+  platforms: [web]
+
+article__list__article_list__error:
+  ko-KR: "신고된 게시글은 더 이상 볼 수 없습니다."
+  en-US: "Reported posts can no longer be viewed."
+  ja-JP: "報告された投稿は表示されなくなります。"
+  zh-Hans: "被举报的帖子将无法查看。"
+  mn-MN: "Гомдол гаргасан бичлэгүүдийг цаашид үзэх боломжгүй."
+  uz-Latn: "Xabar qilingan postlarni endi ko'rib bo'lmaydi."
+  my-MM: "တိုင်ကြားထားသော ပို့စ်များကို ကြည့်ရှုနိုင်တော့မည် မဟုတ်ပါ။"
+  desc: "list / article_list / error"
+  platforms: [web]
+
+article__list__articles__empty:
+  ko-KR: "게시글이 존재하지 않습니다."
+  en-US: "There are no posts."
+  ja-JP: "投稿は存在しません。"
+  zh-Hans: "暂无帖子。"
+  mn-MN: "Нийтлэл байхгүй байна."
+  uz-Latn: "Hech qanday post yo'q."
+  my-MM: "ပို့စ်များ မရှိပါ။"
+  desc: "list / articles / empty"
+  platforms: [android]
+
+article__list__title__title:
+  ko-KR: "제목"
+  en-US: "Title"
+  ja-JP: "タイトル"
+  zh-Hans: "标题"
+  mn-MN: "Гарчиг"
+  uz-Latn: "Sarlavha"
+  my-MM: "ခေါင်းစဉ်"
+  desc: "list / title / title"
+  platforms: [web]
+
+article__list__number__label:
+  ko-KR: "번호"
+  en-US: "No."
+  ja-JP: "番号"
+  zh-Hans: "编号"
+  mn-MN: "Дугаар"
+  uz-Latn: "Raqam"
+  my-MM: "နံပါတ်"
+  desc: "list / number / label"
+  platforms: [web]
+
+article__list__author__label:
+  ko-KR: "작성자"
+  en-US: "Author"
+  ja-JP: "投稿者"
+  zh-Hans: "作者"
+  mn-MN: "Зохиогч"
+  uz-Latn: "Muallif"
+  my-MM: "စာရေးသူ"
+  desc: "list / author / label"
+  platforms: [web]
+
+article__list__date__label:
+  ko-KR: "날짜"
+  en-US: "Date"
+  ja-JP: "日付"
+  zh-Hans: "日期"
+  mn-MN: "Огноо"
+  uz-Latn: "Sana"
+  my-MM: "ရက်စွဲ"
+  desc: "list / date / label"
+  platforms: [web]
+
+article__list__articles_page__title:
+  ko-KR: "게시판"
+  en-US: "Bulletin board"
+  ja-JP: "掲示板"
+  zh-Hans: "公告板"
+  mn-MN: "Зарлалын самбар"
+  uz-Latn: "E'lonlar taxtasi"
+  my-MM: "အသိပေးဘုတ်"
+  desc: "list / articles_page / title"
+  platforms: [web]
+
+article__list__board_all__label:
+  ko-KR: "전체공지"
+  en-US: "All Notices"
+  ja-JP: "全体のお知らせ"
+  zh-Hans: "全体通知"
+  mn-MN: "Бүх мэдэгдэл"
+  uz-Latn: "Barcha e'lonlar"
+  my-MM: "အားလုံးသော အသိပေးချက်"
+  desc: "list / board_all / label"
+  platforms: [web, ios, android]
+
+article__list__board_ipp__label:
+  ko-KR: "현장실습"
+  en-US: "Field placement"
+  ja-JP: "現場実習"
+  zh-Hans: "现场实习"
+  mn-MN: "Үйлдвэрлэлийн дадлага"
+  uz-Latn: "Ishlab chiqarish amaliyoti"
+  my-MM: "လုပ်ငန်းခွင်လေ့ကျင့်ရေး"
+  desc: "list / board_ipp / label"
+  platforms: [web, ios, android]
+
+article__list__board_ipp__short_label:
+  ko-KR: "현장실습"
+  en-US: "Field placement"
+  ja-JP: "現場実習"
+  zh-Hans: "现场实习"
+  mn-MN: "Үйлдвэрлэлийн дадлага"
+  uz-Latn: "Ishlab chiqarish amaliyoti"
+  my-MM: "လုပ်ငန်းခွင်လေ့ကျင့်ရေး"
+  desc: "list / board_ipp / short_label"
+  platforms: [android]
+
+article__list__board_koin__label:
+  ko-KR: "코인"
+  en-US: "KOIN"
+  ja-JP: "KOIN"
+  zh-Hans: "KOIN"
+  mn-MN: "KOIN"
+  uz-Latn: "KOIN"
+  my-MM: "KOIN"
+  desc: "list / board_koin / label"
+  platforms: [web, ios, android]
+
+article__list__board_normal__label:
+  ko-KR: "일반공지"
+  en-US: "General Notice"
+  ja-JP: "一般お知らせ"
+  zh-Hans: "一般通知"
+  mn-MN: "Ерөнхий мэдэгдэл"
+  uz-Latn: "Umumiy ogohlantirish"
+  my-MM: "အထွေထွေအသိပေးချက်"
+  desc: "list / board_normal / label"
+  platforms: [android]
+
+article__list__board_normal__short_label:
+  ko-KR: "일반"
+  en-US: "General"
+  ja-JP: "一般"
+  zh-Hans: "一般"
+  mn-MN: "Ерөнхий"
+  uz-Latn: "Umumiy"
+  my-MM: "အထွေထွေ"
+  desc: "list / board_normal / short_label"
+  platforms: [web, ios, android]
+
+article__list__board_recruit__label:
+  ko-KR: "취업공지"
+  en-US: "Job Notice"
+  ja-JP: "就職通知"
+  zh-Hans: "招聘启事"
+  mn-MN: "Ажлын мэдэгдэл"
+  uz-Latn: "Ish haqida xabarnoma"
+  my-MM: "အလုပ်ခေါ်စာ"
+  desc: "list / board_recruit / label"
+  platforms: [android]
+
+article__list__board_recruit__short_label:
+  ko-KR: "취업"
+  en-US: "Employment"
+  ja-JP: "就職"
+  zh-Hans: "就业"
+  mn-MN: "Ажил эрхлэлт"
+  uz-Latn: "Ish bilan ta'minlash"
+  my-MM: "အလုပ်အကိုင်"
+  desc: "list / board_recruit / short_label"
+  platforms: [web, ios, android]
+
+article__list__board_scholarship__label:
+  ko-KR: "장학공지"
+  en-US: "Scholarship Announcement"
+  ja-JP: "奨学通知"
+  zh-Hans: "奖学金公告"
+  mn-MN: "Тэтгэлгийн зарлал"
+  uz-Latn: "Grantlar to'g'risida e'lon"
+  my-MM: "ပညာသင်ဆုကြေငြာချက်"
+  desc: "list / board_scholarship / label"
+  platforms: [android]
+
+article__list__board_scholarship__short_label:
+  ko-KR: "장학"
+  en-US: "Scholarship"
+  ja-JP: "奨学金"
+  zh-Hans: "奖学金"
+  mn-MN: "Тэтгэлэг"
+  uz-Latn: "Stipendiya"
+  my-MM: "ပညာသင်ဆု"
+  desc: "list / board_scholarship / short_label"
+  platforms: [web, ios, android]
+
+article__list__board_school__label:
+  ko-KR: "학사공지"
+  en-US: "Academic Notice"
+  ja-JP: "学事のお知らせ"
+  zh-Hans: "教务通知"
+  mn-MN: "Сургалтын мэдэгдэл"
+  uz-Latn: "O'quv ishlari e'loni"
+  my-MM: "ပညာရေးဆိုင်ရာ အသိပေးချက်"
+  desc: "list / board_school / label"
+  platforms: [android]
+
+article__list__board_school__short_label:
+  ko-KR: "학사"
+  en-US: "Academics"
+  ja-JP: "学事"
+  zh-Hans: "教务"
+  mn-MN: "Сургалтын алба"
+  uz-Latn: "O'quv ishlari"
+  my-MM: "ပညာရေးရာ"
+  desc: "list / board_school / short_label"
+  platforms: [web, ios, android]
+
+article__list__board_student__label:
+  ko-KR: "학생생활"
+  en-US: "Student life"
+  ja-JP: "学生生活"
+  zh-Hans: "学生生活"
+  mn-MN: "Оюутны амьдрал"
+  uz-Latn: "Talabalik hayoti"
+  my-MM: "ကျောင်းသားဘဝ"
+  desc: "list / board_student / label"
+  platforms: [ios, android]
+
+article__list__board_student__short_label:
+  ko-KR: "학생"
+  en-US: "Student"
+  ja-JP: "学生"
+  zh-Hans: "学生"
+  mn-MN: "Оюутан"
+  uz-Latn: "Talaba"
+  my-MM: "ကျောင်းသား"
+  desc: "list / board_student / short_label"
+  platforms: [web, android]
+
+article__list__koreatech__title:
+  ko-KR: "코리아텍"
+  en-US: "KOREATECH"
+  ja-JP: "コリアテック"
+  zh-Hans: "KOREATECH"
+  mn-MN: "KOREATECH"
+  uz-Latn: "KOREATECH"
+  my-MM: "KOREATECH"
+  desc: "list / koreatech / title"
+  platforms: [web]
+
+article__list__shortcut__title:
+  ko-KR: "바로가기"
+  en-US: "Shortcut"
+  ja-JP: "ショートカット"
+  zh-Hans: "捷径"
+  mn-MN: "Товчлол"
+  uz-Latn: "Yorliq"
+  my-MM: "အတိုကောက်"
+  desc: "list / shortcut / title"
+  platforms: [web]
+
+article__list__aunuri__title:
+  ko-KR: "아우누리"
+  en-US: "Aunuri"
+  ja-JP: "アウヌリ"
+  zh-Hans: "奥努里"
+  mn-MN: "Аунури"
+  uz-Latn: "Aunuri"
+  my-MM: "အွန်နူရီ"
+  desc: "list / aunuri / title"
+  platforms: [web]
+
+article__list__new_service__title:
+  ko-KR: "새로운 서비스"
+  en-US: "New service"
+  ja-JP: "新しいサービス"
+  zh-Hans: "新服务"
+  mn-MN: "Шинэ үйлчилгээ"
+  uz-Latn: "Yangi xizmat"
+  my-MM: "ဝန်ဆောင်မှုအသစ်"
+  desc: "list / new_service / title"
+  platforms: [web]
+
+article__list__request__title:
+  ko-KR: "요청하기"
+  en-US: "Request"
+  ja-JP: "リクエストする"
+  zh-Hans: "要求"
+  mn-MN: "Хүсэлт"
+  uz-Latn: "So'rov"
+  my-MM: "တောင်းဆိုချက်"
+  desc: "list / request / title"
+  platforms: [web]
+
+article__list__learn_more__title:
+  ko-KR: "알아보기"
+  en-US: "Learn more"
+  ja-JP: "詳しく見る"
+  zh-Hans: "了解详情"
+  mn-MN: "Дэлгэрэнгүй"
+  uz-Latn: "Batafsil"
+  my-MM: "ပိုမိုလေ့လာရန်"
+  desc: "list / learn_more / title"
+  platforms: [web]
+
+article__list__most_viewed_posts__title:
+  ko-KR: "가장 많이 본 게시물"
+  en-US: "Most viewed posts"
+  ja-JP: "最も見た投稿"
+  zh-Hans: "浏览量最高的帖子"
+  mn-MN: "Хамгийн их үзсэн бичлэгүүд"
+  uz-Latn: "Eng ko'p ko'rilgan postlar"
+  my-MM: "အများဆုံးကြည့်ရှုထားသော ပို့စ်များ"
+  desc: "list / most_viewed_posts / title"
+  platforms: [web]
+
+article__list__item_header__separator:
+  ko-KR: "•"
+  en-US: "•"
+  ja-JP: "•"
+  zh-Hans: "•"
+  mn-MN: "•"
+  uz-Latn: "•"
+  my-MM: "•"
+  desc: "list / item_header / separator"
+  platforms: [android]
+
+article__list__keyword_add__button:
+  ko-KR: "새 키워드 추가"
+  en-US: "Add new keywords"
+  ja-JP: "新しいキーワードを追加"
+  zh-Hans: "添加新关键词"
+  mn-MN: "Шинэ түлхүүр үгс нэмэх"
+  uz-Latn: "Yangi kalit so'zlarni qo'shing"
+  my-MM: "သော့ချက်စာလုံးအသစ်များ ထည့်ပါ"
+  desc: "list / keyword_add / button"
+  platforms: [ios, android]
+
+article__list__mobile_article_search_button__content_description:
+  ko-KR: "공지사항 검색"
+  en-US: "Search for announcements"
+  ja-JP: "お知らせ検索"
+  zh-Hans: "搜索公告"
+  mn-MN: "Зарлал хайх"
+  uz-Latn: "E'lonlarni qidirish"
+  my-MM: "ကြေငြာချက်များကို ရှာဖွေပါ"
+  desc: "list / mobile_article_search_button / content_description"
+  platforms: [web]
+
+article__list__notice_list_search_table_view_footer__button:
+  ko-KR: "게시물 5개 더보기"
+  en-US: "See 5 more posts"
+  ja-JP: "投稿をさらに5件表示"
+  zh-Hans: "查看更多 5 篇帖子"
+  mn-MN: "Өөр 5 бичлэгийг үзнэ үү"
+  uz-Latn: "Yana 5 ta postni ko'ring"
+  my-MM: "နောက်ထပ် ပို့စ် ၅ ခုကို ကြည့်ပါ"
+  desc: "list / notice_list_search_table_view_footer / button"
+  platforms: [ios]
+
+article__list__go_previous__label:
+  ko-KR: "이전으로"
+  en-US: "Back"
+  ja-JP: "戻る"
+  zh-Hans: "返回"
+  mn-MN: "Буцах"
+  uz-Latn: "Orqaga"
+  my-MM: "ပြန်သွားရန်"
+  desc: "list / go_previous / label"
+  platforms: [web]
+
+article__list__go_next__label:
+  ko-KR: "다음으로"
+  en-US: "Next"
+  ja-JP: "次に"
+  zh-Hans: "下一个"
+  mn-MN: "Дараагийнх"
+  uz-Latn: "Keyingisi"
+  my-MM: "နောက်တစ်ခု"
+  desc: "list / go_next / label"
+  platforms: [web]
+
+article__list__go_previous_page__content_description:
+  ko-KR: "이전 페이지로"
+  en-US: "Back to previous page"
+  ja-JP: "前のページへ"
+  zh-Hans: "返回上一页"
+  mn-MN: "Өмнөх хуудас руу буцах"
+  uz-Latn: "Oldingi sahifaga qaytish"
+  my-MM: "ယခင်စာမျက်နှာသို့ ပြန်သွားပါ"
+  desc: "list / go_previous_page / content_description"
+  platforms: [web]
+
+article__list__go_to_page__content_description:
+  ko-KR: "{page} 페이지로 이동"
+  en-US: "Go to page {page}"
+  ja-JP: "{page}ページに移動"
+  zh-Hans: "前往第{page}页"
+  mn-MN: "{page} хуудас руу очих"
+  uz-Latn: "{page}-sahifaga o'tish"
+  my-MM: "{page} စာမျက်နှာသို့ သွားပါ"
+  params: { page: int }
+  desc: "list / go_to_page / content_description"
+  platforms: [web]
+
+article__list__go_next_page__content_description:
+  ko-KR: "다음 페이지로"
+  en-US: "To the next page"
+  ja-JP: "次のページへ"
+  zh-Hans: "下一页"
+  mn-MN: "Дараагийн хуудас руу"
+  uz-Latn: "Keyingi sahifaga"
+  my-MM: "နောက်စာမျက်နှာသို့"
+  desc: "list / go_next_page / content_description"
+  platforms: [web]
+
+article__list__pagination_next_page__button:
+  ko-KR: "다음"
+  en-US: "Next"
+  ja-JP: "次へ"
+  zh-Hans: "下一个"
+  mn-MN: "Дараагийн"
+  uz-Latn: "Keyingisi"
+  my-MM: "နောက်တစ်ခု"
+  desc: "list / pagination_next_page / button"
+  platforms: [web, ios, android]
+
+article__list__pagination_previous__button:
+  ko-KR: "이전"
+  en-US: "Previous"
+  ja-JP: "前へ"
+  zh-Hans: "上一步"
+  mn-MN: "Өмнөх"
+  uz-Latn: "Oldingi"
+  my-MM: "ယခင်"
+  desc: "list / pagination_previous / button"
+  platforms: [web, ios, android]
+
+article__list__see_all__button:
+  ko-KR: "모두보기"
+  en-US: "View All"
+  ja-JP: "全て見る"
+  zh-Hans: "查看全部"
+  mn-MN: "Бүгдийг харах"
+  uz-Latn: "Barchasini ko'rish"
+  my-MM: "အားလုံးကြည့်ရန်"
+  desc: "list / see_all / button"
+  platforms: [ios, android]
+
+article__list__toolbar__title:
+  ko-KR: "공지사항"
+  en-US: "Announcement"
+  ja-JP: "お知らせ"
+  zh-Hans: "公告"
+  mn-MN: "Зарлал"
+  uz-Latn: "E'lon"
+  my-MM: "ကြေငြာချက်"
+  desc: "list / toolbar / title"
+  platforms: [android]
+
+article__list__toolbar_search__button:
+  ko-KR: "검색"
+  en-US: "Search"
+  ja-JP: "検索"
+  zh-Hans: "搜索"
+  mn-MN: "Хайлт"
+  uz-Latn: "Qidiruv"
+  my-MM: "ရှာဖွေမှု"
+  desc: "list / toolbar_search / button"
+  platforms: [web, android]
+
+article__search__articles_search_page__content_description:
+  ko-KR: "뒤로가기"
+  en-US: "Go back"
+  ja-JP: "戻る"
+  zh-Hans: "返回"
+  mn-MN: "Буцах"
+  uz-Latn: "Ortga qaytish"
+  my-MM: "ပြန်သွားသည်"
+  desc: "search / articles_search_page / content_description"
+  platforms: [web]
+
+article__search__articles_search_result_list__button:
+  ko-KR: "게시물 더보기"
+  en-US: "See more posts"
+  ja-JP: "もっと投稿"
+  zh-Hans: "查看更多帖子"
+  mn-MN: "Бусад бичлэгийг үзэх"
+  uz-Latn: "Boshqa postlarni ko'rish"
+  my-MM: "ပို့စ်များ ပိုမိုကြည့်ရှုရန်"
+  desc: "search / articles_search_result_list / button"
+  platforms: [web]
+
+article__search__input__error:
+  ko-KR: "검색어를 입력해주세요."
+  en-US: "Please enter a search term."
+  ja-JP: "検索語を入力してください。"
+  zh-Hans: "请输入搜索词。"
+  mn-MN: "Хайлтын үг оруулна уу."
+  uz-Latn: "Iltimos, qidiruv so'zini kiriting."
+  my-MM: "ရှာဖွေမှု အသုံးအနှုန်းတစ်ခု ရိုက်ထည့်ပါ။"
+  desc: "search / input / error"
+  platforms: [web, ios, android]
+
+article__search__most_searched__title:
+  ko-KR: "많이 검색되는 키워드"
+  en-US: "Frequently searched keywords"
+  ja-JP: "よく検索されるキーワード"
+  zh-Hans: "常用关键词"
+  mn-MN: "Байнга хайдаг түлхүүр үгс"
+  uz-Latn: "Tez-tez qidiriladigan kalit so'zlar"
+  my-MM: "မကြာခဏရှာဖွေသော့ချက်စာလုံးများ"
+  desc: "search / most_searched / title"
+  platforms: [web, ios, android]
+
+article__search__recent_search_keywords__content_description:
+  ko-KR: "{keyword} 삭제"
+  en-US: "Delete {keyword}"
+  ja-JP: "{keyword} を削除"
+  zh-Hans: "删除 {keyword}"
+  mn-MN: "{keyword} устгах"
+  uz-Latn: "{keyword} ni o'chirish"
+  my-MM: "{keyword} ဖျက်ရန်"
+  params: { keyword: string }
+  desc: "search / recent_search_keywords / content_description"
+  platforms: [web]
+
+article__search__recent_searched__title:
+  ko-KR: "최근 검색기록"
+  en-US: "Recent search history"
+  ja-JP: "最近の検索記録"
+  zh-Hans: "最近搜索历史"
+  mn-MN: "Саяхны хайлтын түүх"
+  uz-Latn: "So'nggi qidiruv tarixi"
+  my-MM: "မကြာသေးမီက ရှာဖွေမှုမှတ်တမ်း"
+  desc: "search / recent_searched / title"
+  platforms: [web, ios, android]
+
+article__search__recent_searched_clear__button:
+  ko-KR: "전체 삭제"
+  en-US: "Delete all"
+  ja-JP: "すべて削除"
+  zh-Hans: "全部删除"
+  mn-MN: "Бүгдийг устгах"
+  uz-Latn: "Hammasini o'chirish"
+  my-MM: "အားလုံးဖျက်ပါ"
+  desc: "search / recent_searched_clear / button"
+  platforms: [web, ios, android]
+
+article__search__result__empty:
+  ko-KR: "일치하는 공지글이 없습니다.\n 다른 키워드로 다시 시도해주세요."
+  en-US: "There are no matching announcement posts.\n\nPlease try again with a different keyword."
+  ja-JP: "一致するお知らせはありません。\n 別のキーワードでもう一度お試しください。"
+  zh-Hans: "没有找到匹配的公告帖子。\n\n请尝试使用其他关键词。"
+  mn-MN: "Таарах зарын бичлэг байхгүй байна.\n\nӨөр түлхүүр үгээр дахин оролдоно уу."
+  uz-Latn: "Mos keladigan e'lon postlari yo'q.\n\nIltimos, boshqa kalit so'z bilan qayta urinib ko'ring."
+  my-MM: "ကိုက်ညီသော ကြေငြာချက်ပို့စ်များ မရှိပါ။\n\nကျေးဇူးပြု၍ အခြားသော့ချက်စာလုံးဖြင့် ထပ်မံကြိုးစားပါ။"
+  desc: "search / result / empty"
+  platforms: [web, ios, android]
+
+article__search__toolbar__title:
+  ko-KR: "공지글 검색"
+  en-US: "Search for announcements"
+  ja-JP: "お知らせ検索"
+  zh-Hans: "搜索公告"
+  mn-MN: "Зарлал хайх"
+  uz-Latn: "E'lonlarni qidirish"
+  my-MM: "ကြေငြာချက်များကို ရှာဖွေပါ"
+  desc: "search / toolbar / title"
+  platforms: [web, ios, android]
+
+article__common__network_error__title:
+  ko-KR: "화면을 불러오지 못했어요"
+  en-US: "Failed to load the screen"
+  ja-JP: "画面を読み込めませんでした。"
+  zh-Hans: "屏幕加载失败"
+  mn-MN: "Дэлгэцийг ачаалж чадсангүй"
+  uz-Latn: "Ekranni yuklashda xatolik yuz berdi"
+  my-MM: "မျက်နှာပြင်ကို တင်၍မရပါ"
+  desc: "common / network_error / title"
+  platforms: [android]
+
+article__common__network_error__description:
+  ko-KR: "네트워크 연결 상태를 확인하고 다시 시도해주세요"
+  en-US: "Please check your network connection status and try again."
+  ja-JP: "ネットワーク接続状態を確認してもう一度お試しください"
+  zh-Hans: "请检查您的网络连接状态并重试。"
+  mn-MN: "Сүлжээний холболтын төлөвөө шалгаад дахин оролдоно уу."
+  uz-Latn: "Tarmoq ulanishingiz holatini tekshiring va qaytadan urinib ko'ring."
+  my-MM: "သင့်ကွန်ရက်ချိတ်ဆက်မှုအခြေအနေကို စစ်ဆေးပြီး ထပ်မံကြိုးစားပါ။"
+  desc: "common / network_error / description"
+  platforms: [android]
+
+article__common__network_error__button:
+  ko-KR: "다시 시도하기"
+  en-US: "Try again"
+  ja-JP: "もう一度やり直す"
+  zh-Hans: "再试一次"
+  mn-MN: "Дахин оролдоно уу"
+  uz-Latn: "Qayta urinib ko'ring"
+  my-MM: "ထပ်ကြိုးစားပါ"
+  desc: "common / network_error / button"
+  platforms: [android]
+
+article__common__unknown__error:
+  ko-KR: "알 수 없는 오류가 발생했습니다."
+  en-US: "An unknown error occurred."
+  ja-JP: "不明なエラーが発生しました。"
+  zh-Hans: "发生未知错误。"
+  mn-MN: "Үл мэдэгдэх алдаа гарлаа."
+  uz-Latn: "Noma'lum xatolik yuz berdi."
+  my-MM: "မသိရသေးသော အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။"
+  desc: "common / unknown / error"
+  platforms: [android]
