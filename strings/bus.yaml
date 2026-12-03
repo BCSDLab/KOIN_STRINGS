@@ -1,0 +1,1659 @@
+bus__main__search_card__title:
+  ko-KR: "가장 빠른 버스"
+  en-US: "The fastest bus"
+  ja-JP: "最速バス"
+  zh-Hans: "最快的巴士"
+  mn-MN: "Хамгийн хурдан автобус"
+  uz-Latn: "Eng tez avtobus"
+  my-MM: "အမြန်ဆုံးဘတ်စ်ကား"
+  desc: "main / search_card / title"
+  platforms: [web, android]
+
+bus__main__search_card_see__button:
+  ko-KR: "조회하기"
+  en-US: "View"
+  ja-JP: "見る"
+  zh-Hans: "查询"
+  mn-MN: "Харах"
+  uz-Latn: "Ko'rish"
+  my-MM: "ကြည့်ရန်"
+  desc: "main / search_card_see / button"
+  platforms: [web, android]
+
+bus__main__shortcut__button:
+  ko-KR: "바로가기"
+  en-US: "Shortcut"
+  ja-JP: "ショートカット"
+  zh-Hans: "捷径"
+  mn-MN: "Товчлол"
+  uz-Latn: "Yorliq"
+  my-MM: "အတိုကောက်"
+  desc: "main / shortcut / button"
+  platforms: [web, android]
+
+bus__main__shuttle_ticket__label:
+  ko-KR: "셔틀 승차권"
+  en-US: "Shuttle ticket"
+  ja-JP: "シャトル乗車券"
+  zh-Hans: "班车票"
+  mn-MN: "Шаттл тасалбар"
+  uz-Latn: "Shatl chiptasi"
+  my-MM: "ရှပ်တယ် လက်မှတ်"
+  desc: "main / shuttle_ticket / label"
+  platforms: [android]
+
+bus__main__timetable_card__title:
+  ko-KR: "버스 시간표"
+  en-US: "Bus timetable"
+  ja-JP: "バス時刻表"
+  zh-Hans: "公交时刻表"
+  mn-MN: "Автобусны цагийн хуваарь"
+  uz-Latn: "Avtobus jadvali"
+  my-MM: "ဘတ်စ်ကားအချိန်ဇယား"
+  desc: "main / timetable_card / title"
+  platforms: [web, android]
+
+bus__main__unibus__content_description:
+  ko-KR: "유니버스 바로가기"
+  en-US: "Go to Universe"
+  ja-JP: "ユニバースへ移動"
+  zh-Hans: "前往 Universe"
+  mn-MN: "Universe рүү очих"
+  uz-Latn: "Universe'ga o'tish"
+  my-MM: "Universe သို့ သွားပါ"
+  desc: "main / unibus / content_description"
+  platforms: [web, android]
+
+bus__search__complete__button:
+  ko-KR: "완료"
+  en-US: "Done"
+  ja-JP: "完了"
+  zh-Hans: "完成"
+  mn-MN: "Дуусгах"
+  uz-Latn: "Tayyor"
+  my-MM: "ပြီးပါပြီ"
+  desc: "search / complete / button"
+  platforms: [ios]
+
+bus__search__select_departure__button:
+  ko-KR: "출발지 선택하기"
+  en-US: "Select departure point"
+  ja-JP: "出発地を選択する"
+  zh-Hans: "选择出发点"
+  mn-MN: "Хөдлөх цэгийг сонгох"
+  uz-Latn: "Jo'nash nuqtasini tanlang"
+  my-MM: "ထွက်ခွာမည့်နေရာ ရွေးချယ်ပါ"
+  desc: "search / select_departure / button"
+  platforms: [ios]
+
+bus__search__arrival__placeholder:
+  ko-KR: "도착지 선택"
+  en-US: "Select destination"
+  ja-JP: "目的地を選択"
+  zh-Hans: "选择目的地"
+  mn-MN: "Очих газраа сонгоно уу"
+  uz-Latn: "Manzilni tanlang"
+  my-MM: "ဦးတည်ရာကို ရွေးချယ်ပါ"
+  desc: "search / arrival / placeholder"
+  platforms: [ios, android]
+
+bus__search__arrival_label__label:
+  ko-KR: "도착"
+  en-US: "Arrival"
+  ja-JP: "到着"
+  zh-Hans: "到达"
+  mn-MN: "Ирэх"
+  uz-Latn: "Yetib kelish"
+  my-MM: "ရောက်ရှိ"
+  desc: "search / arrival_label / label"
+  platforms: [web, ios, android]
+
+bus__search__bus_area_selected_view__content_description:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "search / bus_area_selected_view / content_description"
+  platforms: [ios]
+
+bus__search__bus_search_view_controller__label:
+  ko-KR: "출발"
+  en-US: "Departure"
+  ja-JP: "出発"
+  zh-Hans: "出发"
+  mn-MN: "Явах"
+  uz-Latn: "Ketish"
+  my-MM: "ထွက်ခွာ"
+  desc: "search / bus_search_view_controller / label"
+  platforms: [ios]
+
+bus__search__daesung_express__label:
+  ko-KR: "대성고속"
+  en-US: "Daeseong Express"
+  ja-JP: "大成高速"
+  zh-Hans: "大成快车"
+  mn-MN: "Дэсон Экспресс"
+  uz-Latn: "Daeseong Express"
+  my-MM: "ဒယ်ဆောင် အက်စ်ပရက်စ်"
+  desc: "search / daesung_express / label"
+  platforms: [web]
+
+bus__search__school_shuttle__label:
+  ko-KR: "학교셔틀"
+  en-US: "School shuttle"
+  ja-JP: "スクールシャトル"
+  zh-Hans: "校车接送"
+  mn-MN: "Сургуулийн автобус"
+  uz-Latn: "Maktab transporti"
+  my-MM: "ကျောင်းကား"
+  desc: "search / school_shuttle / label"
+  platforms: [web]
+
+bus__search__city_bus__label:
+  ko-KR: "시내버스"
+  en-US: "City bus"
+  ja-JP: "市内バス"
+  zh-Hans: "城市公交车"
+  mn-MN: "Хотын автобус"
+  uz-Latn: "Shahar avtobusi"
+  my-MM: "မြို့တွင်းဘတ်စ်ကား"
+  desc: "search / city_bus / label"
+  platforms: [web]
+
+bus__search__caution__caption:
+  ko-KR: "학기 중 시간표와 다를 수 있습니다."
+  en-US: "The timetable may differ from the semester timetable."
+  ja-JP: "学期中の時刻表と異なる場合があります。"
+  zh-Hans: "时刻表可能与学期中的时刻表有所不同。"
+  mn-MN: "Хичээлийн хуваарь нь улирлын хуваариас өөр байж болно."
+  uz-Latn: "Dars jadvali semestr jadvalidan farq qilishi mumkin."
+  my-MM: "အချိန်ဇယားသည် ဆီမက်စတာဇယားနှင့် ကွဲပြားနိုင်သည်။"
+  desc: "search / caution / caption"
+  platforms: [android]
+
+bus__search__condition_dialog__title:
+  ko-KR: "출발 시각 설정"
+  en-US: "Set departure time"
+  ja-JP: "出発時刻の設定"
+  zh-Hans: "设置出发时间"
+  mn-MN: "Хөдлөх цагийг тохируулах"
+  uz-Latn: "Jo'nash vaqtini belgilang"
+  my-MM: "ထွက်ခွာချိန် သတ်မှတ်ပါ"
+  desc: "search / condition_dialog / title"
+  platforms: [web, ios, android]
+
+bus__search__condition_dialog__caption:
+  ko-KR: "현재는 정규학기(12월 20일까지)의 시간표를 제공하고 있어요."
+  en-US: "Currently, we are providing the timetable for the regular semester (until December 20)."
+  ja-JP: "現在は正規学期（12月20日まで）の時刻表を提供しています。"
+  zh-Hans: "目前，我们提供的是常规学期（截至 12 月 20 日）的时刻表。"
+  mn-MN: "Одоогоор бид ердийн улирлын (12-р сарын 20 хүртэл) хичээлийн хуваарийг гаргаж байна."
+  uz-Latn: "Hozirda biz oddiy semestr uchun (20-dekabrgacha) dars jadvalini taqdim etmoqdamiz."
+  my-MM: "လက်ရှိတွင်၊ ကျွန်ုပ်တို့သည် ပုံမှန်ဆီမက်စတာ (ဒီဇင်ဘာ ၂၀ ရက်အထိ) အတွက် အချိန်ဇယားကို ပံ့ပိုးပေးနေပါသည်။"
+  desc: "search / condition_dialog / caption"
+  platforms: [android]
+
+bus__search__condition_dialog_complete__button:
+  ko-KR: "완료"
+  en-US: "Done"
+  ja-JP: "完了"
+  zh-Hans: "完成"
+  mn-MN: "Дуусгах"
+  uz-Latn: "Tayyor"
+  my-MM: "ပြီးပါပြီ"
+  desc: "search / condition_dialog_complete / button"
+  platforms: [web, ios, android]
+
+bus__search__condition_dialog_now__button:
+  ko-KR: "지금 출발"
+  en-US: "Departing now"
+  ja-JP: "今出発"
+  zh-Hans: "现在出发"
+  mn-MN: "Одоо хөдөлж байна"
+  uz-Latn: "Hozir jo'nab ketmoqda"
+  my-MM: "ယခုထွက်ခွာနေပါပြီ"
+  desc: "search / condition_dialog_now / button"
+  platforms: [web, ios, android]
+
+bus__search__departure__placeholder:
+  ko-KR: "출발지 선택"
+  en-US: "Select departure point"
+  ja-JP: "出発地を選択"
+  zh-Hans: "选择出发点"
+  mn-MN: "Хөдлөх цэгийг сонгох"
+  uz-Latn: "Jo'nash nuqtasini tanlang"
+  my-MM: "ထွက်ခွာမည့်နေရာ ရွေးချယ်ပါ"
+  desc: "search / departure / placeholder"
+  platforms: [web, ios, android]
+
+bus__search__departure_label__label:
+  ko-KR: "출발"
+  en-US: "Departure"
+  ja-JP: "出発"
+  zh-Hans: "出发"
+  mn-MN: "Явах"
+  uz-Latn: "Ketish"
+  my-MM: "ထွက်ခွာ"
+  desc: "search / departure_label / label"
+  platforms: [web, ios, android]
+
+bus__search__intro__description:
+  ko-KR: "목적지까지 가장 빠른 교통편을 알려드릴게요."
+  en-US: "I will let you know the fastest way to get to your destination."
+  ja-JP: "目的地まで最速の交通手段をお知らせします。"
+  zh-Hans: "我会告诉您到达目的地的最快路线。"
+  mn-MN: "Би танд очих газраа хамгийн хурдан хүрэх аргыг хэлж өгье."
+  uz-Latn: "Sizga manzilingizga eng tez yetib borish yo'lini aytib beraman."
+  my-MM: "မင်းရဲ့ ပန်းတိုင်ကို အမြန်ဆုံးရောက်နိုင်တဲ့ နည်းလမ်းကို ငါပြောပြမယ်။"
+  desc: "search / intro / description"
+  platforms: [web, ios, android]
+
+bus__search__location__placeholder:
+  ko-KR: "목적지 선택"
+  en-US: "Select destination"
+  ja-JP: "目的地を選択"
+  zh-Hans: "选择目的地"
+  mn-MN: "Очих газраа сонгоно уу"
+  uz-Latn: "Manzilni tanlang"
+  my-MM: "ဦးတည်ရာကို ရွေးချယ်ပါ"
+  desc: "search / location / placeholder"
+  platforms: [web]
+
+bus__search__place_sheet_arrival__title:
+  ko-KR: "목적지가 어디인가요?"
+  en-US: "Where is the destination?"
+  ja-JP: "目的地はどこですか？"
+  zh-Hans: "目的地在哪里？"
+  mn-MN: "Очих газар хаана байна?"
+  uz-Latn: "Manzil qayerda?"
+  my-MM: "ဦးတည်ရာက ဘယ်မှာလဲ။"
+  desc: "search / place_sheet_arrival / title"
+  platforms: [android]
+
+bus__search__place_sheet_arrival__button:
+  ko-KR: "도착지 선택하기"
+  en-US: "Select destination"
+  ja-JP: "目的地を選択する"
+  zh-Hans: "选择目的地"
+  mn-MN: "Очих газраа сонгоно уу"
+  uz-Latn: "Manzilni tanlang"
+  my-MM: "ဦးတည်ရာကို ရွေးချယ်ပါ"
+  desc: "search / place_sheet_arrival / button"
+  platforms: [ios, android]
+
+bus__search__place_sheet_confirm__button:
+  ko-KR: "확인하기"
+  en-US: "Check"
+  ja-JP: "確認する"
+  zh-Hans: "查看"
+  mn-MN: "Шалгах"
+  uz-Latn: "Tekshirish"
+  my-MM: "စစ်ဆေးပါ"
+  desc: "search / place_sheet_confirm / button"
+  platforms: [android]
+
+bus__search__place_sheet_departure__title:
+  ko-KR: "어디서 출발하시나요?"
+  en-US: "Where are you starting from?"
+  ja-JP: "どこから出発しますか？"
+  zh-Hans: "您从哪里出发？"
+  mn-MN: "Та хаанаас эхэлж байна вэ?"
+  uz-Latn: "Qayerdan boshlayapsiz?"
+  my-MM: "ဘယ်ကနေ စမှာလဲ။"
+  desc: "search / place_sheet_departure / title"
+  platforms: [android]
+
+bus__search__minute_unit__label:
+  ko-KR: "분"
+  en-US: "Minute"
+  ja-JP: "分"
+  zh-Hans: "分钟"
+  mn-MN: "Минут"
+  uz-Latn: "Daqiqa"
+  my-MM: "မိနစ်"
+  desc: "search / minute_unit / label"
+  platforms: [web]
+
+bus__search__previous__content_description:
+  ko-KR: "이전"
+  en-US: "Previous"
+  ja-JP: "前へ"
+  zh-Hans: "上一步"
+  mn-MN: "Өмнөх"
+  uz-Latn: "Oldingi"
+  my-MM: "ယခင်"
+  desc: "search / previous / content_description"
+  platforms: [web]
+
+bus__search__next__content_description:
+  ko-KR: "다음"
+  en-US: "Next"
+  ja-JP: "次へ"
+  zh-Hans: "下一个"
+  mn-MN: "Дараагийн"
+  uz-Latn: "Keyingisi"
+  my-MM: "နောက်တစ်ခု"
+  desc: "search / next / content_description"
+  platforms: [web]
+
+bus__search__submit__button:
+  ko-KR: "조회하기"
+  en-US: "View"
+  ja-JP: "見る"
+  zh-Hans: "查询"
+  mn-MN: "Харах"
+  uz-Latn: "Ko'rish"
+  my-MM: "ကြည့်ရန်"
+  desc: "search / submit / button"
+  platforms: [web, ios, android]
+
+bus__search__swap__content_description:
+  ko-KR: "출발지와 도착지를 바꾸기"
+  en-US: "Swap the departure and arrival points"
+  ja-JP: "出発地と目的地を入れ替える"
+  zh-Hans: "交换出发地和目的地"
+  mn-MN: "Хөдлөх болон ирэх цэгүүдийг солих"
+  uz-Latn: "Jo'nash va kelish nuqtalarini almashtiring"
+  my-MM: "ထွက်ခွာရာနေရာနှင့် ရောက်ရှိရာနေရာများကို လဲလှယ်ပါ"
+  desc: "search / swap / content_description"
+  platforms: [web, android]
+
+bus__search__time_detail_mobile__label:
+  ko-KR: "시간표가 제공됩니다."
+  en-US: "A timetable is provided."
+  ja-JP: "時刻表が提供されます。"
+  zh-Hans: "已提供时刻表。"
+  mn-MN: "Цагийн хуваарийг гаргаж өгсөн болно."
+  uz-Latn: "Jadval taqdim etiladi."
+  my-MM: "အချိန်ဇယားတစ်ခု ပေးထားပါသည်။"
+  desc: "search / time_detail_mobile / label"
+  platforms: [web]
+
+bus__search__month_day__label:
+  ko-KR: "{month}월 {day}일"
+  en-US: "{month}/{day}"
+  ja-JP: "{month}月{day}日"
+  zh-Hans: "{month}月{day}日"
+  mn-MN: "{month} сарын {day}"
+  uz-Latn: "{day}.{month}"
+  my-MM: "{month} လ {day} ရက်"
+  params: { month: int, day: int }
+  desc: "search / month_day / label"
+  platforms: [web]
+
+bus__search__hour__label:
+  ko-KR: "{hour}시"
+  en-US: "{hour}:00"
+  ja-JP: "{hour}時"
+  zh-Hans: "{hour}时"
+  mn-MN: "{hour} цаг"
+  uz-Latn: "soat {hour}"
+  my-MM: "{hour} နာရီ"
+  params: { hour: int }
+  desc: "search / hour / label"
+  platforms: [web]
+
+bus__search__minute__label:
+  ko-KR: "{minute}분"
+  en-US: "{minute} min"
+  ja-JP: "{minute}分"
+  zh-Hans: "{minute}分钟"
+  mn-MN: "{minute} минут"
+  uz-Latn: "{minute} daqiqa"
+  my-MM: "{minute} မိနစ်"
+  params: { minute: int }
+  desc: "search / minute / label"
+  platforms: [web]
+
+bus__search__time_module__label:
+  ko-KR: "{hours}시간 {minutes}분 전"
+  en-US: "{hours} hr {minutes} min before"
+  ja-JP: "{hours}時間{minutes}分前"
+  zh-Hans: "{hours}小时{minutes}分钟前"
+  mn-MN: "{hours} цаг {minutes} минутын өмнө"
+  uz-Latn: "{hours} soat {minutes} daqiqa oldin"
+  my-MM: "{hours} နာရီ {minutes} မိနစ် အလို"
+  params: { hours: int, minutes: int }
+  desc: "search / time_module / label"
+  platforms: [web]
+
+bus__search__toolbar__title:
+  ko-KR: "교통편 조회하기"
+  en-US: "Check transportation options"
+  ja-JP: "交通機関を見る"
+  zh-Hans: "查看交通方式"
+  mn-MN: "Тээврийн сонголтуудыг шалгах"
+  uz-Latn: "Transport imkoniyatlarini tekshiring"
+  my-MM: "သယ်ယူပို့ဆောင်ရေး ရွေးချယ်စရာများကို စစ်ဆေးပါ"
+  desc: "search / toolbar / title"
+  platforms: [web, android]
+
+bus__search_result__no_matching_transport__label:
+  ko-KR: "조건에 맞는 교통편이 없어요"
+  en-US: "There is no transportation that meets the requirements."
+  ja-JP: "条件に合った交通機関がありません。"
+  zh-Hans: "目前没有符合要求的交通工具。"
+  mn-MN: "Шаардлага хангасан тээвэр байхгүй."
+  uz-Latn: "Talablarga javob beradigan transport vositasi yo'q."
+  my-MM: "လိုအပ်ချက်များနှင့် ကိုက်ညီသော သယ်ယူပို့ဆောင်ရေး မရှိပါ။"
+  desc: "search_result / no_matching_transport / label"
+  platforms: [ios]
+
+bus__search_result__change_conditions_and_retry__label:
+  ko-KR: "조건을 바꿔서 다시 확인해보세요"
+  en-US: "Please try changing the conditions and check again."
+  ja-JP: "条件を変えてもう一度確認してください"
+  zh-Hans: "请尝试更改条件并再次检查。"
+  mn-MN: "Нөхцөлийг өөрчилж, дахин шалгана уу."
+  uz-Latn: "Iltimos, shartlarni o'zgartirishga urinib ko'ring va qayta tekshiring."
+  my-MM: "အခြေအနေများကို ပြောင်းလဲပြီး ထပ်မံစစ်ဆေးကြည့်ပါ။"
+  desc: "search_result / change_conditions_and_retry / label"
+  platforms: [ios]
+
+bus__search_result__bus_type_select__content_description:
+  ko-KR: "버스 종류 선택하기"
+  en-US: "Select bus type"
+  ja-JP: "バスの種類を選択する"
+  zh-Hans: "选择公交车类型"
+  mn-MN: "Автобусны төрлийг сонгоно уу"
+  uz-Latn: "Avtobus turini tanlang"
+  my-MM: "ဘတ်စ်ကားအမျိုးအစား ရွေးချယ်ပါ"
+  desc: "search_result / bus_type_select / content_description"
+  platforms: [android]
+
+bus__search_result__direction__title:
+  ko-KR: "{departure} → {arrival}"
+  en-US: "{departure} → {arrival}"
+  ja-JP: "{departure} → {arrival}"
+  zh-Hans: "{departure} → {arrival}"
+  mn-MN: "{departure} → {arrival}"
+  uz-Latn: "{departure} → {arrival}"
+  my-MM: "{departure} → {arrival}"
+  params: { departure: string, arrival: string }
+  desc: "search_result / direction / title"
+  platforms: [android]
+
+bus__search_result__item_city_bus__format:
+  ko-KR: "{busNumber}번"
+  en-US: "No. {busNumber}"
+  ja-JP: "{busNumber}番"
+  zh-Hans: "{busNumber}路"
+  mn-MN: "{busNumber} дугаар"
+  uz-Latn: "{busNumber}-avtobus"
+  my-MM: "အမှတ် {busNumber}"
+  params: { busNumber: string }
+  desc: "search_result / item_city_bus / format"
+  platforms: [web, ios, android]
+
+bus__search_result__route_list__label:
+  ko-KR: "해당하는 노선이 없습니다."
+  en-US: "There are no corresponding routes."
+  ja-JP: "該当する路線はありません。"
+  zh-Hans: "没有对应的路线。"
+  mn-MN: "Харгалзах маршрутууд байхгүй байна."
+  uz-Latn: "Tegishli yo'nalishlar yo'q."
+  my-MM: "ကိုက်ညီသော လမ်းကြောင်းများ မရှိပါ။"
+  desc: "search_result / route_list / label"
+  platforms: [web]
+
+bus__search_result__search_result__description:
+  ko-KR: "현재는 {semesterName}({endDate}까지)의 시간표를 제공하고 있어요."
+  en-US: "Currently, we are providing a timetable for {semesterName}(up to {endDate})."
+  ja-JP: "現在は{semesterName}（{endDate}まで）の時刻表を提供しています。"
+  zh-Hans: "目前提供{semesterName}（截至{endDate}）的时刻表。"
+  mn-MN: "Одоогоор бид {semesterName} ({endDate} хүртэл) цагийн хуваарийг гаргаж байна."
+  uz-Latn: "Hozirda biz {semesterName} ({endDate} gacha) uchun jadvalni taqdim etmoqdamiz."
+  my-MM: "လက်ရှိတွင်၊ ကျွန်ုပ်တို့သည် {semesterName} ({endDate} အထိ) အတွက် အချိန်ဇယားကို ပေးနေပါသည်။"
+  params: { semesterName: string, endDate: string }
+  desc: "search_result / search_result / description"
+  platforms: [ios]
+
+bus__search_result__search_result_table_view_footer__title:
+  ko-KR: "교통편 더보기 ↓"
+  en-US: "See more transportation options ↓"
+  ja-JP: "交通機関 もっと見る ↓"
+  zh-Hans: "查看更多交通方式 ↓"
+  mn-MN: "Тээврийн бусад сонголтыг үзнэ үү ↓"
+  uz-Latn: "Ko'proq transport variantlarini ko'ring ↓"
+  my-MM: "သယ်ယူပို့ဆောင်ရေး ရွေးချယ်စရာများကို ပိုမိုကြည့်ရှုပါ ↓"
+  desc: "search_result / search_result_table_view_footer / title"
+  platforms: [ios]
+
+bus__search_result__time_setting__content_description:
+  ko-KR: "시간 설정하기"
+  en-US: "Set the time"
+  ja-JP: "時間を設定する"
+  zh-Hans: "设置时间"
+  mn-MN: "Цагийг тохируулах"
+  uz-Latn: "Vaqtni belgilang"
+  my-MM: "အချိန်သတ်မှတ်ပါ"
+  desc: "search_result / time_setting / content_description"
+  platforms: [android]
+
+bus__shuttle_timetable__node_name__label:
+  ko-KR: "승하차장명"
+  en-US: "Boarding/Alighting Stop"
+  ja-JP: "乗降場名"
+  zh-Hans: "上下车站名"
+  mn-MN: "Суух/буулгах буудлын нэр"
+  uz-Latn: "Minish/tushish stansiyasi nomi"
+  my-MM: "တက်/ဆင်း ဘူတာရုံအမည်"
+  desc: "shuttle_timetable / node_name / label"
+  platforms: [web, ios, android]
+
+bus__shuttle_timetable__route_id__title:
+  ko-KR: "버스 시간표"
+  en-US: "Bus timetable"
+  ja-JP: "バス時刻表"
+  zh-Hans: "公交时刻表"
+  mn-MN: "Автобусны цагийн хуваарь"
+  uz-Latn: "Avtobus jadvali"
+  my-MM: "ဘတ်စ်ကားအချိန်ဇယား"
+  desc: "shuttle_timetable / route_id / title"
+  platforms: [web]
+
+bus__shuttle_timetable__route_id__label:
+  ko-KR: "전체"
+  en-US: "All"
+  ja-JP: "すべて"
+  zh-Hans: "全部"
+  mn-MN: "Бүгд"
+  uz-Latn: "Barchasi"
+  my-MM: "အားလုံး"
+  desc: "shuttle_timetable / route_id / label"
+  platforms: [web]
+
+bus__shuttle_timetable__shuttle_route_log_value__label:
+  ko-KR: "셔틀_{routeType}_{routeName}"
+  en-US: "Shuttle_{routeType}_{routeName}"
+  ja-JP: "シャトル_{routeType}_{routeName}"
+  zh-Hans: "班车_{routeType}_{routeName}"
+  mn-MN: "Шаттл_{routeType}_{routeName}"
+  uz-Latn: "Shatl_{routeType}_{routeName}"
+  my-MM: "ရှပ်တယ်_{routeType}_{routeName}"
+  params: { routeType: string, routeName: string }
+  desc: "shuttle_timetable / shuttle_route_log_value / label"
+  platforms: [web]
+
+bus__shuttle_timetable__report_incorrect_info__label:
+  ko-KR: "정보가 정확하지 않나요?"
+  en-US: "Isn't the information accurate?"
+  ja-JP: "情報が正確ではありませんか？"
+  zh-Hans: "信息不准确吗？"
+  mn-MN: "Мэдээлэл нь үнэн зөв биш гэж үү?"
+  uz-Latn: "Ma'lumot aniq emasmi?"
+  my-MM: "အချက်အလက်က မှန်ကန်တယ် မဟုတ်လား။"
+  desc: "shuttle_timetable / report_incorrect_info / label"
+  platforms: [web]
+
+bus__shuttle_timetable__tab_going__tab:
+  ko-KR: "등교"
+  en-US: "Going to school"
+  ja-JP: "登校"
+  zh-Hans: "去上学"
+  mn-MN: "Сургуульд явах"
+  uz-Latn: "Maktabga borish"
+  my-MM: "ကျောင်းသွားခြင်း"
+  desc: "shuttle_timetable / tab_going / tab"
+  platforms: [web, android]
+
+bus__shuttle_timetable__tab_return__tab:
+  ko-KR: "하교"
+  en-US: "Leaving school"
+  ja-JP: "下校"
+  zh-Hans: "放学"
+  mn-MN: "Хичээлийн дараа"
+  uz-Latn: "Maktabdan keyin"
+  my-MM: "ကျောင်းဆင်းပြီးနောက်"
+  desc: "shuttle_timetable / tab_return / tab"
+  platforms: [android]
+
+bus__shuttle_timetable__timetable__title:
+  ko-KR: "{transportType} 시간표"
+  en-US: "{transportType} Timetable"
+  ja-JP: "{transportType}時刻表"
+  zh-Hans: "{transportType} 时刻表"
+  mn-MN: "{transportType} цагийн хуваарь"
+  uz-Latn: "{transportType} Jadval"
+  my-MM: "{transportType} အချိန်ဇယား"
+  params: { transportType: string }
+  desc: "shuttle_timetable / timetable / title"
+  platforms: [web, ios, android]
+
+bus__shuttle_timetable__timetable_data__label:
+  ko-KR: "시간"
+  en-US: "Hour"
+  ja-JP: "時間"
+  zh-Hans: "小时"
+  mn-MN: "Цаг"
+  uz-Latn: "Soat"
+  my-MM: "နာရီ"
+  desc: "shuttle_timetable / timetable_data / label"
+  platforms: [ios]
+
+bus__timetable__shuttle_bus_timetable__label:
+  ko-KR: "셔틀버스 시간표"
+  en-US: "Shuttle bus timetable"
+  ja-JP: "シャトルバス時刻表"
+  zh-Hans: "班车时刻表"
+  mn-MN: "Шаттл автобусны цагийн хуваарь"
+  uz-Latn: "Avtobus qatnov jadvali"
+  my-MM: "ရှပ်တယ်ဘတ်စ်ကားအချိန်ဇယား"
+  desc: "timetable / shuttle_bus_timetable / label"
+  platforms: [web]
+
+bus__timetable__daesung_express_timetable__label:
+  ko-KR: "대성고속 시간표"
+  en-US: "Daeseong Express Timetable"
+  ja-JP: "大成高速時刻表"
+  zh-Hans: "大成快车时刻表"
+  mn-MN: "Дэсон Экспресс цагийн хуваарь"
+  uz-Latn: "Daeseong Express jadvali"
+  my-MM: "ဒယ်ဆောင် အက်စ်ပရက်စ် အချိန်ဇယား"
+  desc: "timetable / daesung_express_timetable / label"
+  platforms: [web]
+
+bus__timetable__city_bus_timetable__label:
+  ko-KR: "시내버스 시간표"
+  en-US: "City bus timetable"
+  ja-JP: "市内バス時刻表"
+  zh-Hans: "城市公交时刻表"
+  mn-MN: "Хотын автобусны цагийн хуваарь"
+  uz-Latn: "Shahar avtobuslari jadvali"
+  my-MM: "မြို့တွင်းဘတ်စ်ကားအချိန်ဇယား"
+  desc: "timetable / city_bus_timetable / label"
+  platforms: [web]
+
+bus__timetable__where_are_you_going__label:
+  ko-KR: "어디를 가시나요?"
+  en-US: "Where are you going?"
+  ja-JP: "どこに行きますか？"
+  zh-Hans: "您要去哪里？"
+  mn-MN: "Чи хаашаа явж байна?"
+  uz-Latn: "Qayerga ketyapsiz?"
+  my-MM: "သင်ဘယ်သွားမလို့လဲ?"
+  desc: "timetable / where_are_you_going / label"
+  platforms: [web]
+
+bus__timetable__compare_transport_types__label:
+  ko-KR: "운행수단별로 간단히 비교해드립니다."
+  en-US: "We will briefly compare the modes of transportation for you."
+  ja-JP: "運行手段別に簡単に比較いたします。"
+  zh-Hans: "我们将为您简要比较各种交通方式。"
+  mn-MN: "Бид танд зориулж тээврийн хэрэгслийн төрлүүдийг товч харьцуулах болно."
+  uz-Latn: "Siz uchun transport turlarini qisqacha taqqoslaymiz."
+  my-MM: "သယ်ယူပို့ဆောင်ရေးပုံစံများကို အကျဉ်းချုပ် နှိုင်းယှဉ်ပေးပါမည်။"
+  desc: "timetable / compare_transport_types / label"
+  platforms: [web]
+
+bus__timetable__weekday__label:
+  ko-KR: "평일"
+  en-US: "Weekdays"
+  ja-JP: "平日"
+  zh-Hans: "工作日"
+  mn-MN: "Ажлын өдрүүдэд"
+  uz-Latn: "Ish kunlari"
+  my-MM: "ရုံးဖွင့်ရက်"
+  desc: "timetable / weekday / label"
+  platforms: [web]
+
+bus__timetable__bound_for_cheonan__label:
+  ko-KR: "천안방면"
+  en-US: "Cheonan direction"
+  ja-JP: "天安方面"
+  zh-Hans: "天安方向"
+  mn-MN: "Чонан чиглэл"
+  uz-Latn: "Cheonan yo'nalishi"
+  my-MM: "ချွန်နန် ဦးတည်ရာ"
+  desc: "timetable / bound_for_cheonan / label"
+  platforms: [web]
+
+bus__timetable__bound_for_byeongcheon__label:
+  ko-KR: "병천방면"
+  en-US: "Byeongcheon direction"
+  ja-JP: "兵川方面"
+  zh-Hans: "炳川方向"
+  mn-MN: "Бёнчон чиглэл"
+  uz-Latn: "Byeongcheon yo'nalishi"
+  my-MM: "ဗျောင်ချွန် ဦးတည်ရာ"
+  desc: "timetable / bound_for_byeongcheon / label"
+  platforms: [web]
+
+bus__timetable__bus_number__label:
+  ko-KR: "{busNumber}번"
+  en-US: "No. {busNumber}"
+  ja-JP: "{busNumber}番"
+  zh-Hans: "{busNumber}路"
+  mn-MN: "{busNumber} дугаар"
+  uz-Latn: "{busNumber}-avtobus"
+  my-MM: "အမှတ် {busNumber}"
+  params: { busNumber: string }
+  desc: "timetable / bus_number / label"
+  platforms: [web]
+
+bus__timetable__koreatech__label:
+  ko-KR: "코리아텍"
+  en-US: "KOREATECH"
+  ja-JP: "コリアテック"
+  zh-Hans: "KOREATECH"
+  mn-MN: "KOREATECH"
+  uz-Latn: "KOREATECH"
+  my-MM: "KOREATECH"
+  desc: "timetable / koreatech / label"
+  platforms: [web]
+
+bus__timetable__cheonan_terminal__label:
+  ko-KR: "천안 터미널"
+  en-US: "Cheonan Terminal"
+  ja-JP: "天安ターミナル"
+  zh-Hans: "天安客运站"
+  mn-MN: "Чонан терминал"
+  uz-Latn: "Cheonan terminali"
+  my-MM: "ချွန်နန် ဂိတ်"
+  desc: "timetable / cheonan_terminal / label"
+  platforms: [web]
+
+bus__timetable__city_bus_400__label:
+  ko-KR: "400번"
+  en-US: "No. 400"
+  ja-JP: "400番"
+  zh-Hans: "400路"
+  mn-MN: "400"
+  uz-Latn: "400"
+  my-MM: "၄၀၀"
+  desc: "timetable / city_bus_400 / label"
+  platforms: [android]
+
+bus__timetable__city_bus_402__label:
+  ko-KR: "402번"
+  en-US: "No. 402"
+  ja-JP: "402番"
+  zh-Hans: "402路"
+  mn-MN: "Дугаар 402"
+  uz-Latn: "402-son"
+  my-MM: "နံပါတ် ၄၀၂"
+  desc: "timetable / city_bus_402 / label"
+  platforms: [android]
+
+bus__timetable__city_bus_405__label:
+  ko-KR: "405번"
+  en-US: "No. 405"
+  ja-JP: "405番"
+  zh-Hans: "405路"
+  mn-MN: "Дугаар 405"
+  uz-Latn: "405-son"
+  my-MM: "နံပါတ် ၄၀၅"
+  desc: "timetable / city_bus_405 / label"
+  platforms: [android]
+
+bus__timetable__city_routes__label:
+  ko-KR: "노선"
+  en-US: "Route"
+  ja-JP: "路線"
+  zh-Hans: "路线"
+  mn-MN: "Маршрут"
+  uz-Latn: "Yo'nalish"
+  my-MM: "လမ်းကြောင်း"
+  desc: "timetable / city_routes / label"
+  platforms: [web, android]
+
+bus__timetable__city_section__title:
+  ko-KR: "시내버스 시간표"
+  en-US: "City bus timetable"
+  ja-JP: "市内バス時刻表"
+  zh-Hans: "城市公交时刻表"
+  mn-MN: "Хотын автобусны цагийн хуваарь"
+  uz-Latn: "Shahar avtobuslari jadvali"
+  my-MM: "မြို့တွင်းဘတ်စ်ကားအချိန်ဇယား"
+  desc: "timetable / city_section / title"
+  platforms: [web, android]
+
+bus__timetable__direction_byeongcheon__tab:
+  ko-KR: "병천방면"
+  en-US: "Byeongcheon direction"
+  ja-JP: "兵川方面"
+  zh-Hans: "炳川方向"
+  mn-MN: "Бёнчон чиглэл"
+  uz-Latn: "Byeongcheon yo'nalishi"
+  my-MM: "ဗျောင်ချွန် ဦးတည်ရာ"
+  desc: "timetable / direction_byeongcheon / tab"
+  platforms: [web, android]
+
+bus__timetable__direction_cheonan__tab:
+  ko-KR: "천안방면"
+  en-US: "Cheonan direction"
+  ja-JP: "天安方面"
+  zh-Hans: "天安方向"
+  mn-MN: "Чонан чиглэл"
+  uz-Latn: "Cheonan yo'nalishi"
+  my-MM: "ချွန်နန် ဦးတည်ရာ"
+  desc: "timetable / direction_cheonan / tab"
+  platforms: [web, android]
+
+bus__timetable__express_section__title:
+  ko-KR: "대성버스 시간표"
+  en-US: "Daeseong Bus Timetable"
+  ja-JP: "大成バス時刻表"
+  zh-Hans: "大成巴士时刻表"
+  mn-MN: "Дэсон автобусны цагийн хуваарь"
+  uz-Latn: "Daeseong avtobus jadvali"
+  my-MM: "ဒယ်ဆောင်ဘတ်စ်ကားအချိန်ဇယား"
+  desc: "timetable / express_section / title"
+  platforms: [web, android]
+
+bus__timetable__external_template__label:
+  ko-KR: "운행 정보가 없습니다."
+  en-US: "There is no operation information."
+  ja-JP: "運行情報がありません。"
+  zh-Hans: "暂无运行信息。"
+  mn-MN: "Үйл ажиллагааны мэдээлэл байхгүй байна."
+  uz-Latn: "Operatsiya haqida hech qanday ma'lumot yo'q."
+  my-MM: "လုပ်ဆောင်ချက်ဆိုင်ရာ အချက်အလက်တွေ မရှိပါဘူး။"
+  desc: "timetable / external_template / label"
+  platforms: [web]
+
+bus__timetable__guide_cheonan_station__label:
+  ko-KR: "천안 터미널 승차"
+  en-US: "Boarding at Cheonan Terminal"
+  ja-JP: "天安ターミナル乗車"
+  zh-Hans: "天安客运站上车"
+  mn-MN: "Чонан терминалд суух"
+  uz-Latn: "Cheonan terminalida minish"
+  my-MM: "ချွန်နန် ဂိတ်တွင် စီးနင်းခြင်း"
+  desc: "timetable / guide_cheonan_station / label"
+  platforms: [ios, android]
+
+bus__timetable__guide_koreatech_station__label:
+  ko-KR: "코리아텍 승차"
+  en-US: "KoreaTech boarding"
+  ja-JP: "コリアテック乗車"
+  zh-Hans: "KOREATECH上车"
+  mn-MN: "KoreaTech-д суух"
+  uz-Latn: "KoreaTech'da minish"
+  my-MM: "KoreaTech တွင် စီးနင်းခြင်း"
+  desc: "timetable / guide_koreatech_station / label"
+  platforms: [ios, android]
+
+bus__timetable__daesung_log_value__label:
+  ko-KR: "대성_{destinationCategory}"
+  en-US: "Daeseong_{destinationCategory}"
+  ja-JP: "大成_{destinationCategory}"
+  zh-Hans: "大成_{destinationCategory}"
+  mn-MN: "Дэсон_{destinationCategory}"
+  uz-Latn: "Daeseong_{destinationCategory}"
+  my-MM: "ဒယ်ဆောင်_{destinationCategory}"
+  params: { destinationCategory: string }
+  desc: "timetable / daesung_log_value / label"
+  platforms: [web]
+
+bus__timetable__city_bus_log_value__label:
+  ko-KR: "시내_{selectedDirection}_{selectedBusNumber}"
+  en-US: "City bus_{selectedDirection}_{selectedBusNumber}"
+  ja-JP: "市内バス_{selectedDirection}_{selectedBusNumber}"
+  zh-Hans: "市内公交_{selectedDirection}_{selectedBusNumber}"
+  mn-MN: "Хотын автобус_{selectedDirection}_{selectedBusNumber}"
+  uz-Latn: "Shahar avtobusi_{selectedDirection}_{selectedBusNumber}"
+  my-MM: "မြို့တွင်းဘတ်စ်ကား_{selectedDirection}_{selectedBusNumber}"
+  params: { selectedDirection: string, selectedBusNumber: int }
+  desc: "timetable / city_bus_log_value / label"
+  platforms: [web]
+
+bus__timetable__update_date__label:
+  ko-KR: "업데이트 날짜 :"
+  en-US: "Update Date :"
+  ja-JP: "更新日:"
+  zh-Hans: "更新日期："
+  mn-MN: "Шинэчлэгдсэн огноо:"
+  uz-Latn: "Yangilanish sanasi:"
+  my-MM: "အပ်ဒိတ်ရက်စွဲ :"
+  desc: "timetable / update_date / label"
+  platforms: [web]
+
+bus__timetable__operating__label:
+  ko-KR: "운행"
+  en-US: "Operation"
+  ja-JP: "運行"
+  zh-Hans: "运行"
+  mn-MN: "Үйлчилгээ"
+  uz-Latn: "Qatnov"
+  my-MM: "ပြေးဆွဲမှု"
+  desc: "timetable / operating / label"
+  platforms: [web, android]
+
+bus__timetable__operation_all__label:
+  ko-KR: "전체"
+  en-US: "All"
+  ja-JP: "すべて"
+  zh-Hans: "全部"
+  mn-MN: "Бүгд"
+  uz-Latn: "Barchasi"
+  my-MM: "အားလုံး"
+  desc: "timetable / operation_all / label"
+  platforms: [web, ios, android]
+
+bus__timetable__operation_circulation__label:
+  ko-KR: "순환노선"
+  en-US: "Circular route"
+  ja-JP: "循環路線"
+  zh-Hans: "环形路线"
+  mn-MN: "Тойрог зам"
+  uz-Latn: "Aylanma yo'l"
+  my-MM: "စက်ဝိုင်းလမ်းကြောင်း"
+  desc: "timetable / operation_circulation / label"
+  platforms: [web, android]
+
+bus__timetable__operation_circulation__short_label:
+  ko-KR: "순환"
+  en-US: "Circulation"
+  ja-JP: "循環"
+  zh-Hans: "循环"
+  mn-MN: "Эргэлт"
+  uz-Latn: "Aylanish"
+  my-MM: "လည်ပတ်မှု"
+  desc: "timetable / operation_circulation / short_label"
+  platforms: [web, ios, android]
+
+bus__timetable__operation_weekday__label:
+  ko-KR: "주중노선"
+  en-US: "Weekday routes"
+  ja-JP: "平日の路線"
+  zh-Hans: "工作日路线"
+  mn-MN: "Ажлын өдрүүдийн маршрутууд"
+  uz-Latn: "Hafta kunlaridagi yo'nalishlar"
+  my-MM: "ရုံးဖွင့်ရက် လမ်းကြောင်းများ"
+  desc: "timetable / operation_weekday / label"
+  platforms: [web, android]
+
+bus__timetable__operation_weekday__short_label:
+  ko-KR: "주중"
+  en-US: "Weekdays"
+  ja-JP: "平日"
+  zh-Hans: "工作日"
+  mn-MN: "Ажлын өдрүүдэд"
+  uz-Latn: "Ish kunlari"
+  my-MM: "ရုံးဖွင့်ရက်"
+  desc: "timetable / operation_weekday / short_label"
+  platforms: [web, ios, android]
+
+bus__timetable__operation_weekend__label:
+  ko-KR: "주말노선"
+  en-US: "Weekend route"
+  ja-JP: "週末路線"
+  zh-Hans: "周末路线"
+  mn-MN: "Амралтын өдрүүдийн маршрут"
+  uz-Latn: "Dam olish kunlari yo'nalishi"
+  my-MM: "အားလပ်ရက်လမ်းကြောင်း"
+  desc: "timetable / operation_weekend / label"
+  platforms: [web, android]
+
+bus__timetable__operation_weekend__short_label:
+  ko-KR: "주말"
+  en-US: "Weekend"
+  ja-JP: "週末"
+  zh-Hans: "周末"
+  mn-MN: "Амралтын өдрүүд"
+  uz-Latn: "Dam olish kunlari"
+  my-MM: "အားလပ်ရက်"
+  desc: "timetable / operation_weekend / short_label"
+  platforms: [web, ios, android]
+
+bus__timetable__ride__format:
+  ko-KR: "{transportType} 승차"
+  en-US: "{transportType} boarding"
+  ja-JP: "{transportType} 乗車"
+  zh-Hans: "{transportType} 乘车"
+  mn-MN: "{transportType} суух"
+  uz-Latn: "{transportType} minish"
+  my-MM: "{transportType} ပေါ်တင်ခြင်း"
+  params: { transportType: string }
+  desc: "timetable / ride / format"
+  platforms: [web, ios, android]
+
+bus__timetable__semester_information__caption:
+  ko-KR: "{semesterName}({startDate} ~ {endDate})의 시간표가 제공됩니다."
+  en-US: "The timetable for {semesterName}({startDate} ~ {endDate}) is provided."
+  ja-JP: "{semesterName}（{startDate}〜{endDate}）の時刻表が提供されます。"
+  zh-Hans: "已提供{semesterName}({startDate} ~ {endDate})的时刻表。"
+  mn-MN: "{semesterName}({startDate} ~ {endDate})-ны цагийн хуваарийг оруулсан болно."
+  uz-Latn: "{semesterName}({startDate} ~ {endDate}) uchun dars jadvali keltirilgan."
+  my-MM: "{semesterName}({startDate} ~ {endDate}) အတွက် အချိန်ဇယားကို ပေးထားပါသည်။"
+  params: { semesterName: string, startDate: string, endDate: string }
+  desc: "timetable / semester_information / caption"
+  platforms: [ios, android]
+
+bus__timetable__timetable_provided__label:
+  ko-KR: "시간표가 제공됩니다."
+  en-US: "A timetable is provided."
+  ja-JP: "時刻表が提供されます。"
+  zh-Hans: "已提供时刻表。"
+  mn-MN: "Цагийн хуваарийг гаргаж өгсөн болно."
+  uz-Latn: "Jadval taqdim etiladi."
+  my-MM: "အချိန်ဇယားတစ်ခု ပေးထားပါသည်။"
+  desc: "timetable / timetable_provided / label"
+  platforms: [web]
+
+bus__timetable__shuttle_log_value__label:
+  ko-KR: "셔틀_{category}"
+  en-US: "Shuttle_{category}"
+  ja-JP: "シャトル_{category}"
+  zh-Hans: "班车_{category}"
+  mn-MN: "Шаттл_{category}"
+  uz-Latn: "Shatl_{category}"
+  my-MM: "ရှပ်တယ်_{category}"
+  params: { category: string }
+  desc: "timetable / shuttle_log_value / label"
+  platforms: [web]
+
+bus__timetable__shuttle_category_tabs__label:
+  ko-KR: "전체"
+  en-US: "All"
+  ja-JP: "すべて"
+  zh-Hans: "全部"
+  mn-MN: "Бүгд"
+  uz-Latn: "Barchasi"
+  my-MM: "အားလုံး"
+  desc: "timetable / shuttle_category_tabs / label"
+  platforms: [web]
+
+bus__timetable__shuttle_section__title:
+  ko-KR: "셔틀버스 시간표"
+  en-US: "Shuttle bus timetable"
+  ja-JP: "シャトルバス時刻表"
+  zh-Hans: "班车时刻表"
+  mn-MN: "Шаттл автобусны цагийн хуваарь"
+  uz-Latn: "Avtobus qatnov jadvali"
+  my-MM: "ရှပ်တယ်ဘတ်စ်ကားအချိန်ဇယား"
+  desc: "timetable / shuttle_section / title"
+  platforms: [web, ios, android]
+
+bus__timetable__timetable_table_view_footer__title:
+  ko-KR: "정보가 정확하지 않나요?"
+  en-US: "Isn't the information accurate?"
+  ja-JP: "情報が正確ではありませんか？"
+  zh-Hans: "信息不准确吗？"
+  mn-MN: "Мэдээлэл нь үнэн зөв биш гэж үү?"
+  uz-Latn: "Ma'lumot aniq emasmi?"
+  my-MM: "အချက်အလက်က မှန်ကန်တယ် မဟုတ်လား။"
+  desc: "timetable / timetable_table_view_footer / title"
+  platforms: [ios]
+
+bus__timetable__toolbar__title:
+  ko-KR: "버스 시간표"
+  en-US: "Bus timetable"
+  ja-JP: "バス時刻表"
+  zh-Hans: "公交时刻表"
+  mn-MN: "Автобусны цагийн хуваарь"
+  uz-Latn: "Avtobus jadvali"
+  my-MM: "ဘတ်စ်ကားအချိန်ဇယား"
+  desc: "timetable / toolbar / title"
+  platforms: [web, android]
+
+bus__timetable__type_of_timetable_label__label:
+  ko-KR: "{busType} 시간표"
+  en-US: "{busType} Timetable"
+  ja-JP: "{busType}時刻表"
+  zh-Hans: "{busType} 时刻表"
+  mn-MN: "{busType} цагийн хуваарь"
+  uz-Latn: "{busType} Jadval"
+  my-MM: "{busType} အချိန်ဇယား"
+  params: { busType: string }
+  desc: "timetable / type_of_timetable_label / label"
+  platforms: [ios]
+
+bus__timetable__updated_at__caption:
+  ko-KR: "업데이트 날짜 : {date}"
+  en-US: "Update Date : {date}"
+  ja-JP: "更新日: {date}"
+  zh-Hans: "更新日期：{date}"
+  mn-MN: "Шинэчлэгдсэн огноо: {date}"
+  uz-Latn: "Yangilanish sanasi: {date}"
+  my-MM: "အပ်ဒိတ်ရက်စွဲ : {date}"
+  params: { date: string }
+  desc: "timetable / updated_at / caption"
+  platforms: [ios, android]
+
+bus__common__am__label:
+  ko-KR: "오전"
+  en-US: "AM"
+  ja-JP: "午前"
+  zh-Hans: "上午"
+  mn-MN: "Өглөө"
+  uz-Latn: "Ertalab"
+  my-MM: "မနက်ခင်း"
+  desc: "common / am / label"
+  platforms: [web, ios, android]
+
+bus__common__before_hour_minute__format:
+  ko-KR: "{hours}시간 {minutes}분 전"
+  en-US: "{hours} hr {minutes} min before"
+  ja-JP: "{hours}時間{minutes}分前"
+  zh-Hans: "{hours}小时{minutes}分钟前"
+  mn-MN: "{hours} цаг {minutes} минутын өмнө"
+  uz-Latn: "{hours} soat {minutes} daqiqa oldin"
+  my-MM: "{hours} နာရီ {minutes} မိနစ် အလို"
+  params: { hours: int, minutes: int }
+  desc: "common / before_hour_minute / format"
+  platforms: [ios, android]
+
+bus__common__before_minute__format:
+  ko-KR: "{minutes}분 전"
+  en-US: "{minutes} minutes ago"
+  ja-JP: "{minutes}分前"
+  zh-Hans: "{minutes} 分钟前"
+  mn-MN: "{minutes} минутын өмнө"
+  uz-Latn: "{minutes} daqiqa oldin"
+  my-MM: "{minutes} မိနစ် အကြာက"
+  params: { minutes: int }
+  desc: "common / before_minute / format"
+  platforms: [web, ios, android]
+
+bus__common__unibus_shortcut__title:
+  ko-KR: "유니버스\n 바로가기"
+  en-US: "Universe\n\nGo to"
+  ja-JP: "ユニバース\nへ移動"
+  zh-Hans: "Universe\n\n前往"
+  mn-MN: "Universe\n\nОчих"
+  uz-Latn: "Universe\n\nO'tish"
+  my-MM: "Universe\n\nသွားပါ"
+  desc: "common / unibus_shortcut / title"
+  platforms: [web]
+
+bus__common__bus__label:
+  ko-KR: "버스"
+  en-US: "Bus"
+  ja-JP: "バス"
+  zh-Hans: "公共汽车"
+  mn-MN: "Автобус"
+  uz-Latn: "Avtobus"
+  my-MM: "ဘတ်စ်ကား"
+  desc: "common / bus / label"
+  platforms: [web, android]
+
+bus__common__boarding_place__label:
+  ko-KR: "승차장소"
+  en-US: "Boarding location"
+  ja-JP: "乗り場"
+  zh-Hans: "上车地点"
+  mn-MN: "Суух байршил"
+  uz-Latn: "Minish joyi"
+  my-MM: "စီးနင်းရန်နေရာ"
+  desc: "common / boarding_place / label"
+  platforms: [web]
+
+bus__common__time__label:
+  ko-KR: "시간"
+  en-US: "Hour"
+  ja-JP: "時間"
+  zh-Hans: "小时"
+  mn-MN: "Цаг"
+  uz-Latn: "Soat"
+  my-MM: "နာရီ"
+  desc: "common / time / label"
+  platforms: [web]
+
+bus__common__am_time__label:
+  ko-KR: "오전"
+  en-US: "AM"
+  ja-JP: "午前"
+  zh-Hans: "上午"
+  mn-MN: "Өглөө"
+  uz-Latn: "Ertalab"
+  my-MM: "မနက်ခင်း"
+  desc: "common / am_time / label"
+  platforms: [web]
+
+bus__common__pm_time__label:
+  ko-KR: "오후"
+  en-US: "PM"
+  ja-JP: "午後"
+  zh-Hans: "下午"
+  mn-MN: "Үдээс хойш"
+  uz-Latn: "Tushdan keyin"
+  my-MM: "နေ့လည်ခင်း"
+  desc: "common / pm_time / label"
+  platforms: [web]
+
+bus__common__yawoori__label:
+  ko-KR: "야우리"
+  en-US: "Yauri"
+  ja-JP: "ヤウリ"
+  zh-Hans: "亚乌里"
+  mn-MN: "Яури"
+  uz-Latn: "Yauri"
+  my-MM: "ယောရီ"
+  desc: "common / yawoori / label"
+  platforms: [web]
+
+bus__common__cheonan_station__label:
+  ko-KR: "천안역"
+  en-US: "Cheonan Station"
+  ja-JP: "天安駅"
+  zh-Hans: "天安站"
+  mn-MN: "Чонан өртөө"
+  uz-Latn: "Cheonan stansiyasi"
+  my-MM: "ချွန်နန်ဘူတာရုံ"
+  desc: "common / cheonan_station / label"
+  platforms: [web]
+
+bus__common__cheonan__label:
+  ko-KR: "천안"
+  en-US: "Cheonan"
+  ja-JP: "天安"
+  zh-Hans: "天安"
+  mn-MN: "Чонан"
+  uz-Latn: "Cheonan"
+  my-MM: "ချွန်နန်"
+  desc: "common / cheonan / label"
+  platforms: [web]
+
+bus__common__cheongju__label:
+  ko-KR: "청주"
+  en-US: "Cheongju"
+  ja-JP: "清州"
+  zh-Hans: "清州"
+  mn-MN: "Чонжү"
+  uz-Latn: "Cheongju"
+  my-MM: "ချောင်ဂျူ"
+  desc: "common / cheongju / label"
+  platforms: [web]
+
+bus__common__seoul__label:
+  ko-KR: "서울"
+  en-US: "Seoul"
+  ja-JP: "ソウル"
+  zh-Hans: "首尔"
+  mn-MN: "Сөүл"
+  uz-Latn: "Seul"
+  my-MM: "ဆိုးလ်"
+  desc: "common / seoul / label"
+  platforms: [web]
+
+bus__common__daejeon__label:
+  ko-KR: "대전"
+  en-US: "Daejeon"
+  ja-JP: "大田"
+  zh-Hans: "大田"
+  mn-MN: "Тэжон"
+  uz-Latn: "Tejon"
+  my-MM: "ဒယ်ဂျွန်"
+  desc: "common / daejeon / label"
+  platforms: [web]
+
+bus__common__sejong__label:
+  ko-KR: "세종"
+  en-US: "Sejong"
+  ja-JP: "世宗"
+  zh-Hans: "世宗"
+  mn-MN: "Сэжон"
+  uz-Latn: "Sejong"
+  my-MM: "ဆီဂျုံး"
+  desc: "common / sejong / label"
+  platforms: [web]
+
+bus__common__view_timetable__label:
+  ko-KR: "시간표 보러가기"
+  en-US: "View Timetable"
+  ja-JP: "時刻表を見に行く"
+  zh-Hans: "查看时刻表"
+  mn-MN: "Цагийн хуваарийг харах"
+  uz-Latn: "Jadvalni ko'rish"
+  my-MM: "အချိန်ဇယားကြည့်ရန်"
+  desc: "common / view_timetable / label"
+  platforms: [web]
+
+bus__common__byeongcheon_3ri__label:
+  ko-KR: "병천3리"
+  en-US: "Byeongcheon 3-ri"
+  ja-JP: "ビョンチョン3里"
+  zh-Hans: "炳川3里"
+  mn-MN: "Бёнчон 3-ри"
+  uz-Latn: "Byeongcheon 3-ri"
+  my-MM: "ဗျောင်ချွန် ၃-ရီ"
+  desc: "common / byeongcheon_3ri / label"
+  platforms: [web]
+
+bus__common__hwangsadong__label:
+  ko-KR: "황사동"
+  en-US: "Hwangsa-dong"
+  ja-JP: "黄砂洞"
+  zh-Hans: "黄寺洞"
+  mn-MN: "Хванса-донг"
+  uz-Latn: "Xvansa-dong"
+  my-MM: "ဟွမ်ဆာဒေါင်"
+  desc: "common / hwangsadong / label"
+  platforms: [web]
+
+bus__common__yu_gwan_sun_historic_site__label:
+  ko-KR: "유관순열사사적지"
+  en-US: "Martyr Yu Gwan-sun Historic Site"
+  ja-JP: "柳寛順烈士史跡地"
+  zh-Hans: "柳宽顺烈士遗址"
+  mn-MN: "Мартир Ю Гван Сун түүхэн газар"
+  uz-Latn: "Shahid Yu Gvan-sun tarixiy joy"
+  my-MM: "အာဇာနည် ယူကွမ်ဆွန် သမိုင်းဝင်နေရာ"
+  desc: "common / yu_gwan_sun_historic_site / label"
+  platforms: [web]
+
+bus__common__general_terminal__label:
+  ko-KR: "종합터미널"
+  en-US: "General Terminal"
+  ja-JP: "総合ターミナル"
+  zh-Hans: "综合客运站"
+  mn-MN: "Ерөнхий терминал"
+  uz-Latn: "Umumiy terminal"
+  my-MM: "အထွေထွေ ဂိတ်"
+  desc: "common / general_terminal / label"
+  platforms: [web]
+
+bus__common__bus_notice__content_description:
+  ko-KR: "공지 닫기"
+  en-US: "Close Notice"
+  ja-JP: "お知らせを閉じる"
+  zh-Hans: "关闭通知"
+  mn-MN: "Хаалтын мэдэгдэл"
+  uz-Latn: "Yopilish haqida bildirishnoma"
+  my-MM: "ပိတ်ရန် အသိပေးချက်"
+  desc: "common / bus_notice / content_description"
+  platforms: [web]
+
+bus__common__bus_type_chip_all__label:
+  ko-KR: "전체 차종"
+  en-US: "All vehicle types"
+  ja-JP: "全車種"
+  zh-Hans: "所有车型"
+  mn-MN: "Бүх төрлийн тээврийн хэрэгсэл"
+  uz-Latn: "Barcha transport turlari"
+  my-MM: "ယာဉ်အမျိုးအစားအားလုံး"
+  desc: "common / bus_type_chip_all / label"
+  platforms: [web, ios, android]
+
+bus__common__bus_type_chip_city__label:
+  ko-KR: "시내"
+  en-US: "City"
+  ja-JP: "市内"
+  zh-Hans: "市内"
+  mn-MN: "Хот доторх"
+  uz-Latn: "Shahar ichi"
+  my-MM: "မြို့တွင်း"
+  desc: "common / bus_type_chip_city / label"
+  platforms: [web, ios, android]
+
+bus__common__bus_type_chip_express__label:
+  ko-KR: "대성"
+  en-US: "Daeseong"
+  ja-JP: "大成"
+  zh-Hans: "大成"
+  mn-MN: "Дэсон"
+  uz-Latn: "Daeseong"
+  my-MM: "ဒယ်ဆောင်"
+  desc: "common / bus_type_chip_express / label"
+  platforms: [web, ios, android]
+
+bus__common__bus_type_chip_shuttle__label:
+  ko-KR: "셔틀"
+  en-US: "Shuttle"
+  ja-JP: "シャトル"
+  zh-Hans: "班车"
+  mn-MN: "Шаттл"
+  uz-Latn: "Shatl"
+  my-MM: "ရှပ်တယ်"
+  desc: "common / bus_type_chip_shuttle / label"
+  platforms: [web, ios, android]
+
+bus__common__date__format:
+  ko-KR: "{month}월 {day}일({dayOfWeek})"
+  en-US: "{month}/{day} ({dayOfWeek})"
+  ja-JP: "{month}月{day}日 ({dayOfWeek})"
+  zh-Hans: "{month}月{day}日 ({dayOfWeek})"
+  mn-MN: "{month} сарын {day} ({dayOfWeek})"
+  uz-Latn: "{day}.{month} ({dayOfWeek})"
+  my-MM: "{month} လ {day} ရက် ({dayOfWeek})"
+  params: { month: int, day: int, dayOfWeek: string }
+  desc: "common / date / format"
+  platforms: [web, android]
+
+bus__common__date_today__label:
+  ko-KR: "오늘"
+  en-US: "Today"
+  ja-JP: "今日"
+  zh-Hans: "今天"
+  mn-MN: "Өнөөдөр"
+  uz-Latn: "Bugun"
+  my-MM: "ဒီနေ့"
+  desc: "common / date_today / label"
+  platforms: [web, android]
+
+bus__common__date_tomorrow__label:
+  ko-KR: "내일"
+  en-US: "Tomorrow"
+  ja-JP: "明日"
+  zh-Hans: "明天"
+  mn-MN: "Маргааш"
+  uz-Latn: "Ertaga"
+  my-MM: "မနက်ဖြန်"
+  desc: "common / date_tomorrow / label"
+  platforms: [web, android]
+
+bus__common__empty__title:
+  ko-KR: "결과 없음"
+  en-US: "No results"
+  ja-JP: "結果なし"
+  zh-Hans: "没有结果"
+  mn-MN: "Үр дүн алга"
+  uz-Latn: "Natija yo'q"
+  my-MM: "ရလဒ်မရှိပါ"
+  desc: "common / empty / title"
+  platforms: [android]
+
+bus__common__empty__description:
+  ko-KR: "검색 결과가 없어요"
+  en-US: "There are no search results."
+  ja-JP: "検索結果がありません"
+  zh-Hans: "没有搜索结果。"
+  mn-MN: "Хайлтын үр дүн алга байна."
+  uz-Latn: "Qidiruv natijalari yo'q."
+  my-MM: "ရှာဖွေမှုရလဒ်များ မရှိပါ။"
+  desc: "common / empty / description"
+  platforms: [android]
+
+bus__common__failure__title:
+  ko-KR: "오류"
+  en-US: "Error"
+  ja-JP: "エラー"
+  zh-Hans: "错误"
+  mn-MN: "Алдаа"
+  uz-Latn: "Xato"
+  my-MM: "အမှား"
+  desc: "common / failure / title"
+  platforms: [android]
+
+bus__common__failure__description:
+  ko-KR: "화면을 불러오지 못했어요"
+  en-US: "Failed to load the screen"
+  ja-JP: "画面を読み込めませんでした。"
+  zh-Hans: "屏幕加载失败"
+  mn-MN: "Дэлгэцийг ачаалж чадсангүй"
+  uz-Latn: "Ekranni yuklashda xatolik yuz berdi"
+  my-MM: "မျက်နှာပြင်ကို တင်၍မရပါ"
+  desc: "common / failure / description"
+  platforms: [android]
+
+bus__common__failure__button:
+  ko-KR: "다시 시도하기"
+  en-US: "Try again"
+  ja-JP: "もう一度やり直す"
+  zh-Hans: "再试一次"
+  mn-MN: "Дахин оролдоно уу"
+  uz-Latn: "Qayta urinib ko'ring"
+  my-MM: "ထပ်ကြိုးစားပါ"
+  desc: "common / failure / button"
+  platforms: [android]
+
+bus__common__period__format:
+  ko-KR: "{year}년 {month}월 {day}일"
+  en-US: "{month}/{day}/{year}"
+  ja-JP: "{year}年{month}月{day}日"
+  zh-Hans: "{year}年{month}月{day}日"
+  mn-MN: "{year} оны {month} сарын {day}"
+  uz-Latn: "{day}.{month}.{year}"
+  my-MM: "{year} ခုနှစ် {month} လ {day} ရက်"
+  params: { year: int, month: int, day: int }
+  desc: "common / period / format"
+  platforms: [android]
+
+bus__common__koreatech__label:
+  ko-KR: "한기대"
+  en-US: "Korea University of Technology and Education"
+  ja-JP: "韓国技術教育大学"
+  zh-Hans: "韩国技术教育大学"
+  mn-MN: "Солонгосын Техник, Боловсролын Их Сургууль"
+  uz-Latn: "Koreya Texnika va Ta'lim Universiteti"
+  my-MM: "ကိုရီးယား နည်းပညာနှင့် ပညာရေး တက္ကသိုလ်"
+  desc: "common / koreatech / label"
+  platforms: [web, ios]
+
+bus__common__cheonan_terminal__label:
+  ko-KR: "천안터미널"
+  en-US: "Cheonan Terminal"
+  ja-JP: "天安ターミナル"
+  zh-Hans: "天安客运站"
+  mn-MN: "Чонан терминал"
+  uz-Latn: "Cheonan terminali"
+  my-MM: "ချွန်နန် ဂိတ်"
+  desc: "common / cheonan_terminal / label"
+  platforms: [ios]
+
+bus__common__place_cheonan_station__label:
+  ko-KR: "천안역"
+  en-US: "Cheonan Station"
+  ja-JP: "天安駅"
+  zh-Hans: "天安站"
+  mn-MN: "Чонан өртөө"
+  uz-Latn: "Cheonan stansiyasi"
+  my-MM: "ချွန်နန်ဘူတာရုံ"
+  desc: "common / place_cheonan_station / label"
+  platforms: [web, ios, android]
+
+bus__common__place_cheonan_terminal__label:
+  ko-KR: "천안터미널"
+  en-US: "Cheonan Terminal"
+  ja-JP: "天安ターミナル"
+  zh-Hans: "天安客运站"
+  mn-MN: "Чонан терминал"
+  uz-Latn: "Cheonan terminali"
+  my-MM: "ချွန်နန် ဂိတ်"
+  desc: "common / place_cheonan_terminal / label"
+  platforms: [web, ios, android]
+
+bus__common__place_koreatech__label:
+  ko-KR: "코리아텍"
+  en-US: "KOREATECH"
+  ja-JP: "コリアテック"
+  zh-Hans: "KOREATECH"
+  mn-MN: "KOREATECH"
+  uz-Latn: "KOREATECH"
+  my-MM: "KOREATECH"
+  desc: "common / place_koreatech / label"
+  platforms: [web, ios, android]
+
+bus__common__pm__label:
+  ko-KR: "오후"
+  en-US: "PM"
+  ja-JP: "午後"
+  zh-Hans: "下午"
+  mn-MN: "Үдээс хойш"
+  uz-Latn: "Tushdan keyin"
+  my-MM: "နေ့လည်ခင်း"
+  desc: "common / pm / label"
+  platforms: [web, ios, android]
+
+bus__common__shuttle_bus__label:
+  ko-KR: "셔틀버스"
+  en-US: "Shuttle bus"
+  ja-JP: "シャトルバス"
+  zh-Hans: "班车"
+  mn-MN: "Шаттл автобус"
+  uz-Latn: "Shatl avtobus"
+  my-MM: "ရှပ်တယ်ဘတ်စ်ကား"
+  desc: "common / shuttle_bus / label"
+  platforms: [ios]
+
+bus__common__daesung_express__label:
+  ko-KR: "대성고속"
+  en-US: "Daeseong Express"
+  ja-JP: "大成高速"
+  zh-Hans: "大成快车"
+  mn-MN: "Дэсон Экспресс"
+  uz-Latn: "Daeseong Express"
+  my-MM: "ဒယ်ဆောင် အက်စ်ပရက်စ်"
+  desc: "common / daesung_express / label"
+  platforms: [ios]
+
+bus__common__city_bus__label:
+  ko-KR: "시내버스"
+  en-US: "City bus"
+  ja-JP: "市内バス"
+  zh-Hans: "城市公交车"
+  mn-MN: "Хотын автобус"
+  uz-Latn: "Shahar avtobusi"
+  my-MM: "မြို့တွင်းဘတ်စ်ကား"
+  desc: "common / city_bus / label"
+  platforms: [ios]
+
+bus__common__school_commute_bus__label:
+  ko-KR: "통학버스"
+  en-US: "School bus"
+  ja-JP: "通学バス"
+  zh-Hans: "校车"
+  mn-MN: "Сургуулийн автобус"
+  uz-Latn: "Maktab avtobusi"
+  my-MM: "ကျောင်းကား"
+  desc: "common / school_commute_bus / label"
+  platforms: [ios]
+
+bus__common__shuttle__label:
+  ko-KR: "셔틀"
+  en-US: "Shuttle"
+  ja-JP: "シャトル"
+  zh-Hans: "班车"
+  mn-MN: "Шаттл"
+  uz-Latn: "Shatl"
+  my-MM: "ရှပ်တယ်"
+  desc: "common / shuttle / label"
+  platforms: [web, ios]
+
+bus__common__daesung__label:
+  ko-KR: "대성"
+  en-US: "Daeseong"
+  ja-JP: "大成"
+  zh-Hans: "大成"
+  mn-MN: "Дэсон"
+  uz-Latn: "Daeseong"
+  my-MM: "ဒယ်ဆောင်"
+  desc: "common / daesung / label"
+  platforms: [web, ios]
+
+bus__common__city__label:
+  ko-KR: "시내"
+  en-US: "City"
+  ja-JP: "市内"
+  zh-Hans: "市内"
+  mn-MN: "Хот доторх"
+  uz-Latn: "Shahar ichi"
+  my-MM: "မြို့တွင်း"
+  desc: "common / city / label"
+  platforms: [web, ios]
+
+bus__common__wrong_information__label:
+  ko-KR: "정보가 정확하지 않나요?"
+  en-US: "Isn't the information accurate?"
+  ja-JP: "情報が正確ではありませんか？"
+  zh-Hans: "信息不准确吗？"
+  mn-MN: "Мэдээлэл нь үнэн зөв биш гэж үү?"
+  uz-Latn: "Ma'lumot aniq emasmi?"
+  my-MM: "အချက်အလက်က မှန်ကန်တယ် မဟုတ်လား။"
+  desc: "common / wrong_information / label"
+  platforms: [web, ios, android]
