@@ -1,0 +1,2655 @@
+timetable__semester__add_button__content_description:
+  ko-KR: "시간표 추가"
+  en-US: "Add timetable"
+  ja-JP: "時間割の追加"
+  zh-Hans: "添加课程表"
+  mn-MN: "Цагийн хуваарь нэмэх"
+  uz-Latn: "Jadval qo'shish"
+  my-MM: "အချိန်ဇယားထည့်ပါ"
+  desc: "semester / add_button / content_description"
+  platforms: [web, ios]
+
+timetable__semester__delete_frame_modal__title:
+  ko-KR: "{name}을(를) 삭제하시겠어요?"
+  en-US: "Would you like to delete {name}?"
+  ja-JP: "{name}を削除してもよろしいですか？"
+  zh-Hans: "您要删除{name}吗？"
+  mn-MN: "Та {name}-г устгахыг хүсэж байна уу?"
+  uz-Latn: "{name} ni o'chirmoqchimisiz?"
+  my-MM: "{name} ကို ဖျက်ချင်ပါသလား။"
+  params: { name: string }
+  desc: "semester / delete_frame_modal / title"
+  platforms: [ios]
+
+timetable__semester__delete_semester_dialog__title:
+  ko-KR: "시간표가 작성되어 있는 학기가\n 있어요. 해당 학기를 제외할 경우\n 학기 내 시간표도 함께 삭제돼요."
+  en-US: "There is a semester for which a timetable has been created.\n\nIf you exclude that semester,\n\nthe timetable for that semester will also be deleted."
+  ja-JP: "時間割が作成されている学期が\n あります。その学期を除外する場合\n 学期内の時間割も一緒に削除されます。"
+  zh-Hans: "某个学期已制定课程表。\n\n如果您排除该学期，\n\n该学期的课程表也将被删除。"
+  mn-MN: "Хичээлийн хуваарь гаргасан семестр байна.\n\nХэрэв та тухайн семестрийг хасвал,\n\nтухайн семестрийн хуваарь мөн устах болно."
+  uz-Latn: "Bir semestr uchun dars jadvali tuzilgan.\n\nAgar siz o'sha semestrni chiqarib tashlasangiz,\n\no'sha semestr uchun dars jadvali ham o'chiriladi."
+  my-MM: "အချိန်ဇယားတစ်ခု ဖန်တီးထားတဲ့ ဆီမက်စတာတစ်ခု ရှိပါတယ်။\n\nအဲဒီဆီမက်စတာကို ချန်လှပ်ထားမယ်ဆိုရင်\n\nအဲဒီဆီမက်စတာအတွက် အချိန်ဇယားကိုလည်း ဖျက်ပစ်ပါလိမ့်မယ်။"
+  desc: "semester / delete_semester_dialog / title"
+  platforms: [web, ios, android]
+
+timetable__semester__delete_semester_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "semester / delete_semester_dialog / positive"
+  platforms: [web, ios, android]
+
+timetable__semester__timetable_deleted__label:
+  ko-KR: "시간표가 삭제되었어요."
+  en-US: "The timetable has been deleted."
+  ja-JP: "時間割が削除されました。"
+  zh-Hans: "课程表已被删除。"
+  mn-MN: "Цагийн хуваарийг устгасан."
+  uz-Latn: "Jadval o'chirib tashlandi."
+  my-MM: "အချိန်ဇယားကို ဖျက်လိုက်ပါပြီ။"
+  desc: "semester / timetable_deleted / label"
+  platforms: [web]
+
+timetable__semester__delete_item_confirm__label:
+  ko-KR: "{itemName} 삭제하시겠어요?"
+  en-US: "Would you like to delete {itemName}?"
+  ja-JP: "{itemName}削除しますか？"
+  zh-Hans: "您要删除{itemName}吗？"
+  mn-MN: "Та {itemName}-г устгахыг хүсэж байна уу?"
+  uz-Latn: "{itemName} ni o'chirmoqchimisiz?"
+  my-MM: "{itemName} ကို ဖျက်ချင်ပါသလား။"
+  params: { itemName: string }
+  desc: "semester / delete_item_confirm / label"
+  platforms: [web]
+
+timetable__semester__edit_apply__button:
+  ko-KR: "적용하기"
+  en-US: "Apply"
+  ja-JP: "適用する"
+  zh-Hans: "应用"
+  mn-MN: "Хэрэглэх"
+  uz-Latn: "Qo'llash"
+  my-MM: "အသုံးပြုရန်"
+  desc: "semester / edit_apply / button"
+  platforms: [web, ios, android]
+
+timetable__semester__edit_dialog_year__format:
+  ko-KR: "{year}년도"
+  en-US: "{year}"
+  ja-JP: "{year}年度"
+  zh-Hans: "{year}年度"
+  mn-MN: "{year} он"
+  uz-Latn: "{year}-yil"
+  my-MM: "{year} ခုနှစ်"
+  params: { year: int }
+  desc: "semester / edit_dialog_year / format"
+  platforms: [web, android]
+
+timetable__semester__edit_semester_dialog__positive:
+  ko-KR: "적용하기"
+  en-US: "Apply"
+  ja-JP: "適用する"
+  zh-Hans: "应用"
+  mn-MN: "Хэрэглэх"
+  uz-Latn: "Qo'llash"
+  my-MM: "အသုံးပြုရန်"
+  desc: "semester / edit_semester_dialog / positive"
+  platforms: [android]
+
+timetable__semester__edit_semester_dialog__negative:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "semester / edit_semester_dialog / negative"
+  platforms: [web, ios, android]
+
+timetable__semester__edit_semester_dialog_add__title:
+  ko-KR: "학기 추가(중복 가능)"
+  en-US: "Add semester (multiple semesters allowed)"
+  ja-JP: "学期追加（重複可能）"
+  zh-Hans: "添加学期（允许添加多个学期）"
+  mn-MN: "Семестр нэмэх (олон семестр зөвшөөрөгдөнө)"
+  uz-Latn: "Semestr qo'shish (bir nechta semestrga ruxsat beriladi)"
+  my-MM: "ဆီမက်စတာထည့်ပါ (ဆီမက်စတာများစွာ ခွင့်ပြုသည်)"
+  desc: "semester / edit_semester_dialog_add / title"
+  platforms: [web, ios, android]
+
+timetable__semester__edit_semester_dialog_next__button:
+  ko-KR: "다음"
+  en-US: "Next"
+  ja-JP: "次へ"
+  zh-Hans: "下一个"
+  mn-MN: "Дараагийн"
+  uz-Latn: "Keyingisi"
+  my-MM: "နောက်တစ်ခု"
+  desc: "semester / edit_semester_dialog_next / button"
+  platforms: [web, ios, android]
+
+timetable__semester__edit_semester_dialog_previous__button:
+  ko-KR: "이전"
+  en-US: "Previous"
+  ja-JP: "前へ"
+  zh-Hans: "上一步"
+  mn-MN: "Өмнөх"
+  uz-Latn: "Oldingi"
+  my-MM: "ယခင်"
+  desc: "semester / edit_semester_dialog_previous / button"
+  platforms: [web, ios, android]
+
+timetable__semester__edit_semester_dialog_year__title:
+  ko-KR: "연도 선택"
+  en-US: "Select Year"
+  ja-JP: "年の選択"
+  zh-Hans: "选择年份"
+  mn-MN: "Жил сонгоно уу"
+  uz-Latn: "Yilni tanlang"
+  my-MM: "ခုနှစ် ရွေးချယ်ပါ"
+  desc: "semester / edit_semester_dialog_year / title"
+  platforms: [web, ios, android]
+
+timetable__semester__frame_edit__button:
+  ko-KR: "설정"
+  en-US: "Settings"
+  ja-JP: "設定"
+  zh-Hans: "设置"
+  mn-MN: "Тохиргоо"
+  uz-Latn: "Sozlash"
+  my-MM: "ချိန်ညှိခြင်း"
+  desc: "semester / frame_edit / button"
+  platforms: [web, android]
+
+timetable__semester__frame_list__content_description:
+  ko-KR: "학기 편집"
+  en-US: "Semester editing"
+  ja-JP: "学期の編集"
+  zh-Hans: "学期编辑"
+  mn-MN: "Семестр засварлах"
+  uz-Latn: "Semestr tahriri"
+  my-MM: "ဆီမက်စတာ တည်းဖြတ်ခြင်း"
+  desc: "semester / frame_list / content_description"
+  platforms: [web, ios]
+
+timetable__semester__item__title:
+  ko-KR: "{year} {semester}"
+  en-US: "{year} {semester}"
+  ja-JP: "{year} {semester}"
+  zh-Hans: "{year} {semester}"
+  mn-MN: "{year} {semester}"
+  uz-Latn: "{year} {semester}"
+  my-MM: "{year} {semester}"
+  params: { year: int, semester: string }
+  desc: "semester / item / title"
+  platforms: [android]
+
+timetable__semester__list__empty:
+  ko-KR: "등록된 시간표가 없어요.\n 우측 상단 버튼을 눌러 시간표를 추가해보세요."
+  en-US: "There are no registered timetables.\n\nPlease press the button at the top right to add a timetable."
+  ja-JP: "登録された時刻表がありません。\n 右上のボタンを押して時刻表を追加してみましょう。"
+  zh-Hans: "目前没有已注册的时刻表。\n\n请点击右上角的按钮添加时刻表。"
+  mn-MN: "Бүртгэгдсэн цагийн хуваарь байхгүй байна.\n\nЦаг хуваарь нэмэхийн тулд баруун дээд буланд байгаа товчийг дарна уу."
+  uz-Latn: "Ro'yxatdan o'tgan jadvallar yo'q.\n\nJadval qo'shish uchun yuqori o'ng burchakdagi tugmani bosing."
+  my-MM: "မှတ်ပုံတင်ထားသော အချိန်ဇယားများ မရှိပါ။\n\nအချိန်ဇယားထည့်ရန် ညာဘက်အပေါ်ထောင့်ရှိ ခလုတ်ကို နှိပ်ပါ။"
+  desc: "semester / list / empty"
+  platforms: [web, ios, android]
+
+timetable__semester__login_guide__description:
+  ko-KR: "로그인을 통해 학기를 편집하고 계절학기와 예비 시간표를 작성할 수 있어요."
+  en-US: "You can edit your semester and create summer and pre-semester timetables by logging in."
+  ja-JP: "ログインで学期を編集し、季節学期と予備時間割を作成できます。"
+  zh-Hans: "登录后，您可以编辑学期安排，并创建暑期和学期初的课程表。"
+  mn-MN: "Та нэвтэрч ороод семестрээ засаж, зуны болон улирлын өмнөх хичээлийн хуваарийг үүсгэж болно."
+  uz-Latn: "Siz tizimga kirish orqali semestringizni tahrirlashingiz va yozgi va semestrdan oldingi dars jadvallarini yaratishingiz mumkin."
+  my-MM: "လော့ဂ်အင်ဝင်ခြင်းဖြင့် သင်၏ ဆီမက်စတာကို တည်းဖြတ်နိုင်ပြီး နွေရာသီနှင့် ဆီမက်စတာမတိုင်မီ အချိန်ဇယားများကို ဖန်တီးနိုင်ပါသည်။"
+  desc: "semester / login_guide / description"
+  platforms: [web, ios, android]
+
+timetable__semester__add_semester_timetable__content_description:
+  ko-KR: "{semester} 시간표 추가"
+  en-US: "{semester} Add timetable"
+  ja-JP: "{semester} 時間割を追加"
+  zh-Hans: "{semester} 添加课程表"
+  mn-MN: "{semester} Цагийн хуваарь нэмэх"
+  uz-Latn: "{semester} Jadval qo'shish"
+  my-MM: "{semester} အချိန်ဇယားထည့်ပါ"
+  params: { semester: string }
+  desc: "semester / add_semester_timetable / content_description"
+  platforms: [web]
+
+timetable__semester__item_settings__content_description:
+  ko-KR: "{name} 설정"
+  en-US: "{name} Settings"
+  ja-JP: "{name}設定"
+  zh-Hans: "{name} 设置"
+  mn-MN: "{name} Тохиргоо"
+  uz-Latn: "{name} Sozlamalar"
+  my-MM: "{name} ဆက်တင်များ"
+  params: { name: string }
+  desc: "semester / item_settings / content_description"
+  platforms: [web]
+
+timetable__semester__modify_frame_modal__label:
+  ko-KR: "저장"
+  en-US: "Save"
+  ja-JP: "保存"
+  zh-Hans: "保存"
+  mn-MN: "Хадгалах"
+  uz-Latn: "Saqlash"
+  my-MM: "သိမ်းရန်"
+  desc: "semester / modify_frame_modal / label"
+  platforms: [web, ios]
+
+timetable__semester__modify_frame_modal_view_controller__content_description:
+  ko-KR: "시간표 이름"
+  en-US: "Timetable name"
+  ja-JP: "時間割名"
+  zh-Hans: "课程表名称"
+  mn-MN: "Цагийн хуваарийн нэр"
+  uz-Latn: "Jadval nomi"
+  my-MM: "အချိန်ဇယားအမည်"
+  desc: "semester / modify_frame_modal_view_controller / content_description"
+  platforms: [web, ios]
+
+timetable__semester__first_semester__label:
+  ko-KR: "1학기"
+  en-US: "1st semester"
+  ja-JP: "1学期"
+  zh-Hans: "第一学期"
+  mn-MN: "1-р семестр"
+  uz-Latn: "1-semestr"
+  my-MM: "ပထမ ဆီမက်စတာ"
+  desc: "semester / first_semester / label"
+  platforms: [web]
+
+timetable__semester__summer_semester__label:
+  ko-KR: "여름학기"
+  en-US: "Summer semester"
+  ja-JP: "夏学期"
+  zh-Hans: "夏季学期"
+  mn-MN: "Зуны семестр"
+  uz-Latn: "Yozgi semestr"
+  my-MM: "နွေရာသီ ဆီမက်စတာ"
+  desc: "semester / summer_semester / label"
+  platforms: [web]
+
+timetable__semester__second_semester__label:
+  ko-KR: "2학기"
+  en-US: "2nd semester"
+  ja-JP: "2学期"
+  zh-Hans: "第二学期"
+  mn-MN: "2-р семестр"
+  uz-Latn: "2-semestr"
+  my-MM: "ဒုတိယ ဆီမက်စတာ"
+  desc: "semester / second_semester / label"
+  platforms: [web]
+
+timetable__semester__winter_semester__label:
+  ko-KR: "겨울학기"
+  en-US: "Winter semester"
+  ja-JP: "冬学期"
+  zh-Hans: "冬季学期"
+  mn-MN: "Өвлийн семестр"
+  uz-Latn: "Qishki semestr"
+  my-MM: "ဆောင်းရာသီ ဆီမက်စတာ"
+  desc: "semester / winter_semester / label"
+  platforms: [web]
+
+timetable__semester__cancel__button:
+  ko-KR: "취소하기"
+  en-US: "Cancel"
+  ja-JP: "キャンセルする"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "semester / cancel / button"
+  platforms: [web]
+
+timetable__semester__year__content_description:
+  ko-KR: "연도"
+  en-US: "Year"
+  ja-JP: "年"
+  zh-Hans: "年"
+  mn-MN: "Жил"
+  uz-Latn: "Yil"
+  my-MM: "နှစ်"
+  desc: "semester / year / content_description"
+  platforms: [web]
+
+timetable__semester__semester__content_description:
+  ko-KR: "학기"
+  en-US: "Semester"
+  ja-JP: "学期"
+  zh-Hans: "学期"
+  mn-MN: "Семестр"
+  uz-Latn: "Semestr"
+  my-MM: "ဆီမက်စတာ"
+  desc: "semester / semester / content_description"
+  platforms: [web]
+
+timetable__semester__timetable_setting_modal__label:
+  ko-KR: "기본 시간표로 설정하기"
+  en-US: "Set as default timetable"
+  ja-JP: "デフォルトの時間割に設定する"
+  zh-Hans: "设置为默认课程表"
+  mn-MN: "Анхдагч цагийн хуваарь болгон тохируулах"
+  uz-Latn: "Standart jadval sifatida o'rnatish"
+  my-MM: "ပုံသေအချိန်ဇယားအဖြစ် သတ်မှတ်ပါ"
+  desc: "semester / timetable_setting_modal / label"
+  platforms: [web]
+
+timetable__semester__timetable_setting_modal__button:
+  ko-KR: "삭제"
+  en-US: "Delete"
+  ja-JP: "削除"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ပစ်ပါ"
+  desc: "semester / timetable_setting_modal / button"
+  platforms: [web]
+
+timetable__semester__toolbar__title:
+  ko-KR: "시간표 목록"
+  en-US: "Timetable List"
+  ja-JP: "時間割一覧"
+  zh-Hans: "课程表列表"
+  mn-MN: "Цагийн хуваарийн жагсаалт"
+  uz-Latn: "Jadval ro'yxati"
+  my-MM: "အချိန်ဇယားစာရင်း"
+  desc: "semester / toolbar / title"
+  platforms: [web, ios, android]
+
+timetable__semester__edit_frame_dialog__title:
+  ko-KR: "시간표 설정"
+  en-US: "Timetable settings"
+  ja-JP: "時間割の設定"
+  zh-Hans: "课程表设置"
+  mn-MN: "Цагийн хуваарийн тохиргоо"
+  uz-Latn: "Jadval sozlamalari"
+  my-MM: "အချိန်ဇယား ဆက်တင်များ"
+  desc: "semester / edit_frame_dialog / title"
+  platforms: [web, ios, android]
+
+timetable__semester__frame_setting_button__content_description:
+  ko-KR: "시간표 설정"
+  en-US: "Timetable settings"
+  ja-JP: "時間割の設定"
+  zh-Hans: "课程表设置"
+  mn-MN: "Цагийн хуваарийн тохиргоо"
+  uz-Latn: "Jadval sozlamalari"
+  my-MM: "အချိန်ဇယား ဆက်တင်များ"
+  desc: "semester / frame_setting_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__add_class__label:
+  ko-KR: "{credits}학점"
+  en-US: "{credits} credits"
+  ja-JP: "{credits}単位"
+  zh-Hans: "{credits}学分"
+  mn-MN: "{credits} кредит"
+  uz-Latn: "{credits} kredit"
+  my-MM: "{credits} ခရက်ဒစ်"
+  params: { credits: string }
+  desc: "timetable / add_class / label"
+  platforms: [ios]
+
+timetable__timetable__add_direct__button:
+  ko-KR: "수정하기"
+  en-US: "Edit"
+  ja-JP: "編集する"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "timetable / add_direct / button"
+  platforms: [ios]
+
+timetable__timetable__year_suffix__label:
+  ko-KR: "년도"
+  en-US: "Year"
+  ja-JP: "年度"
+  zh-Hans: "年"
+  mn-MN: "Жил"
+  uz-Latn: "Yil"
+  my-MM: "နှစ်"
+  desc: "timetable / year_suffix / label"
+  platforms: [web]
+
+timetable__timetable__add__label:
+  ko-KR: "추가하기"
+  en-US: "Add"
+  ja-JP: "追加する"
+  zh-Hans: "添加"
+  mn-MN: "Нэмэх"
+  uz-Latn: "Qo'shish"
+  my-MM: "ထည့်ပါ"
+  desc: "timetable / add / label"
+  platforms: [web]
+
+timetable__timetable__semester_already_exists__toast:
+  ko-KR: "이미 있는 학기입니다."
+  en-US: "This semester already exists."
+  ja-JP: "すでにある学期です。"
+  zh-Hans: "该学期已存在。"
+  mn-MN: "Энэ бол одоо байгаа семестр юм."
+  uz-Latn: "Bu mavjud semestr."
+  my-MM: "၎င်းသည် ရှိပြီးသား ဆီမက်စတာတစ်ခုဖြစ်သည်။"
+  desc: "timetable / semester_already_exists / toast"
+  platforms: [web]
+
+timetable__timetable__bottom_sheet_footer_complete__button:
+  ko-KR: "완료"
+  en-US: "Done"
+  ja-JP: "完了"
+  zh-Hans: "完成"
+  mn-MN: "Дуусгах"
+  uz-Latn: "Tayyor"
+  my-MM: "ပြီးပါပြီ"
+  desc: "timetable / bottom_sheet_footer_complete / button"
+  platforms: [ios, android]
+
+timetable__timetable__bottom_sheet_footer_custom__button:
+  ko-KR: "직접 추가"
+  en-US: "Directly add"
+  ja-JP: "直接追加"
+  zh-Hans: "直接添加"
+  mn-MN: "Шууд нэмэх"
+  uz-Latn: "To'g'ridan-to'g'ri qo'shish"
+  my-MM: "တိုက်ရိုက်ထည့်ပါ"
+  desc: "timetable / bottom_sheet_footer_custom / button"
+  platforms: [web, ios, android]
+
+timetable__timetable__bottom_sheet_footer_return__button:
+  ko-KR: "돌아가기"
+  en-US: "Go back"
+  ja-JP: "戻る"
+  zh-Hans: "返回"
+  mn-MN: "Буцах"
+  uz-Latn: "Ortga qaytish"
+  my-MM: "ပြန်သွားသည်"
+  desc: "timetable / bottom_sheet_footer_return / button"
+  platforms: [ios, android]
+
+timetable__timetable__bottom_sheet_header__title:
+  ko-KR: "수업추가"
+  en-US: "Add class"
+  ja-JP: "授業を追加"
+  zh-Hans: "添加课程"
+  mn-MN: "Анги нэмэх"
+  uz-Latn: "Sinf qo'shish"
+  my-MM: "အတန်းထည့်ပါ"
+  desc: "timetable / bottom_sheet_header / title"
+  platforms: [ios, android]
+
+timetable__timetable__class_component__label:
+  ko-KR: "{fieldTitle}을(를) 입력하세요."
+  en-US: "Please enter {fieldTitle}."
+  ja-JP: "{fieldTitle}を入力してください。"
+  zh-Hans: "请输入{fieldTitle}。"
+  mn-MN: "{fieldTitle} оруулна уу."
+  uz-Latn: "Iltimos, {fieldTitle} kiriting."
+  my-MM: "ကျေးဇူးပြု၍ {fieldTitle} ကို ရိုက်ထည့်ပါ။"
+  params: { fieldTitle: string }
+  desc: "timetable / class_component / label"
+  platforms: [ios]
+
+timetable__timetable__close_button__content_description:
+  ko-KR: "닫기"
+  en-US: "Close"
+  ja-JP: "閉じる"
+  zh-Hans: "关闭"
+  mn-MN: "Хаах"
+  uz-Latn: "Yopish"
+  my-MM: "ပိတ်ရန်"
+  desc: "timetable / close_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__curriculum__label:
+  ko-KR: "커리큘럼"
+  en-US: "Curriculum"
+  ja-JP: "カリキュラム"
+  zh-Hans: "课程设置"
+  mn-MN: "Сургалтын хөтөлбөр"
+  uz-Latn: "O'quv dasturi"
+  my-MM: "သင်ရိုးညွှန်းတမ်း"
+  desc: "timetable / curriculum / label"
+  platforms: [web]
+
+timetable__timetable__university_catalog__label:
+  ko-KR: "대학 요람"
+  en-US: "University Bulletin"
+  ja-JP: "大学要覧"
+  zh-Hans: "大学要览"
+  mn-MN: "Их сургуулийн лавлах"
+  uz-Latn: "Universitet ma'lumotnomasi"
+  my-MM: "တက္ကသိုလ်လမ်းညွှန်"
+  desc: "timetable / university_catalog / label"
+  platforms: [web]
+
+timetable__timetable__university_catalog__button:
+  ko-KR: "대학요람"
+  en-US: "University Bulletin"
+  ja-JP: "大学要覧"
+  zh-Hans: "大学要览"
+  mn-MN: "Их сургуулийн лавлах"
+  uz-Latn: "Universitet ma'lumotnomasi"
+  my-MM: "တက္ကသိုလ်လမ်းညွှန်"
+  desc: "timetable / university_catalog / button"
+  platforms: [web]
+
+timetable__timetable__regular_course_not_editable__description:
+  ko-KR: "정규 강의의 교수명과 시간은 수정이 불가능해요."
+  en-US: "The professor's name and time for regular lectures cannot be edited."
+  ja-JP: "正規講義の教授名と時間は編集できません。"
+  zh-Hans: "教授的姓名和常规授课时间不能编辑。"
+  mn-MN: "Профессорын нэр болон тогтмол лекцийн цагийг засварлах боломжгүй."
+  uz-Latn: "Professorning ismi va muntazam ma'ruzalar vaqtini tahrirlash mumkin emas."
+  my-MM: "ပါမောက္ခ၏အမည်နှင့် ပုံမှန်ဟောပြောပွဲများအတွက် အချိန်ကို တည်းဖြတ်၍မရပါ။"
+  desc: "timetable / regular_course_not_editable / description"
+  platforms: [web]
+
+timetable__timetable__time_24__label:
+  ko-KR: "24시"
+  en-US: "24 hours"
+  ja-JP: "24時"
+  zh-Hans: "24小时"
+  mn-MN: "24 цаг"
+  uz-Latn: "24 soat"
+  my-MM: "၂၄ နာရီ"
+  desc: "timetable / time_24 / label"
+  platforms: [web]
+
+timetable__timetable__time_09__label:
+  ko-KR: "09시"
+  en-US: "09 o'clock"
+  ja-JP: "09時"
+  zh-Hans: "9点"
+  mn-MN: "09 цаг"
+  uz-Latn: "Soat 09"
+  my-MM: "၀၉ နာရီ"
+  desc: "timetable / time_09 / label"
+  platforms: [web]
+
+timetable__timetable__minute_00__label:
+  ko-KR: "00분"
+  en-US: "00 minutes"
+  ja-JP: "00分"
+  zh-Hans: "00分钟"
+  mn-MN: "00 минут"
+  uz-Latn: "00 daqiqa"
+  my-MM: "၀၀ မိနစ်"
+  desc: "timetable / minute_00 / label"
+  platforms: [web]
+
+timetable__timetable__time_10__label:
+  ko-KR: "10시"
+  en-US: "10 o'clock"
+  ja-JP: "10時"
+  zh-Hans: "10点"
+  mn-MN: "10 цаг"
+  uz-Latn: "Soat 10 da"
+  my-MM: "၁၀ နာရီ"
+  desc: "timetable / time_10 / label"
+  platforms: [web]
+
+timetable__timetable__minute_30__label:
+  ko-KR: "30분"
+  en-US: "30 minutes"
+  ja-JP: "30分"
+  zh-Hans: "30分钟"
+  mn-MN: "30 минут"
+  uz-Latn: "30 daqiqa"
+  my-MM: "မိနစ် ၃၀"
+  desc: "timetable / minute_30 / label"
+  platforms: [web]
+
+timetable__timetable__hour__label:
+  ko-KR: "{hour}시"
+  en-US: "{hour}:00"
+  ja-JP: "{hour}時"
+  zh-Hans: "{hour}时"
+  mn-MN: "{hour} цаг"
+  uz-Latn: "soat {hour}"
+  my-MM: "{hour} နာရီ"
+  params: { hour: int }
+  desc: "timetable / hour / label"
+  platforms: [web]
+
+timetable__timetable__enter_time__label:
+  ko-KR: "시간을 입력해주세요."
+  en-US: "Please enter the time."
+  ja-JP: "時間を入力してください。"
+  zh-Hans: "请输入时间。"
+  mn-MN: "Цагийг оруулна уу."
+  uz-Latn: "Iltimos, vaqtni kiriting."
+  my-MM: "အချိန်ထည့်ပါ။"
+  desc: "timetable / enter_time / label"
+  platforms: [web]
+
+timetable__timetable__login_required__label:
+  ko-KR: "로그인이 필요한 서비스입니다."
+  en-US: "This service requires a login."
+  ja-JP: "ログインが必要なサービスです。"
+  zh-Hans: "此服务需要登录。"
+  mn-MN: "Энэ үйлчилгээ нь нэвтрэх шаардлагатай."
+  uz-Latn: "Ushbu xizmat tizimga kirishni talab qiladi."
+  my-MM: "ဤဝန်ဆောင်မှုသည် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "timetable / login_required / label"
+  platforms: [web]
+
+timetable__timetable__class_name__label:
+  ko-KR: "수업명"
+  en-US: "Class name"
+  ja-JP: "クラス名"
+  zh-Hans: "课程名称"
+  mn-MN: "Сургалтын нэр"
+  uz-Latn: "Kurs nomi"
+  my-MM: "သင်တန်းအမည်"
+  desc: "timetable / class_name / label"
+  platforms: [web]
+
+timetable__timetable__enter_course_name__label:
+  ko-KR: "수업명을 입력해주세요"
+  en-US: "Please enter the class name."
+  ja-JP: "クラス名を入力してください"
+  zh-Hans: "请输入课程名称"
+  mn-MN: "Ангийн нэрийг оруулна уу."
+  uz-Latn: "Iltimos, sinf nomini kiriting."
+  my-MM: "အတန်းအမည်ကို ရိုက်ထည့်ပါ။"
+  desc: "timetable / enter_course_name / label"
+  platforms: [web]
+
+timetable__timetable__save_schedule__label:
+  ko-KR: "일정 저장"
+  en-US: "Save schedule"
+  ja-JP: "スケジュールを保存"
+  zh-Hans: "保存日程"
+  mn-MN: "Хуваарийг хадгалах"
+  uz-Latn: "Jadvalni saqlash"
+  my-MM: "အချိန်ဇယားကို သိမ်းဆည်းပါ"
+  desc: "timetable / save_schedule / label"
+  platforms: [web]
+
+timetable__timetable__enter_location__placeholder:
+  ko-KR: "장소를 입력하세요. (쉼표(,) 제외)"
+  en-US: "Please enter the location. (Exclude commas (,))"
+  ja-JP: "場所を入力してください。 （カンマ（、）を除く）"
+  zh-Hans: "请输入地点。（不包括逗号 (,)）"
+  mn-MN: "Байршлыг оруулна уу. (Таслал оруулахгүй (,))"
+  uz-Latn: "Iltimos, joylashuvni kiriting. (Vergullarni olib tashlang (,))"
+  my-MM: "တည်နေရာကို ရိုက်ထည့်ပါ။ (ကော်မာများ (,) ကို ချန်လှပ်ပါ)"
+  desc: "timetable / enter_location / placeholder"
+  platforms: [web]
+
+timetable__timetable__enter_professor_name__placeholder:
+  ko-KR: "교수명을 입력하세요."
+  en-US: "Please enter the professor's name."
+  ja-JP: "教授名を入力してください。"
+  zh-Hans: "请输入教授姓名。"
+  mn-MN: "Профессорын нэрийг оруулна уу."
+  uz-Latn: "Iltimos, professorning ismini kiriting."
+  my-MM: "ပါမောက္ခ၏အမည်ကို ရိုက်ထည့်ပါ။"
+  desc: "timetable / enter_professor_name / placeholder"
+  platforms: [web]
+
+timetable__timetable__lecture_overlap__error:
+  ko-KR: "강의가 중복되어 추가할 수 없습니다."
+  en-US: "The lecture cannot be added because it is duplicated."
+  ja-JP: "講義が重複して追加できません。"
+  zh-Hans: "该课程已重复，无法添加。"
+  mn-MN: "Лекц давхардсан тул нэмж болохгүй."
+  uz-Latn: "Ma'ruza nusxalanganligi sababli uni qo'shib bo'lmaydi."
+  my-MM: "ဟောပြောချက်သည် ထပ်နေသောကြောင့် ထည့်၍မရပါ။"
+  desc: "timetable / lecture_overlap / error"
+  platforms: [web]
+
+timetable__timetable__monday_short__label:
+  ko-KR: "월"
+  en-US: "Mon"
+  ja-JP: "月"
+  zh-Hans: "周一"
+  mn-MN: "Да"
+  uz-Latn: "Du"
+  my-MM: "တနင်္လာ"
+  desc: "timetable / monday_short / label"
+  platforms: [ios]
+
+timetable__timetable__tuesday_short__label:
+  ko-KR: "화"
+  en-US: "Tue"
+  ja-JP: "火"
+  zh-Hans: "周二"
+  mn-MN: "Мя"
+  uz-Latn: "Se"
+  my-MM: "အင်္ဂါ"
+  desc: "timetable / tuesday_short / label"
+  platforms: [ios]
+
+timetable__timetable__wednesday_short__label:
+  ko-KR: "수"
+  en-US: "Wed"
+  ja-JP: "水"
+  zh-Hans: "周三"
+  mn-MN: "Лх"
+  uz-Latn: "Ch"
+  my-MM: "ဗုဒ္ဓဟူး"
+  desc: "timetable / wednesday_short / label"
+  platforms: [ios]
+
+timetable__timetable__thursday_short__label:
+  ko-KR: "목"
+  en-US: "Thu"
+  ja-JP: "木"
+  zh-Hans: "周四"
+  mn-MN: "Пү"
+  uz-Latn: "Pa"
+  my-MM: "ကြာသပတေး"
+  desc: "timetable / thursday_short / label"
+  platforms: [ios]
+
+timetable__timetable__friday_short__label:
+  ko-KR: "금"
+  en-US: "Fri"
+  ja-JP: "金"
+  zh-Hans: "周五"
+  mn-MN: "Ба"
+  uz-Latn: "Ju"
+  my-MM: "သောကြာ"
+  desc: "timetable / friday_short / label"
+  platforms: [ios]
+
+timetable__timetable__regular_course__label:
+  ko-KR: "정규 과목"
+  en-US: "Regular subjects"
+  ja-JP: "正規科目"
+  zh-Hans: "常规科目"
+  mn-MN: "Ердийн хичээлүүд"
+  uz-Latn: "Oddiy fanlar"
+  my-MM: "ပုံမှန်ဘာသာရပ်များ"
+  desc: "timetable / regular_course / label"
+  platforms: [web]
+
+timetable__timetable__complete_edit__label:
+  ko-KR: "수정 완료"
+  en-US: "Done editing"
+  ja-JP: "編集完了"
+  zh-Hans: "编辑完成"
+  mn-MN: "Засвар дууссан"
+  uz-Latn: "Tahrirlash tugallandi"
+  my-MM: "တည်းဖြတ်ပြီးပါပြီ"
+  desc: "timetable / complete_edit / label"
+  platforms: [web]
+
+timetable__timetable__os_swipe__label:
+  ko-KR: "OS스와이프"
+  en-US: "OS Swipe"
+  ja-JP: "OSスワイプ"
+  zh-Hans: "OS Swipe"
+  mn-MN: "Үйлдлийн системийн шудралт"
+  uz-Latn: "OS surish"
+  my-MM: "OS ပွတ်ဆွဲခြင်း"
+  desc: "timetable / os_swipe / label"
+  platforms: [web]
+
+timetable__timetable__main__label:
+  ko-KR: "메인"
+  en-US: "Main"
+  ja-JP: "メイン"
+  zh-Hans: "主页"
+  mn-MN: "Үндсэн"
+  uz-Latn: "Asosiy"
+  my-MM: "အဓိက"
+  desc: "timetable / main / label"
+  platforms: [web]
+
+timetable__timetable__back_button__label:
+  ko-KR: "뒤로가기버튼"
+  en-US: "Back button"
+  ja-JP: "戻るボタン"
+  zh-Hans: "返回按钮"
+  mn-MN: "Буцах товчлуур"
+  uz-Latn: "Orqaga tugmasi"
+  my-MM: "နောက်သို့ ခလုတ်"
+  desc: "timetable / back_button / label"
+  platforms: [web]
+
+timetable__timetable__mock_course_registration__label:
+  ko-KR: "모의 수강신청"
+  en-US: "Mock Course Registration"
+  ja-JP: "模擬受講申請"
+  zh-Hans: "模拟课程注册"
+  mn-MN: "Сургалтын загварын бүртгэл"
+  uz-Latn: "Sinov kursiga ro'yxatdan o'tish"
+  my-MM: "သင်တန်းမှတ်ပုံတင်ခြင်းပုံစံ"
+  desc: "timetable / mock_course_registration / label"
+  platforms: [web]
+
+timetable__timetable__delete_button__content_description:
+  ko-KR: "시간 및 장소 삭제"
+  en-US: "Delete time and place"
+  ja-JP: "時間と場所を削除"
+  zh-Hans: "删除时间和地点"
+  mn-MN: "Цаг хугацаа болон газрыг устгах"
+  uz-Latn: "Vaqt va joyni o'chirish"
+  my-MM: "အချိန်နှင့်နေရာကို ဖျက်ပါ"
+  desc: "timetable / delete_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__delete_frame_dialog__title:
+  ko-KR: "{lectureName}을 삭제하시겠어요?"
+  en-US: "Would you like to delete {lectureName}?"
+  ja-JP: "{lectureName}を削除してもよろしいですか？"
+  zh-Hans: "您要删除{lectureName}吗？"
+  mn-MN: "Та {lectureName}-г устгахыг хүсэж байна уу?"
+  uz-Latn: "{lectureName} ni o'chirmoqchimisiz?"
+  my-MM: "{lectureName} ကို ဖျက်ချင်ပါသလား။"
+  params: { lectureName: string }
+  desc: "timetable / delete_frame_dialog / title"
+  platforms: [android]
+
+timetable__timetable__delete_frame_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "timetable / delete_frame_dialog / positive"
+  platforms: [web, ios, android]
+
+timetable__timetable__delete_lecture__label:
+  ko-KR: "{credits}학점"
+  en-US: "{credits} credits"
+  ja-JP: "{credits}単位"
+  zh-Hans: "{credits}学分"
+  mn-MN: "{credits} кредит"
+  uz-Latn: "{credits} kredit"
+  my-MM: "{credits} ခရက်ဒစ်"
+  params: { credits: string }
+  desc: "timetable / delete_lecture / label"
+  platforms: [ios]
+
+timetable__timetable__delete_lecture_dialog__title:
+  ko-KR: "{lectureName}을 삭제하시겠어요?"
+  en-US: "Would you like to delete {lectureName}?"
+  ja-JP: "{lectureName}を削除してもよろしいですか？"
+  zh-Hans: "您要删除{lectureName}吗？"
+  mn-MN: "Та {lectureName}-г устгахыг хүсэж байна уу?"
+  uz-Latn: "{lectureName} ni o'chirmoqchimisiz?"
+  my-MM: "{lectureName} ကို ဖျက်ချင်ပါသလား။"
+  params: { lectureName: string }
+  desc: "timetable / delete_lecture_dialog / title"
+  platforms: [android]
+
+timetable__timetable__delete_lecture_dialog__description:
+  ko-KR: "삭제한 강의는 수업추가에서 다시 추가할 수 있어요."
+  en-US: "You can add deleted lectures again in Add Class."
+  ja-JP: "削除した講義は授業追加で再度追加できます。"
+  zh-Hans: "您可以在“添加课程”中重新添加已删除的课程。"
+  mn-MN: "Та \"Анги нэмэх\" хэсэгт устгасан лекцүүдийг дахин нэмж болно."
+  uz-Latn: "O'chirilgan ma'ruzalarni yana \"Sinf qo'shish\" bo'limida qo'shishingiz mumkin."
+  my-MM: "ဖျက်လိုက်တဲ့ ဟောပြောချက်တွေကို \"အတန်းထည့်ပါ\" မှာ ပြန်ထည့်နိုင်ပါတယ်။"
+  desc: "timetable / delete_lecture_dialog / description"
+  platforms: [ios, android]
+
+timetable__timetable__delete_lecture_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "timetable / delete_lecture_dialog / positive"
+  platforms: [android]
+
+timetable__timetable__delete_lecture_modal__title:
+  ko-KR: "{name}을(를) 삭제하시겠어요?"
+  en-US: "Would you like to delete {name}?"
+  ja-JP: "{name}を削除してもよろしいですか？"
+  zh-Hans: "您要删除{name}吗？"
+  mn-MN: "Та {name}-г устгахыг хүсэж байна уу?"
+  uz-Latn: "{name} ni o'chirmoqchimisiz?"
+  my-MM: "{name} ကို ဖျက်ချင်ပါသလား။"
+  params: { name: string }
+  desc: "timetable / delete_lecture_modal / title"
+  platforms: [ios]
+
+timetable__timetable__delete_schedule_dialog__title:
+  ko-KR: "{lectureName}을 삭제하시겠어요?"
+  en-US: "Would you like to delete {lectureName}?"
+  ja-JP: "{lectureName}を削除してもよろしいですか？"
+  zh-Hans: "您要删除{lectureName}吗？"
+  mn-MN: "Та {lectureName}-г устгахыг хүсэж байна уу?"
+  uz-Latn: "{lectureName} ni o'chirmoqchimisiz?"
+  my-MM: "{lectureName} ကို ဖျက်ချင်ပါသလား။"
+  params: { lectureName: string }
+  desc: "timetable / delete_schedule_dialog / title"
+  platforms: [android]
+
+timetable__timetable__delete_schedule_dialog__description:
+  ko-KR: "삭제한 개인 일정은 복구할 수 없어요."
+  en-US: "Deleted personal schedules cannot be recovered."
+  ja-JP: "削除した個人スケジュールは回復できません。"
+  zh-Hans: "已删除的个人日程安排无法恢复。"
+  mn-MN: "Устгасан хувийн хуваарийг сэргээх боломжгүй."
+  uz-Latn: "O'chirilgan shaxsiy jadvallarni tiklab bo'lmaydi."
+  my-MM: "ဖျက်လိုက်သော ကိုယ်ရေးကိုယ်တာ အချိန်ဇယားများကို ပြန်လည်ရယူ၍မရပါ။"
+  desc: "timetable / delete_schedule_dialog / description"
+  platforms: [android]
+
+timetable__timetable__delete_schedule_dialog__positive:
+  ko-KR: "삭제하기"
+  en-US: "Delete"
+  ja-JP: "削除する"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ရန်"
+  desc: "timetable / delete_schedule_dialog / positive"
+  platforms: [android]
+
+timetable__timetable__delete_semester_modal__title:
+  ko-KR: "학기를 삭제하시겠습니까?"
+  en-US: "Would you like to delete the semester?"
+  ja-JP: "学期を削除しますか？"
+  zh-Hans: "您要删除该学期吗？"
+  mn-MN: "Та семестрийг устгахыг хүсэж байна уу?"
+  uz-Latn: "Semestrni o'chirib tashlamoqchimisiz?"
+  my-MM: "ဆီမက်စတာကို ဖျက်ချင်ပါသလား။"
+  desc: "timetable / delete_semester_modal / title"
+  platforms: [web]
+
+timetable__timetable__delete_semester_modal__label:
+  ko-KR: "삭제한 학기는 복구가 불가능합니다."
+  en-US: "Deleted semesters cannot be recovered."
+  ja-JP: "削除した学期は回復できません。"
+  zh-Hans: "已删除的学期无法恢复。"
+  mn-MN: "Устгасан семестрүүдийг сэргээх боломжгүй."
+  uz-Latn: "O'chirilgan semestrlarni tiklab bo'lmaydi."
+  my-MM: "ဖျက်လိုက်သော ဆီမက်စတာများကို ပြန်လည်ရယူ၍မရပါ။"
+  desc: "timetable / delete_semester_modal / label"
+  platforms: [web]
+
+timetable__timetable__all__label:
+  ko-KR: "전체"
+  en-US: "All"
+  ja-JP: "すべて"
+  zh-Hans: "全部"
+  mn-MN: "Бүгд"
+  uz-Latn: "Barchasi"
+  my-MM: "အားလုံး"
+  desc: "timetable / all / label"
+  platforms: [web]
+
+timetable__timetable__dept_design_architecture__label:
+  ko-KR: "디자인ㆍ건축공학부"
+  en-US: "Department of Design and Architectural Engineering"
+  ja-JP: "デザイン・建築工学部"
+  zh-Hans: "设计与建筑工程学部"
+  mn-MN: "Дизайн ба архитектурын инженерийн тэнхим"
+  uz-Latn: "Dizayn va arxitektura muhandisligi kafedrasi"
+  my-MM: "ဒီဇိုင်းနှင့် ဗိသုကာအင်ဂျင်နီယာဌာန"
+  desc: "timetable / dept_design_architecture / label"
+  platforms: [web]
+
+timetable__timetable__dept_employment_service_policy__label:
+  ko-KR: "고용서비스정책학과"
+  en-US: "Department of Employment Service Policy"
+  ja-JP: "雇用サービス政策学科"
+  zh-Hans: "雇佣服务政策学系"
+  mn-MN: "Хөдөлмөр эрхлэлтийн үйлчилгээний бодлогын газар"
+  uz-Latn: "Bandlik xizmati siyosati departamenti"
+  my-MM: "အလုပ်အကိုင်ဝန်ဆောင်မှုမူဝါဒဌာန"
+  desc: "timetable / dept_employment_service_policy / label"
+  platforms: [web]
+
+timetable__timetable__dept_mechanical__label:
+  ko-KR: "기계공학부"
+  en-US: "Department of Mechanical Engineering"
+  ja-JP: "機械工学部"
+  zh-Hans: "机械工程学部"
+  mn-MN: "Механик Инженерийн Тэнхим"
+  uz-Latn: "Mashinasozlik kafedrasi"
+  my-MM: "စက်မှုအင်ဂျင်နီယာဌာန"
+  desc: "timetable / dept_mechanical / label"
+  platforms: [web]
+
+timetable__timetable__dept_mechatronics__label:
+  ko-KR: "메카트로닉스공학부"
+  en-US: "Department of Mechatronics Engineering"
+  ja-JP: "メカトロニクス工学部"
+  zh-Hans: "机电工程学部"
+  mn-MN: "Мехатроникийн инженерчлэлийн тэнхим"
+  uz-Latn: "Mexatronika muhandisligi kafedrasi"
+  my-MM: "မက္ကင်းထရွန်းနစ်အင်ဂျင်နီယာဌာန"
+  desc: "timetable / dept_mechatronics / label"
+  platforms: [web]
+
+timetable__timetable__dept_industrial_management__label:
+  ko-KR: "산업경영학부"
+  en-US: "Department of Industrial Management"
+  ja-JP: "産業経営学部"
+  zh-Hans: "工业管理学部"
+  mn-MN: "Аж үйлдвэрийн менежментийн тэнхим"
+  uz-Latn: "Sanoat boshqaruvi kafedrasi"
+  my-MM: "စက်မှုစီမံခန့်ခွဲမှုဌာန"
+  desc: "timetable / dept_industrial_management / label"
+  platforms: [web]
+
+timetable__timetable__dept_electrical_electronics_communication__label:
+  ko-KR: "전기ㆍ전자ㆍ통신공학부"
+  en-US: "Department of Electrical, Electronic, and Communication Engineering"
+  ja-JP: "電気・電子・通信工学部"
+  zh-Hans: "电气、电子和通信工程学部"
+  mn-MN: "Цахилгаан, электроник, харилцаа холбооны инженерийн тэнхим"
+  uz-Latn: "Elektr, elektron va aloqa muhandisligi kafedrasi"
+  my-MM: "လျှပ်စစ်၊ အီလက်ထရွန်းနစ်နှင့် ဆက်သွယ်ရေးအင်ဂျင်နီယာဌာန"
+  desc: "timetable / dept_electrical_electronics_communication / label"
+  platforms: [web]
+
+timetable__timetable__dept_computer__label:
+  ko-KR: "컴퓨터공학부"
+  en-US: "Department of Computer Engineering"
+  ja-JP: "コンピュータ工学部"
+  zh-Hans: "计算机工程学部"
+  mn-MN: "Компьютерийн инженерчлэлийн тэнхим"
+  uz-Latn: "Kompyuter muhandisligi kafedrasi"
+  my-MM: "ကွန်ပျူတာအင်ဂျင်နီယာဌာန"
+  desc: "timetable / dept_computer / label"
+  platforms: [web]
+
+timetable__timetable__dept_energy_materials_chemical__label:
+  ko-KR: "에너지신소재화학공학부"
+  en-US: "Department of Energy, New Materials, and Chemical Engineering"
+  ja-JP: "エネルギー新素材化学工学部"
+  zh-Hans: "能源新材料化学工程学部"
+  mn-MN: "Эрчим хүч, шинэ материал, химийн инженерчлэлийн тэнхим"
+  uz-Latn: "Energetika, yangi materiallar va kimyo muhandisligi kafedrasi"
+  my-MM: "စွမ်းအင်၊ ပစ္စည်းအသစ်များနှင့် ဓာတုအင်ဂျင်နီယာဌာန"
+  desc: "timetable / dept_energy_materials_chemical / label"
+  platforms: [web]
+
+timetable__timetable__dept_hrd__label:
+  ko-KR: "HRD학과"
+  en-US: "HRD Department"
+  ja-JP: "HRD学科"
+  zh-Hans: "HRD学系"
+  mn-MN: "HRD тэнхим"
+  uz-Latn: "HRD kafedrasi"
+  my-MM: "လူ့စွမ်းအားအရင်းအမြစ်ဌာန"
+  desc: "timetable / dept_hrd / label"
+  platforms: [web]
+
+timetable__timetable__dept_liberal_arts__label:
+  ko-KR: "교양학부"
+  en-US: "Liberal Arts Department"
+  ja-JP: "教養学部"
+  zh-Hans: "教养学部"
+  mn-MN: "Либерал урлагийн тэнхим"
+  uz-Latn: "Liberal san'at kafedrasi"
+  my-MM: "လစ်ဘရယ်အနုပညာဌာန"
+  desc: "timetable / dept_liberal_arts / label"
+  platforms: [web]
+
+timetable__timetable__download_box__title:
+  ko-KR: "시간표 다운로드"
+  en-US: "Download timetable"
+  ja-JP: "時間割のダウンロード"
+  zh-Hans: "下载课程表"
+  mn-MN: "Цагийн хуваарийг татаж авах"
+  uz-Latn: "Jadvalni yuklab oling"
+  my-MM: "အချိန်ဇယားကို ဒေါင်းလုဒ်လုပ်ပါ"
+  desc: "timetable / download_box / title"
+  platforms: [web, ios, android]
+
+timetable__timetable__download_dialog__title:
+  ko-KR: "다운로드"
+  en-US: "Download"
+  ja-JP: "ダウンロード"
+  zh-Hans: "下载"
+  mn-MN: "Татаж авах"
+  uz-Latn: "Yuklab olish"
+  my-MM: "ဒေါင်းလုဒ်လုပ်ပါ"
+  desc: "timetable / download_dialog / title"
+  platforms: [android]
+
+timetable__timetable__download_dialog__description:
+  ko-KR: "다운로드 하시겠어요?"
+  en-US: "Would you like to download it?"
+  ja-JP: "ダウンロードしますか？"
+  zh-Hans: "您想下载吗？"
+  mn-MN: "Та үүнийг татаж авахыг хүсэж байна уу?"
+  uz-Latn: "Uni yuklab olmoqchimisiz?"
+  my-MM: "ဒေါင်းလုဒ်လုပ်လိုပါသလား။"
+  desc: "timetable / download_dialog / description"
+  platforms: [android]
+
+timetable__timetable__save_timetable__label:
+  ko-KR: "시간표 저장"
+  en-US: "Save timetable"
+  ja-JP: "時間割の保存"
+  zh-Hans: "保存课程表"
+  mn-MN: "Цагийн хуваарийг хадгалах"
+  uz-Latn: "Jadvalni saqlash"
+  my-MM: "အချိန်ဇယားကို သိမ်းဆည်းပါ"
+  desc: "timetable / save_timetable / label"
+  platforms: [web]
+
+timetable__timetable__select_image_format__label:
+  ko-KR: "저장할 이미지 형식을 선택해 주세요."
+  en-US: "Please select the image format to save."
+  ja-JP: "保存する画像形式を選択してください。"
+  zh-Hans: "请选择要保存的图像格式。"
+  mn-MN: "Хадгалах зургийн форматыг сонгоно уу."
+  uz-Latn: "Iltimos, saqlash uchun rasm formatini tanlang."
+  my-MM: "သိမ်းဆည်းရန် ပုံဖော်မတ်ကို ရွေးချယ်ပါ။"
+  desc: "timetable / select_image_format / label"
+  platforms: [web]
+
+timetable__timetable__save_mobile_image__label:
+  ko-KR: "모바일 이미지 저장"
+  en-US: "Save image for mobile"
+  ja-JP: "モバイル画像を保存"
+  zh-Hans: "保存手机版图片"
+  mn-MN: "Гар утасны зураг хадгалах"
+  uz-Latn: "Mobil tasvirlarni saqlash"
+  my-MM: "မိုဘိုင်းပုံရိပ်သိမ်းဆည်းခြင်း"
+  desc: "timetable / save_mobile_image / label"
+  platforms: [web]
+
+timetable__timetable__save_pc_image__button:
+  ko-KR: "PC용 이미지 저장"
+  en-US: "Save image for PC"
+  ja-JP: "PC用の画像保存"
+  zh-Hans: "保存图片到电脑"
+  mn-MN: "Компьютерт зориулж зургуудыг хадгалж байна"
+  uz-Latn: "Kompyuter uchun rasmlarni saqlash"
+  my-MM: "PC အတွက် ပုံများ သိမ်းဆည်းခြင်း"
+  desc: "timetable / save_pc_image / button"
+  platforms: [web]
+
+timetable__timetable__edit_button__content_description:
+  ko-KR: "일정 수정"
+  en-US: "Edit schedule"
+  ja-JP: "スケジュールを編集"
+  zh-Hans: "编辑日程"
+  mn-MN: "Хуваарийн засвар"
+  uz-Latn: "Jadvalni tahrirlash"
+  my-MM: "အချိန်ဇယား တည်းဖြတ်ခြင်း"
+  desc: "timetable / edit_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__edit_frame_dialog_delete__button:
+  ko-KR: "삭제"
+  en-US: "Delete"
+  ja-JP: "削除"
+  zh-Hans: "删除"
+  mn-MN: "Устгах"
+  uz-Latn: "O'chirish"
+  my-MM: "ဖျက်ပစ်ပါ"
+  desc: "timetable / edit_frame_dialog_delete / button"
+  platforms: [web, ios, android]
+
+timetable__timetable__edit_frame_dialog_main__label:
+  ko-KR: "기본 시간표로 설정하기"
+  en-US: "Set as default timetable"
+  ja-JP: "デフォルトの時間割に設定する"
+  zh-Hans: "设置为默认课程表"
+  mn-MN: "Анхдагч цагийн хуваарь болгон тохируулах"
+  uz-Latn: "Standart jadval sifatida o'rnatish"
+  my-MM: "ပုံသေအချိန်ဇယားအဖြစ် သတ်မှတ်ပါ"
+  desc: "timetable / edit_frame_dialog_main / label"
+  platforms: [web, ios, android]
+
+timetable__timetable__extra_content_add__button:
+  ko-KR: "시간 및 장소 추가"
+  en-US: "Add time and place"
+  ja-JP: "時間と場所を追加"
+  zh-Hans: "添加时间和地点"
+  mn-MN: "Цаг хугацаа, газрыг нэмэх"
+  uz-Latn: "Vaqt va joy qo'shing"
+  my-MM: "အချိန်နှင့်နေရာထည့်ပါ"
+  desc: "timetable / extra_content_add / button"
+  platforms: [web, ios, android]
+
+timetable__timetable__extra_content_limit__snackbar:
+  ko-KR: "시간 및 장소 추가 는 최대 5개까지 가능합니다."
+  en-US: "You can add up to 5 times and locations."
+  ja-JP: "時間と場所の追加は最大5つまで可能です。"
+  zh-Hans: "您最多可以添加 5 个时间和地点。"
+  mn-MN: "Та 5 хүртэлх удаа болон байршлыг нэмж болно."
+  uz-Latn: "Siz 5 tagacha marta va joylashuvlarni qo'shishingiz mumkin."
+  my-MM: "အချိန်နှင့် တည်နေရာ ၅ ခုအထိ ထည့်နိုင်သည်။"
+  desc: "timetable / extra_content_limit / snackbar"
+  platforms: [web, android]
+
+timetable__timetable__filter_button__content_description:
+  ko-KR: "전공 선택"
+  en-US: "Major Selection"
+  ja-JP: "専攻選択"
+  zh-Hans: "选择专业"
+  mn-MN: "Мэргэжил сонгох"
+  uz-Latn: "Mutaxassislikni tanlash"
+  my-MM: "မေဂျာရွေးချယ်ရန်"
+  desc: "timetable / filter_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__input_field__placeholder:
+  ko-KR: "{fieldName}을 입력하세요."
+  en-US: "Please enter {fieldName}."
+  ja-JP: "{fieldName}を入力してください。"
+  zh-Hans: "请输入{fieldName}。"
+  mn-MN: "{fieldName} оруулна уу."
+  uz-Latn: "Iltimos, {fieldName} kiriting."
+  my-MM: "ကျေးဇူးပြု၍ {fieldName} ကို ရိုက်ထည့်ပါ။"
+  params: { fieldName: string }
+  desc: "timetable / input_field / placeholder"
+  platforms: [android]
+
+timetable__timetable__input_field__required_mark:
+  ko-KR: "*"
+  en-US: "*"
+  ja-JP: "*"
+  zh-Hans: "*"
+  mn-MN: "*"
+  uz-Latn: "*"
+  my-MM: "*"
+  desc: "timetable / input_field / required_mark"
+  platforms: [android]
+
+timetable__timetable__last_updated_date__label:
+  ko-KR: "최근 업데이트 : {date}"
+  en-US: "Recent Update : {date}"
+  ja-JP: "最近の更新: {date}"
+  zh-Hans: "最新更新：{date}"
+  mn-MN: "Сүүлийн үеийн шинэчлэлт: {date}"
+  uz-Latn: "So'nggi yangilanish: {date}"
+  my-MM: "မကြာသေးမီက အပ်ဒိတ်လုပ်ခြင်း : {date}"
+  params: { date: string }
+  desc: "timetable / last_updated_date / label"
+  platforms: [web]
+
+timetable__timetable__lecture_bottom_sheet__title:
+  ko-KR: "수업 상세"
+  en-US: "Class Details"
+  ja-JP: "クラス詳細"
+  zh-Hans: "课程详情"
+  mn-MN: "Ангийн дэлгэрэнгүй мэдээлэл"
+  uz-Latn: "Sinf tafsilotlari"
+  my-MM: "အတန်းအသေးစိတ်အချက်အလက်များ"
+  desc: "timetable / lecture_bottom_sheet / title"
+  platforms: [ios, android]
+
+timetable__timetable__lecture_bottom_sheet__description:
+  ko-KR: "{code} {credits}학점 {professor}"
+  en-US: "{code} {credits} credits {professor}"
+  ja-JP: "{code} {credits}単位 {professor}"
+  zh-Hans: "{code} {credits}学分 {professor}"
+  mn-MN: "{code} {credits} кредит {professor}"
+  uz-Latn: "{code} {credits} kredit {professor}"
+  my-MM: "{code} {credits} ခရက်ဒစ် {professor}"
+  params: { code: string, credits: string, professor: string }
+  desc: "timetable / lecture_bottom_sheet / description"
+  platforms: [android]
+
+timetable__timetable__lecture_bottom_sheet_delete__button:
+  ko-KR: "강의 삭제"
+  en-US: "Delete lecture"
+  ja-JP: "講義の削除"
+  zh-Hans: "删除课程"
+  mn-MN: "Лекцийг устгах"
+  uz-Latn: "Ma'ruzani o'chirish"
+  my-MM: "ဟောပြောပွဲကို ဖျက်ပါ"
+  desc: "timetable / lecture_bottom_sheet_delete / button"
+  platforms: [ios, android]
+
+timetable__timetable__lecture_box_professor__label:
+  ko-KR: "미배정"
+  en-US: "Unassigned"
+  ja-JP: "未割り当て"
+  zh-Hans: "未分配"
+  mn-MN: "Оноогдоогүй"
+  uz-Latn: "Tayinlanmagan"
+  my-MM: "တာဝန်ပေးအပ်ထားခြင်း မရှိသေးပါ"
+  desc: "timetable / lecture_box_professor / label"
+  platforms: [web, android]
+
+timetable__timetable__lecture_duplication_dialog__title:
+  ko-KR: "시간표가 중복돼요."
+  en-US: "The timetables overlap."
+  ja-JP: "時間割が重複しています。"
+  zh-Hans: "课程表有重叠部分。"
+  mn-MN: "Цагийн хуваарь давхцаж байна."
+  uz-Latn: "Jadvallar ustma-ust tushmoqda."
+  my-MM: "အချိန်ဇယားတွေက ထပ်နေတယ်။"
+  desc: "timetable / lecture_duplication_dialog / title"
+  platforms: [android]
+
+timetable__timetable__lecture_duplication_dialog__description:
+  ko-KR: "추가하려는 시간에 이미 다른 강의가 있어요.\n 새로운 강의로 대체할까요?"
+  en-US: "There is already another lecture at the time you are trying to add it.\n\nWould you like to replace it with a new lecture?"
+  ja-JP: "追加したい時間にはすでに別の講義があります。\n 新しい講義に置き換えますか？"
+  zh-Hans: "您尝试添加课程时，系统已经存在另一节课了。\n\n您想用一节新课替换它吗？"
+  mn-MN: "Та үүнийг нэмэхийг оролдож байгаа үед өөр нэг лекц аль хэдийн байна.\n\nТа үүнийг шинэ лекцээр солихыг хүсэж байна уу?"
+  uz-Latn: "Siz qo'shmoqchi bo'lgan vaqtda boshqa ma'ruza allaqachon mavjud.\n\nUni yangi ma'ruza bilan almashtirmoqchimisiz?"
+  my-MM: "သင်ထည့်သွင်းရန်ကြိုးစားနေချိန်တွင် အခြားဟောပြောချက်တစ်ခုရှိနှင့်ပြီးဖြစ်သည်။\n\nဟောပြောချက်အသစ်တစ်ခုဖြင့် အစားထိုးလိုပါသလား။"
+  desc: "timetable / lecture_duplication_dialog / description"
+  platforms: [ios, android]
+
+timetable__timetable__lecture_duplication_dialog__positive:
+  ko-KR: "대체하기"
+  en-US: "Replace"
+  ja-JP: "置き換える"
+  zh-Hans: "代替"
+  mn-MN: "Солих"
+  uz-Latn: "Almashtirish"
+  my-MM: "အစားထိုးပါ"
+  desc: "timetable / lecture_duplication_dialog / positive"
+  platforms: [ios, android]
+
+timetable__timetable__duplicate_lecture_with_code__label:
+  ko-KR: "{lectureName}({lectureCode}) 강의가 중복되어 추가할 수 없습니다."
+  en-US: "{lectureName}({lectureCode}) The lecture cannot be added because it is a duplicate."
+  ja-JP: "{lectureName}（{lectureCode}）の講義が重複しているため追加できません。"
+  zh-Hans: "{lectureName}({lectureCode}) 由于课程内容重复，无法添加。"
+  mn-MN: "{lectureName}({lectureCode}) Лекц давхардсан тул нэмж болохгүй."
+  uz-Latn: "{lectureName}({lectureCode}) Ma'ruza nusxasi bo'lgani uchun uni qo'shib bo'lmaydi."
+  my-MM: "{lectureName}({lectureCode}) ဟောပြောချက်သည် ထပ်နေသောကြောင့် ထည့်သွင်း၍မရပါ။"
+  params: { lectureName: string, lectureCode: string }
+  desc: "timetable / duplicate_lecture_with_code / label"
+  platforms: [web]
+
+timetable__timetable__duplicate_lecture__label:
+  ko-KR: "{lectureName} 강의가 중복되어 추가할 수 없습니다."
+  en-US: "{lectureName} cannot be added because it is a duplicate lecture."
+  ja-JP: "{lectureName}の講義は重複しているため追加できません。"
+  zh-Hans: "{lectureName}课程重复，无法添加。"
+  mn-MN: "{lectureName} лекц давхардсан тул нэмэх боломжгүй."
+  uz-Latn: "{lectureName} ma'ruzasi takrorlangani uchun qo'shib bo'lmaydi."
+  my-MM: "{lectureName} ဟောပြောချက် ထပ်နေသောကြောင့် ထည့်၍မရပါ။"
+  params: { lectureName: string }
+  desc: "timetable / duplicate_lecture / label"
+  platforms: [web]
+
+timetable__timetable__no_lecture_info__label:
+  ko-KR: "강의 정보가 없습니다."
+  en-US: "There is no lecture information."
+  ja-JP: "講義情報はありません。"
+  zh-Hans: "没有课程信息。"
+  mn-MN: "Лекцийн мэдээлэл байхгүй байна."
+  uz-Latn: "Dars haqida hech qanday ma'lumot yo'q."
+  my-MM: "ဟောပြောပွဲဆိုင်ရာ အချက်အလက်တွေ မရှိပါဘူး။"
+  desc: "timetable / no_lecture_info / label"
+  platforms: [web]
+
+timetable__timetable__no_registered_lectures__label:
+  ko-KR: "현재 등록된 강의가 없습니다. 강의를 추가해 시간표를 완성해 보세요!"
+  en-US: "There are currently no registered lectures. Add lectures to complete your timetable!"
+  ja-JP: "現在登録されている講義はありません。講義を追加して時間割を完成してみてください！"
+  zh-Hans: "目前还没有已注册的课程。添加课程以完善您的课程表！"
+  mn-MN: "Одоогоор бүртгэлтэй сургалт байхгүй байна. Хуваариа гүйцээхийн тулд сургалтууд нэмнэ үү!"
+  uz-Latn: "Hozirda ro'yxatdan o'tgan ma'ruzalar yo'q. Dars jadvalingizni to'ldirish uchun ma'ruzalarni qo'shing!"
+  my-MM: "လက်ရှိတွင် မှတ်ပုံတင်ထားသော သင်တန်းများ မရှိပါ။ သင့်အချိန်ဇယားကို ဖြည့်စွက်ရန် သင်တန်းများကို ထည့်ပါ။"
+  desc: "timetable / no_registered_lectures / label"
+  platforms: [web]
+
+timetable__timetable__added_courses__button:
+  ko-KR: "시간표에 추가한 과목"
+  en-US: "Subjects added to the timetable"
+  ja-JP: "時間割に追加した科目"
+  zh-Hans: "课程表添加的科目"
+  mn-MN: "Цагийн хуваарьт нэмсэн хичээлүүд"
+  uz-Latn: "Dars jadvaliga qo'shilgan fanlar"
+  my-MM: "အချိန်ဇယားတွင် ထည့်သွင်းထားသော ဘာသာရပ်များ"
+  desc: "timetable / added_courses / button"
+  platforms: [web]
+
+timetable__timetable__course_already_added__error:
+  ko-KR: "동일한 과목이 이미 추가되어 있습니다."
+  en-US: "The same subject has already been added."
+  ja-JP: "同じ科目がすでに追加されています。"
+  zh-Hans: "该科目已添加过。"
+  mn-MN: "Ижил хичээл аль хэдийн нэмэгдсэн байна."
+  uz-Latn: "Xuddi shu fan allaqachon qo'shilgan."
+  my-MM: "တူညီသော ဘာသာရပ်ကို ထည့်သွင်းပြီးပါပြီ။"
+  desc: "timetable / course_already_added / error"
+  platforms: [web]
+
+timetable__timetable__sort_descending__content_description:
+  ko-KR: "내림차순"
+  en-US: "Descending order"
+  ja-JP: "降順"
+  zh-Hans: "降序排列"
+  mn-MN: "Буурах дарааллаар"
+  uz-Latn: "Kamayish tartibida"
+  my-MM: "ကြီးစဉ်ငယ်လိုက်"
+  desc: "timetable / sort_descending / content_description"
+  platforms: [web]
+
+timetable__timetable__lecture_name_input__placeholder:
+  ko-KR: "수업명을 입력해주세요."
+  en-US: "Please enter the class name."
+  ja-JP: "授業名を入力してください。"
+  zh-Hans: "请输入课程名称。"
+  mn-MN: "Ангийн нэрийг оруулна уу."
+  uz-Latn: "Iltimos, sinf nomini kiriting."
+  my-MM: "အတန်းအမည်ကို ရိုက်ထည့်ပါ။"
+  desc: "timetable / lecture_name_input / placeholder"
+  platforms: [web, android]
+
+timetable__timetable__code__label:
+  ko-KR: "코드"
+  en-US: "Code"
+  ja-JP: "コード"
+  zh-Hans: "代码"
+  mn-MN: "Код"
+  uz-Latn: "Kod"
+  my-MM: "ကုဒ်"
+  desc: "timetable / code / label"
+  platforms: [web]
+
+timetable__timetable__course_name__label:
+  ko-KR: "과목명"
+  en-US: "Subject Name"
+  ja-JP: "科目名"
+  zh-Hans: "科目名称"
+  mn-MN: "Хичээлийн нэр"
+  uz-Latn: "Fan nomi"
+  my-MM: "ဘာသာရပ်အမည်"
+  desc: "timetable / course_name / label"
+  platforms: [web]
+
+timetable__timetable__class_section__label:
+  ko-KR: "분반"
+  en-US: "Section"
+  ja-JP: "クラス"
+  zh-Hans: "分班"
+  mn-MN: "Бүлэг"
+  uz-Latn: "Sinf"
+  my-MM: "အတန်း"
+  desc: "timetable / class_section / label"
+  platforms: [web]
+
+timetable__timetable__professor__label:
+  ko-KR: "담당교수"
+  en-US: "Professor in charge"
+  ja-JP: "担当教授"
+  zh-Hans: "授课教授"
+  mn-MN: "Хариуцсан профессор"
+  uz-Latn: "Mas'ul professor"
+  my-MM: "တာဝန်ခံပါမောက္ခ"
+  desc: "timetable / professor / label"
+  platforms: [web]
+
+timetable__timetable__target__label:
+  ko-KR: "대상"
+  en-US: "Target"
+  ja-JP: "対象"
+  zh-Hans: "目标"
+  mn-MN: "Бай"
+  uz-Latn: "Nishon"
+  my-MM: "ပစ်မှတ်"
+  desc: "timetable / target / label"
+  platforms: [web]
+
+timetable__timetable__capacity__label:
+  ko-KR: "정원"
+  en-US: "Capacity"
+  ja-JP: "定員"
+  zh-Hans: "名额"
+  mn-MN: "Суудлын тоо"
+  uz-Latn: "O'rinlar soni"
+  my-MM: "လူဦးရေကန့်သတ်ချက်"
+  desc: "timetable / capacity / label"
+  platforms: [web]
+
+timetable__timetable__design__label:
+  ko-KR: "설계"
+  en-US: "Design"
+  ja-JP: "設計"
+  zh-Hans: "设计"
+  mn-MN: "Дизайн"
+  uz-Latn: "Dizayn"
+  my-MM: "ဒီဇိုင်း"
+  desc: "timetable / design / label"
+  platforms: [web]
+
+timetable__timetable__department__label:
+  ko-KR: "개설학부"
+  en-US: "Offering department"
+  ja-JP: "開設学部"
+  zh-Hans: "开设院系"
+  mn-MN: "Хичээл нээсэн тэнхим"
+  uz-Latn: "Fan ochgan bo'lim"
+  my-MM: "ဖွင့်လှစ်သည့်ဌာန"
+  desc: "timetable / department / label"
+  platforms: [web]
+
+timetable__timetable__edit__label:
+  ko-KR: "수정"
+  en-US: "Edit"
+  ja-JP: "編集"
+  zh-Hans: "编辑"
+  mn-MN: "Засварлах"
+  uz-Latn: "Tahrirlash"
+  my-MM: "တည်းဖြတ်ရန်"
+  desc: "timetable / edit / label"
+  platforms: [web]
+
+timetable__timetable__preview_in_timetable__content_description:
+  ko-KR: "시간표에서 미리 보기"
+  en-US: "Preview in timetable"
+  ja-JP: "時間割でプレビュー"
+  zh-Hans: "课程表预览"
+  mn-MN: "Цагийн хуваарийн урьдчилсан тойм"
+  uz-Latn: "Jadvalda oldindan ko'rish"
+  my-MM: "အချိန်ဇယားတွင် အစမ်းကြည့်ရှုခြင်း"
+  desc: "timetable / preview_in_timetable / content_description"
+  platforms: [web]
+
+timetable__timetable__save_image__label:
+  ko-KR: "이미지 저장"
+  en-US: "Save image"
+  ja-JP: "画像を保存"
+  zh-Hans: "保存图片"
+  mn-MN: "Зургийг хадгалах"
+  uz-Latn: "Rasmni saqlash"
+  my-MM: "ပုံကို သိမ်းဆည်းပါ"
+  desc: "timetable / save_image / label"
+  platforms: [web]
+
+timetable__timetable__save_image_no_space__label:
+  ko-KR: "이미지저장"
+  en-US: "Save image"
+  ja-JP: "画像保存"
+  zh-Hans: "保存图片"
+  mn-MN: "Зургийг хадгалах"
+  uz-Latn: "Rasmni saqlash"
+  my-MM: "ပုံကို သိမ်းဆည်းပါ"
+  desc: "timetable / save_image_no_space / label"
+  platforms: [web]
+
+timetable__timetable__timetable_not_found__error:
+  ko-KR: "시간표가 존재하지 않습니다. 시간표를 추가해주세요."
+  en-US: "The timetable does not exist. Please add a timetable."
+  ja-JP: "時間割が存在しません。時間割を追加してください。"
+  zh-Hans: "当前没有时刻表，请添加时刻表。"
+  mn-MN: "Цагийн хуваарь байхгүй байна. Цагийн хуваарь нэмнэ үү."
+  uz-Latn: "Jadval mavjud emas. Iltimos, jadval qo'shing."
+  my-MM: "အချိန်ဇယား မရှိပါ။ အချိန်ဇယားထည့်ပါ။"
+  desc: "timetable / timetable_not_found / error"
+  platforms: [web]
+
+timetable__timetable__mobile_header_actions__toast:
+  ko-KR: "PC환경만 지원합니다. PC를 이용해주세요."
+  en-US: "This is supported only on PC environments. Please use a PC."
+  ja-JP: "PC環境のみサポートします。 PCをご利用ください。"
+  zh-Hans: "此功能仅支持PC环境。请使用PC进行操作。"
+  mn-MN: "Үүнийг зөвхөн компьютерийн орчинд дэмждэг. Компьютер ашиглана уу."
+  uz-Latn: "Bu faqat kompyuter muhitida qo'llab-quvvatlanadi. Iltimos, kompyuterdan foydalaning."
+  my-MM: "၎င်းကို PC ပတ်ဝန်းကျင်များတွင်သာ ပံ့ပိုးပေးပါသည်။ ကျေးဇူးပြု၍ PC ကို အသုံးပြုပါ။"
+  desc: "timetable / mobile_header_actions / toast"
+  platforms: [web]
+
+timetable__timetable__modify_class_button__content_description:
+  ko-KR: "강의 추가"
+  en-US: "Add lecture"
+  ja-JP: "講義を追加"
+  zh-Hans: "添加课程"
+  mn-MN: "Лекц нэмэх"
+  uz-Latn: "Ma'ruza qo'shish"
+  my-MM: "ဟောပြောပွဲထည့်ရန်"
+  desc: "timetable / modify_class_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__place_comma__snackbar:
+  ko-KR: "쉼표 문자 (,)를 제외하고 입력해 주세요."
+  en-US: "Please enter the text excluding the comma character (,)."
+  ja-JP: "カンマ文字（、）を除いて入力してください。"
+  zh-Hans: "请输入文本，不包括逗号（，）。"
+  mn-MN: "Таслалын тэмдэгт (,)-г оруулалгүйгээр текст оруулна уу."
+  uz-Latn: "Iltimos, vergul belgisidan (,) tashqari matnni kiriting."
+  my-MM: "ကော်မာ (,) မပါသော စာသားကို ရိုက်ထည့်ပါ။"
+  desc: "timetable / place_comma / snackbar"
+  platforms: [web, android]
+
+timetable__timetable__place_input__title:
+  ko-KR: "장소"
+  en-US: "Location"
+  ja-JP: "場所"
+  zh-Hans: "地点"
+  mn-MN: "Байршил"
+  uz-Latn: "Joylashuv"
+  my-MM: "တည်နေရာ"
+  desc: "timetable / place_input / title"
+  platforms: [web, ios, android]
+
+timetable__timetable__professor_input__title:
+  ko-KR: "교수명"
+  en-US: "Professor's name"
+  ja-JP: "教授名"
+  zh-Hans: "教授姓名"
+  mn-MN: "Профессорын нэр"
+  uz-Latn: "Professorning ismi"
+  my-MM: "ပါမောက္ခအမည်"
+  desc: "timetable / professor_input / title"
+  platforms: [web, ios, android]
+
+timetable__timetable__request_login_dialog__title:
+  ko-KR: "로그인이 필요한 기능입니다."
+  en-US: "This feature requires a login."
+  ja-JP: "ログインが必要な機能です。"
+  zh-Hans: "此功能需要登录。"
+  mn-MN: "Энэ функц нь нэвтрэх шаардлагатай."
+  uz-Latn: "Bu funksiya tizimga kirishni talab qiladi."
+  my-MM: "ဤအင်္ဂါရပ်သည် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။"
+  desc: "timetable / request_login_dialog / title"
+  platforms: [ios, android]
+
+timetable__timetable__request_login_dialog__description:
+  ko-KR: "로그인 하시겠어요?"
+  en-US: "Would you like to log in?"
+  ja-JP: "ログインしますか？"
+  zh-Hans: "您想登录吗？"
+  mn-MN: "Та нэвтрэхийг хүсэж байна уу?"
+  uz-Latn: "Tizimga kirishni xohlaysizmi?"
+  my-MM: "လော့ဂ်အင်ဝင်လိုပါသလား။"
+  desc: "timetable / request_login_dialog / description"
+  platforms: [ios, android]
+
+timetable__timetable__request_login_dialog__positive:
+  ko-KR: "로그인하기"
+  en-US: "Log in"
+  ja-JP: "ログインする"
+  zh-Hans: "登录"
+  mn-MN: "Нэвтрэх"
+  uz-Latn: "Tizimga kirish"
+  my-MM: "လော့ဂ်အင်"
+  desc: "timetable / request_login_dialog / positive"
+  platforms: [ios, android]
+
+timetable__timetable__schedule_box_add_semester__button:
+  ko-KR: "학기 추가하기"
+  en-US: "Add semester"
+  ja-JP: "学期を追加する"
+  zh-Hans: "添加学期"
+  mn-MN: "Семестр нэмэх"
+  uz-Latn: "Semestr qo'shish"
+  my-MM: "ဆီမက်စတာထည့်ပါ"
+  desc: "timetable / schedule_box_add_semester / button"
+  platforms: [web, android]
+
+timetable__timetable__schedule_box_year__format:
+  ko-KR: "{year}년"
+  en-US: "{year}"
+  ja-JP: "{year}年"
+  zh-Hans: "{year}年"
+  mn-MN: "{year} он"
+  uz-Latn: "{year}-yil"
+  my-MM: "{year} ခုနှစ်"
+  params: { year: string }
+  desc: "timetable / schedule_box_year / format"
+  platforms: [android]
+
+timetable__timetable__schedule_box_year_semester__format:
+  ko-KR: "{year}년 {semester}학기"
+  en-US: "{semester} semester, {year}"
+  ja-JP: "{year}年 {semester}学期"
+  zh-Hans: "{year}年 {semester}学期"
+  mn-MN: "{year} оны {semester}-р семестр"
+  uz-Latn: "{year}-yil {semester}-semestr"
+  my-MM: "{year} ခုနှစ် {semester} စာသင်ကာလ"
+  params: { year: string, semester: string }
+  desc: "timetable / schedule_box_year_semester / format"
+  platforms: [android]
+
+timetable__timetable__schedule_duplication_dialog__title:
+  ko-KR: "일정이 중복돼요."
+  en-US: "The schedules overlap."
+  ja-JP: "スケジュールが重複しています。"
+  zh-Hans: "日程安排有重叠。"
+  mn-MN: "Хуваарь давхцаж байна."
+  uz-Latn: "Jadvallar ustma-ust tushmoqda."
+  my-MM: "အချိန်ဇယားတွေ ထပ်နေတယ်။"
+  desc: "timetable / schedule_duplication_dialog / title"
+  platforms: [ios, android]
+
+timetable__timetable__schedule_duplication_dialog__description:
+  ko-KR: "해당 일정이 {scheduleType} {scheduleName}과 중복됩니다. 다른 시간을 선택해주세요."
+  en-US: "This schedule conflicts with {scheduleType} {scheduleName}. Please select a different time."
+  ja-JP: "そのスケジュールは {scheduleType} {scheduleName} と重複しています。別の時間を選択してください。"
+  zh-Hans: "此时间与{scheduleType} {scheduleName}冲突。请选择其他时间。"
+  mn-MN: "Энэ хуваарь {scheduleType} {scheduleName}-тэй зөрчилдөж байна. Өөр цаг сонгоно уу."
+  uz-Latn: "Bu jadval {scheduleType} {scheduleName} bilan ziddiyatga ega. Iltimos, boshqa vaqtni tanlang."
+  my-MM: "ဤအချိန်ဇယားသည် {scheduleType} {scheduleName} နှင့် ပဋိပက္ခဖြစ်နေပါသည်။ ကျေးဇူးပြု၍ အခြားအချိန်ကို ရွေးချယ်ပါ။"
+  params: { scheduleType: string, scheduleName: string }
+  desc: "timetable / schedule_duplication_dialog / description"
+  platforms: [ios, android]
+
+timetable__timetable__schedule_name_input__title:
+  ko-KR: "일정명"
+  en-US: "Schedule name"
+  ja-JP: "スケジュール名"
+  zh-Hans: "日程名称"
+  mn-MN: "Хуваарийн нэр"
+  uz-Latn: "Jadval nomi"
+  my-MM: "အချိန်ဇယားအမည်"
+  desc: "timetable / schedule_name_input / title"
+  platforms: [ios, android]
+
+timetable__timetable__search_box__placeholder:
+  ko-KR: "검색어를 입력해주세요."
+  en-US: "Please enter a search term."
+  ja-JP: "検索語を入力してください。"
+  zh-Hans: "请输入搜索词。"
+  mn-MN: "Хайлтын үг оруулна уу."
+  uz-Latn: "Iltimos, qidiruv so'zini kiriting."
+  my-MM: "ရှာဖွေမှု အသုံးအနှုန်းတစ်ခု ရိုက်ထည့်ပါ။"
+  desc: "timetable / search_box / placeholder"
+  platforms: [web, ios, android]
+
+timetable__timetable__search_button__content_description:
+  ko-KR: "강의 검색"
+  en-US: "Lecture Search"
+  ja-JP: "講義検索"
+  zh-Hans: "课程搜索"
+  mn-MN: "Лекцийн хайлт"
+  uz-Latn: "Ma'ruza qidiruvi"
+  my-MM: "ဟောပြောချက်ရှာဖွေမှု"
+  desc: "timetable / search_button / content_description"
+  platforms: [ios]
+
+timetable__timetable__select_department_dialog__title:
+  ko-KR: "전공선택"
+  en-US: "Major elective"
+  ja-JP: "専攻選択科目"
+  zh-Hans: "专业选修"
+  mn-MN: "Мэргэжлийн сонгон"
+  uz-Latn: "Mutaxassislik tanlov fani"
+  my-MM: "မေဂျာရွေးချယ်ကဏ္ဍ"
+  desc: "timetable / select_department_dialog / title"
+  platforms: [ios, android]
+
+timetable__timetable__semester__error:
+  ko-KR: "학기가 존재하지 않습니다. 학기를 추가해주세요."
+  en-US: "The semester does not exist. Please add a semester."
+  ja-JP: "学期は存在しません。学期を追加してください。"
+  zh-Hans: "该学期不存在。请添加学期。"
+  mn-MN: "Семестр байхгүй байна. Семестр нэмнэ үү."
+  uz-Latn: "Semestr mavjud emas. Iltimos, semestr qo'shing."
+  my-MM: "ဆီမက်စတာ မရှိပါ။ ဆီမက်စတာတစ်ခု ထည့်ပါ။"
+  desc: "timetable / semester / error"
+  platforms: [web, android]
+
+timetable__timetable__add_semester__title:
+  ko-KR: "학기 추가"
+  en-US: "Adding a semester"
+  ja-JP: "学期を追加"
+  zh-Hans: "添加学期"
+  mn-MN: "Семестр нэмэх"
+  uz-Latn: "Semestr qo'shish"
+  my-MM: "ဆီမက်စတာတစ်ခု ထည့်သွင်းခြင်း"
+  desc: "timetable / add_semester / title"
+  platforms: [web]
+
+timetable__timetable__delete_semester__title:
+  ko-KR: "학기 삭제"
+  en-US: "Delete semester"
+  ja-JP: "学期の削除"
+  zh-Hans: "删除学期"
+  mn-MN: "Семестрийг устгах"
+  uz-Latn: "Semestrni o'chirish"
+  my-MM: "ဆီမက်စတာကို ဖျက်ပါ"
+  desc: "timetable / delete_semester / title"
+  platforms: [web]
+
+timetable__timetable__semester_dropdown_log_value__label:
+  ko-KR: "학기 드롭다운_{year}{term}"
+  en-US: "Semester dropdown_{year}{term}"
+  ja-JP: "学期ドロップダウン_{year}{term}"
+  zh-Hans: "学期下拉菜单_{year}{term}"
+  mn-MN: "Семестрийн жагсаалт_{year}{term}"
+  uz-Latn: "Semestr ochiladigan ro'yxati_{year}{term}"
+  my-MM: "ဆီမက်စတာ ဒရော့ဒေါင်း_{year}{term}"
+  params: { year: int, term: string }
+  desc: "timetable / semester_dropdown_log_value / label"
+  platforms: [web]
+
+timetable__timetable__add_semester_member_only__label:
+  ko-KR: "학기 추가는 회원만 사용 가능합니다. 회원가입 또는 로그인 후 이용해주세요 :-)"
+  en-US: "Adding semesters is available only to members. Please sign up or log in to use this feature :-)"
+  ja-JP: "学期追加は会員のみ利用可能です。会員登録またはログイン後にご利用ください:-)"
+  zh-Hans: "只有会员才能添加学期。请注册或登录以使用此功能 :-)"
+  mn-MN: "Семестр нэмэх нь зөвхөн гишүүдэд боломжтой. Энэ функцийг ашиглахын тулд бүртгүүлэх эсвэл нэвтэрнэ үү :-)"
+  uz-Latn: "Semestrlarni qo'shish faqat a'zolar uchun mavjud. Ushbu funksiyadan foydalanish uchun ro'yxatdan o'ting yoki tizimga kiring :-)"
+  my-MM: "ဆီမက်စတာများထည့်သွင်းခြင်းကို အဖွဲ့ဝင်များသာ ရရှိနိုင်ပါသည်။ ဤအင်္ဂါရပ်ကိုအသုံးပြုရန် ကျေးဇူးပြု၍ စာရင်းသွင်းပါ သို့မဟုတ် လော့ဂ်အင်ဝင်ပါ :-)"
+  desc: "timetable / add_semester_member_only / label"
+  platforms: [web]
+
+timetable__timetable__delete_semester_member_only__label:
+  ko-KR: "학기 삭제는 회원만 사용 가능합니다. 회원가입 또는 로그인 후 이용해주세요 :-)"
+  en-US: "Semester deletion is available only to members. Please sign up or log in to use this feature :-)"
+  ja-JP: "学期削除は会員のみ利用可能です。会員登録またはログイン後にご利用ください:-)"
+  zh-Hans: "只有会员才能删除学期记录。请注册或登录以使用此功能 :-)"
+  mn-MN: "Зөвхөн гишүүд улирлын бичлэгийг устгах боломжтой. Энэ функцийг ашиглахын тулд бүртгүүлэх эсвэл нэвтэрнэ үү :-)"
+  uz-Latn: "Semestrni o'chirish faqat a'zolar uchun mavjud. Ushbu funksiyadan foydalanish uchun ro'yxatdan o'ting yoki tizimga kiring :-)"
+  my-MM: "ဆီမက်စတာ ဖျက်ခြင်းကို အဖွဲ့ဝင်များသာ အသုံးပြုနိုင်ပါသည်။ ဤအင်္ဂါရပ်ကို အသုံးပြုရန် ကျေးဇူးပြု၍ စာရင်းသွင်းပါ သို့မဟုတ် လော့ဂ်အင်ဝင်ပါ :-)"
+  desc: "timetable / delete_semester_member_only / label"
+  platforms: [web]
+
+timetable__timetable__substitute_timetable_modal__title:
+  ko-KR: "시간표가 중복돼요"
+  en-US: "The timetables overlap."
+  ja-JP: "時間割が重複しています。"
+  zh-Hans: "课程表有重叠部分。"
+  mn-MN: "Цагийн хуваарь давхцаж байна."
+  uz-Latn: "Jadvallar ustma-ust tushmoqda"
+  my-MM: "အချိန်ဇယားတွေက ထပ်နေတယ်။"
+  desc: "timetable / substitute_timetable_modal / title"
+  platforms: [ios]
+
+timetable__timetable__time_duplicated__snackbar:
+  ko-KR: "시간이 중복됩니다."
+  en-US: "The times overlap."
+  ja-JP: "時間が重複しています。"
+  zh-Hans: "时间重叠。"
+  mn-MN: "Цаг үе давхцаж байна."
+  uz-Latn: "Vaqtlar ustma-ust tushmoqda."
+  my-MM: "အချိန်တွေက ထပ်တူကျနေတယ်။"
+  desc: "timetable / time_duplicated / snackbar"
+  platforms: [android]
+
+timetable__timetable__time_input__title:
+  ko-KR: "시간"
+  en-US: "Hour"
+  ja-JP: "時間"
+  zh-Hans: "小时"
+  mn-MN: "Цаг"
+  uz-Latn: "Soat"
+  my-MM: "နာရီ"
+  desc: "timetable / time_input / title"
+  platforms: [web, ios, android]
+
+timetable__timetable__time_input__separator:
+  ko-KR: "~"
+  en-US: "~"
+  ja-JP: "~"
+  zh-Hans: "~"
+  mn-MN: "~"
+  uz-Latn: "~"
+  my-MM: "~"
+  desc: "timetable / time_input / separator"
+  platforms: [android]
+
+timetable__timetable__time_input_duplication__error:
+  ko-KR: "중복된 시간입니다."
+  en-US: "This is a duplicate time."
+  ja-JP: "重複した時間です。"
+  zh-Hans: "这是重复时间。"
+  mn-MN: "Энэ бол давхардсан хугацаа."
+  uz-Latn: "Bu takroriy vaqt."
+  my-MM: "ဒါက ထပ်နေတဲ့အချိန်ပါ။"
+  desc: "timetable / time_input_duplication / error"
+  platforms: [android]
+
+timetable__timetable__time_picker_end__title:
+  ko-KR: "종료시간을 선택해주세요."
+  en-US: "Please select the end time."
+  ja-JP: "終了時間を選択してください。"
+  zh-Hans: "请选择结束时间。"
+  mn-MN: "Дуусах цагийг сонгоно уу."
+  uz-Latn: "Iltimos, tugash vaqtini tanlang."
+  my-MM: "ပြီးဆုံးချိန်ကို ရွေးချယ်ပါ။"
+  desc: "timetable / time_picker_end / title"
+  platforms: [ios, android]
+
+timetable__timetable__time_picker_start__title:
+  ko-KR: "시작시간을 선택해주세요."
+  en-US: "Please select a start time."
+  ja-JP: "開始時間を選択してください。"
+  zh-Hans: "请选择开始时间。"
+  mn-MN: "Эхлэх цагийг сонгоно уу."
+  uz-Latn: "Iltimos, boshlanish vaqtini tanlang."
+  my-MM: "စတင်ချိန်ကို ရွေးချယ်ပါ။"
+  desc: "timetable / time_picker_start / title"
+  platforms: [ios, android]
+
+timetable__timetable__save_failed__title:
+  ko-KR: "저장실패"
+  en-US: "Save failed"
+  ja-JP: "保存失敗"
+  zh-Hans: "保存失败"
+  mn-MN: "Хадгалах амжилтгүй"
+  uz-Latn: "Saqlash amalga oshmadi"
+  my-MM: "သိမ်းဆည်းမှု မအောင်မြင်ပါ"
+  desc: "timetable / save_failed / title"
+  platforms: [ios]
+
+timetable__timetable__student_only_feature__title:
+  ko-KR: "학생 전용 기능입니다."
+  en-US: "This is a feature for students only."
+  ja-JP: "学生専用機能です。"
+  zh-Hans: "此功能仅限学生使用。"
+  mn-MN: "Энэ нь зөвхөн оюутнуудад зориулсан онцлог юм."
+  uz-Latn: "Bu xususiyat faqat talabalar uchun."
+  my-MM: "ဒါက ကျောင်းသားတွေအတွက်သာ လုပ်ဆောင်ချက်တစ်ခုပါ။"
+  desc: "timetable / student_only_feature / title"
+  platforms: [ios]
+
+timetable__timetable__gallery_permission_required__description:
+  ko-KR: "이미지를 갤러리에 저장할 권한이 없습니다\n 권한을 추가해주세요."
+  en-US: "You do not have permission to save images to the gallery.\n\nPlease add permission."
+  ja-JP: "画像をギャラリーに保存する権限がありません\n 権限を追加してください。"
+  zh-Hans: "您没有权限将图片保存到图库。\n\n请添加权限。"
+  mn-MN: "Та галерейд зураг хадгалах зөвшөөрөлгүй байна.\n\nЗөвшөөрөл нэмнэ үү."
+  uz-Latn: "Sizda rasmlarni galereyaga saqlash uchun ruxsat yo'q.\n\nIltimos, ruxsat qo'shing."
+  my-MM: "ပုံများကို ပြခန်းသို့ သိမ်းဆည်းရန် သင်ခွင့်ပြုချက်မရှိပါ။\n\nကျေးဇူးပြု၍ ခွင့်ပြုချက်ထည့်ပါ။"
+  desc: "timetable / gallery_permission_required / description"
+  platforms: [ios]
+
+timetable__timetable__student_verification_required__description:
+  ko-KR: "해당 기능은 학생 인증을 완료한 사용자만 이용할 수 있어요."
+  en-US: "This feature is available only to users who have completed student verification."
+  ja-JP: "この機能は学生認証を完了したユーザーだけが利用できます。"
+  zh-Hans: "此功能仅适用于已完成学生身份验证的用户。"
+  mn-MN: "Энэ функцийг зөвхөн оюутны баталгаажуулалтыг дуусгасан хэрэглэгчид ашиглах боломжтой."
+  uz-Latn: "Bu funksiya faqat talaba tekshiruvidan o'tgan foydalanuvchilar uchun mavjud."
+  my-MM: "ဤအင်္ဂါရပ်ကို ကျောင်းသားအတည်ပြုခြင်း ပြီးမြောက်ပြီးသူများအတွက်သာ ရရှိနိုင်ပါသည်။"
+  desc: "timetable / student_verification_required / description"
+  platforms: [ios]
+
+timetable__timetable__confirm__button:
+  ko-KR: "확인"
+  en-US: "OK"
+  ja-JP: "確認"
+  zh-Hans: "确认"
+  mn-MN: "Батлах"
+  uz-Latn: "Tasdiqlash"
+  my-MM: "အတည်ပြုရန်"
+  desc: "timetable / confirm / button"
+  platforms: [ios]
+
+timetable__timetable__cancel__negative:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "timetable / cancel / negative"
+  platforms: [ios]
+
+timetable__timetable__timetable_saved__toast:
+  ko-KR: "시간표를 저장했어요"
+  en-US: "Timetable saved"
+  ja-JP: "時間割を保存しました。"
+  zh-Hans: "课程表已保存"
+  mn-MN: "Би цагийн хуваариа хадгалсан"
+  uz-Latn: "Men jadvalni saqlab qo'ydim"
+  my-MM: "အချိန်ဇယားကို သိမ်းထားလိုက်တယ်"
+  desc: "timetable / timetable_saved / toast"
+  platforms: [ios]
+
+timetable__timetable__edit_lecture_login_required__toast:
+  ko-KR: "강의 수정은 로그인 후 이용할 수 있습니다."
+  en-US: "You can edit the lecture after logging in."
+  ja-JP: "講義の編集はログイン後に利用できます。"
+  zh-Hans: "登录后即可编辑课程内容。"
+  mn-MN: "Та нэвтэрсний дараа лекцийг засварлаж болно."
+  uz-Latn: "Tizimga kirgandan so'ng ma'ruzani tahrirlashingiz mumkin."
+  my-MM: "လော့ဂ်အင်ဝင်ပြီးနောက် ဟောပြောချက်ကို တည်းဖြတ်နိုင်ပါသည်။"
+  desc: "timetable / edit_lecture_login_required / toast"
+  platforms: [web]
+
+timetable__timetable__timetable_button_title__button:
+  ko-KR: "월요일"
+  en-US: "Monday"
+  ja-JP: "月曜日"
+  zh-Hans: "周一"
+  mn-MN: "Даваа гараг"
+  uz-Latn: "Dushanba"
+  my-MM: "တနင်္လာနေ့"
+  desc: "timetable / timetable_button_title / button"
+  platforms: [ios]
+
+timetable__timetable__timetable_settings__title:
+  ko-KR: "시간표 설정"
+  en-US: "Timetable settings"
+  ja-JP: "時間割の設定"
+  zh-Hans: "课程表设置"
+  mn-MN: "Цагийн хуваарийн тохиргоо"
+  uz-Latn: "Jadval sozlamalari"
+  my-MM: "အချိန်ဇယား ဆက်တင်များ"
+  desc: "timetable / timetable_settings / title"
+  platforms: [web]
+
+timetable__timetable__add_timetable__title:
+  ko-KR: "시간표 추가"
+  en-US: "Add timetable"
+  ja-JP: "時間割の追加"
+  zh-Hans: "添加课程表"
+  mn-MN: "Цагийн хуваарь нэмэх"
+  uz-Latn: "Jadval qo'shish"
+  my-MM: "အချိန်ဇယားထည့်ပါ"
+  desc: "timetable / add_timetable / title"
+  platforms: [web]
+
+timetable__timetable__timetable_settings_member_only__label:
+  ko-KR: "시간표 설정은 회원만 사용 가능합니다. 회원가입 또는 로그인 후 이용해주세요 :-)"
+  en-US: "Timetable settings are available only to members. Please sign up or log in to use the feature :-)"
+  ja-JP: "時間割の設定は会員のみ利用可能です。会員登録またはログイン後にご利用ください:-)"
+  zh-Hans: "只有会员才能设置课程表。请注册或登录以使用此功能 :-)"
+  mn-MN: "Цагийн хуваарийн тохиргоог зөвхөн гишүүд ашиглах боломжтой. Энэ функцийг ашиглахын тулд бүртгүүлэх эсвэл нэвтэрнэ үү :-)"
+  uz-Latn: "Jadval sozlamalari faqat a'zolar uchun mavjud. Funksiyadan foydalanish uchun ro'yxatdan o'ting yoki tizimga kiring :-)"
+  my-MM: "အချိန်ဇယားဆက်တင်များကို အဖွဲ့ဝင်များသာ ရရှိနိုင်ပါသည်။ ဤအင်္ဂါရပ်ကိုအသုံးပြုရန် စာရင်းသွင်းပါ သို့မဟုတ် လော့ဂ်အင်ဝင်ပါ :-)"
+  desc: "timetable / timetable_settings_member_only / label"
+  platforms: [web]
+
+timetable__timetable__add_timetable_member_only__label:
+  ko-KR: "시간표 추가는 회원만 사용 가능합니다. 회원가입 또는 로그인 후 이용해주세요 :-)"
+  en-US: "Adding timetables is available only to members. Please sign up or log in to use this feature :-)"
+  ja-JP: "時間割の追加は会員のみ利用可能です。会員登録またはログイン後にご利用ください:-)"
+  zh-Hans: "只有会员才能添加课程表。请注册或登录以使用此功能 :-)"
+  mn-MN: "Цагийн хуваарь нэмэх нь зөвхөн гишүүдэд боломжтой. Энэ функцийг ашиглахын тулд бүртгүүлэх эсвэл нэвтэрнэ үү :-)"
+  uz-Latn: "Jadvallarni qo'shish faqat a'zolar uchun mavjud. Ushbu funksiyadan foydalanish uchun ro'yxatdan o'ting yoki tizimga kiring :-)"
+  my-MM: "အချိန်ဇယားထည့်ခြင်းကို အဖွဲ့ဝင်များသာ အသုံးပြုနိုင်ပါသည်။ ဤအင်္ဂါရပ်ကိုအသုံးပြုရန် စာရင်းသွင်းပါ သို့မဟုတ် လော့ဂ်အင်ဝင်ပါ :-)"
+  desc: "timetable / add_timetable_member_only / label"
+  platforms: [web]
+
+timetable__timetable__add_semester_to_use_timetable__label:
+  ko-KR: "학기를 추가해 시간표 기능을 사용해보세요!"
+  en-US: "Add a semester and try using the timetable feature!"
+  ja-JP: "学期を追加して時間割機能を試してみてください！"
+  zh-Hans: "添加一个学期，然后试试课程表功能！"
+  mn-MN: "Семестр нэмээд цагийн хуваарийн функцийг ашиглаж үзээрэй!"
+  uz-Latn: "Semestr qo'shing va dars jadvali funksiyasidan foydalanib ko'ring!"
+  my-MM: "ဆီမက်စတာတစ်ခုထည့်ပြီး အချိန်ဇယားအင်္ဂါရပ်ကို စမ်းကြည့်ပါ။"
+  desc: "timetable / add_semester_to_use_timetable / label"
+  platforms: [web]
+
+timetable__timetable__add_timetable_to_use_feature__label:
+  ko-KR: "시간표를 추가해 시간표 기능을 사용해보세요!"
+  en-US: "Add a timetable and try using the timetable feature!"
+  ja-JP: "時間割を追加して時間割機能を試してみてください！"
+  zh-Hans: "添加课程表并尝试使用课程表功能！"
+  mn-MN: "Цагийн хуваарь нэмж, цагийн хуваарийн функцийг ашиглаж үзээрэй!"
+  uz-Latn: "Jadval qo'shing va jadval funksiyasidan foydalanib ko'ring!"
+  my-MM: "အချိန်ဇယားထည့်ပြီး အချိန်ဇယားအင်္ဂါရပ်ကို စမ်းသုံးကြည့်ပါ။"
+  desc: "timetable / add_timetable_to_use_feature / label"
+  platforms: [web]
+
+timetable__timetable__add_timetable__button:
+  ko-KR: "시간표 추가하기"
+  en-US: "Add timetable"
+  ja-JP: "時間割を追加する"
+  zh-Hans: "添加课程表"
+  mn-MN: "Цагийн хуваарь нэмэх"
+  uz-Latn: "Jadval qo'shish"
+  my-MM: "အချိန်ဇယားထည့်ပါ"
+  desc: "timetable / add_timetable / button"
+  platforms: [web]
+
+timetable__timetable__timetable_setting_modal__button:
+  ko-KR: "저장하기"
+  en-US: "Save"
+  ja-JP: "保存する"
+  zh-Hans: "保存"
+  mn-MN: "Хадгалах"
+  uz-Latn: "Saqlash"
+  my-MM: "သိမ်းဆည်းပါ"
+  desc: "timetable / timetable_setting_modal / button"
+  platforms: [web]
+
+timetable__timetable__timetable_setting_modal__toast:
+  ko-KR: "로그인 후 이용 가능합니다."
+  en-US: "Available after logging in."
+  ja-JP: "ログイン後利用可能です。"
+  zh-Hans: "登录后即可使用。"
+  mn-MN: "Нэвтэрсний дараа ашиглах боломжтой."
+  uz-Latn: "Tizimga kirgandan so'ng mavjud."
+  my-MM: "ဝင်ရောက်ပြီးနောက် ရရှိနိုင်ပါသည်။"
+  desc: "timetable / timetable_setting_modal / toast"
+  platforms: [web]
+
+timetable__timetable__timetable_added__label:
+  ko-KR: "시간표를 추가했어요"
+  en-US: "Timetable added"
+  ja-JP: "時間割を追加しました。"
+  zh-Hans: "课程表已添加"
+  mn-MN: "Би цагийн хуваарийг нэмсэн."
+  uz-Latn: "Men jadvalni qo'shdim."
+  my-MM: "အချိန်ဇယားထည့်လိုက်တယ်။"
+  desc: "timetable / timetable_added / label"
+  platforms: [ios]
+
+timetable__timetable__semester_added__label:
+  ko-KR: "학기를 추가했어요"
+  en-US: "Semester added"
+  ja-JP: "学期を追加しました。"
+  zh-Hans: "学期已添加"
+  mn-MN: "Би нэг семестр нэмсэн"
+  uz-Latn: "Men semestr qo'shdim"
+  my-MM: "ကျွန်တော် ဆီမက်စတာတစ်ခု ထည့်ထားပါတယ်"
+  desc: "timetable / semester_added / label"
+  platforms: [ios]
+
+timetable__timetable__schedule_added__toast:
+  ko-KR: "일정을 추가했어요"
+  en-US: "Schedule added"
+  ja-JP: "スケジュールを追加しました。"
+  zh-Hans: "日程已添加"
+  mn-MN: "Би хуваарийг нэмсэн."
+  uz-Latn: "Men jadvalni qo'shdim."
+  my-MM: "အချိန်ဇယားကို ထည့်လိုက်တယ်။"
+  desc: "timetable / schedule_added / toast"
+  platforms: [ios]
+
+timetable__timetable__schedule_deleted__toast:
+  ko-KR: "일정을 삭제했어요"
+  en-US: "Schedule deleted"
+  ja-JP: "スケジュールを削除しました。"
+  zh-Hans: "日程已删除"
+  mn-MN: "Би хуваарийг устгасан."
+  uz-Latn: "Men jadvalni o'chirib tashladim."
+  my-MM: "အချိန်ဇယားကို ဖျက်လိုက်တယ်။"
+  desc: "timetable / schedule_deleted / toast"
+  platforms: [ios]
+
+timetable__timetable__schedule_save_failed__toast:
+  ko-KR: "일정을 저장하지 못했어요"
+  en-US: "Failed to save the schedule"
+  ja-JP: "スケジュールを保存できませんでした"
+  zh-Hans: "日程保存失败"
+  mn-MN: "Би хуваарийг хадгалж чадсангүй."
+  uz-Latn: "Jadvalni saqlay olmadim."
+  my-MM: "အချိန်ဇယားကို သိမ်းဆည်း၍မရပါ။"
+  desc: "timetable / schedule_save_failed / toast"
+  platforms: [ios]
+
+timetable__timetable__schedule_updated__toast:
+  ko-KR: "일정을 수정했어요"
+  en-US: "Schedule edited"
+  ja-JP: "スケジュールを編集しました。"
+  zh-Hans: "日程已编辑"
+  mn-MN: "Би хуваарийг засварласан."
+  uz-Latn: "Jadvalni tahrirladim."
+  my-MM: "ကျွန်တော် အချိန်ဇယားကို တည်းဖြတ်လိုက်တယ်။"
+  desc: "timetable / schedule_updated / toast"
+  platforms: [ios]
+
+timetable__timetable__timetable_deleted__toast:
+  ko-KR: "시간표를 삭제했어요"
+  en-US: "Timetable deleted"
+  ja-JP: "時間割を削除しました"
+  zh-Hans: "课程表已删除"
+  mn-MN: "Би цагийн хуваарийг устгасан."
+  uz-Latn: "Men jadvalni o'chirib tashladim."
+  my-MM: "အချိန်ဇယားကို ဖျက်လိုက်တယ်။"
+  desc: "timetable / timetable_deleted / toast"
+  platforms: [ios]
+
+timetable__timetable__timetable_updated__toast:
+  ko-KR: "시간표를 수정했어요"
+  en-US: "Timetable edited"
+  ja-JP: "時間割を編集しました。"
+  zh-Hans: "课程表已编辑"
+  mn-MN: "Би цагийн хуваарийг засварласан."
+  uz-Latn: "Jadvalni tahrirladim."
+  my-MM: "အချိန်ဇယားကို တည်းဖြတ်လိုက်တယ်။"
+  desc: "timetable / timetable_updated / toast"
+  platforms: [ios]
+
+timetable__timetable__semester_deleted__toast:
+  ko-KR: "학기를 삭제했어요"
+  en-US: "Semester deleted"
+  ja-JP: "学期を削除しました。"
+  zh-Hans: "学期已删除"
+  mn-MN: "Би семестрийг устгасан"
+  uz-Latn: "Men semestrni o'chirib tashladim"
+  my-MM: "ကျွန်တော် ဆီမက်စတာကို ဖျက်လိုက်တယ်"
+  desc: "timetable / semester_deleted / toast"
+  platforms: [ios]
+
+timetable__timetable__title_view__button:
+  ko-KR: "수업 수정"
+  en-US: "Edit class"
+  ja-JP: "授業の編集"
+  zh-Hans: "编辑课程"
+  mn-MN: "Ангийн засвар"
+  uz-Latn: "Sinfni tahrirlash"
+  my-MM: "အတန်း တည်းဖြတ်ခြင်း"
+  desc: "timetable / title_view / button"
+  platforms: [ios]
+
+timetable__timetable__toolbar__title:
+  ko-KR: "시간표"
+  en-US: "Timetable"
+  ja-JP: "時間割"
+  zh-Hans: "课程表"
+  mn-MN: "Цагийн хуваарь"
+  uz-Latn: "Jadval"
+  my-MM: "အချိန်ဇယား"
+  desc: "timetable / toolbar / title"
+  platforms: [web, ios, android]
+
+timetable__timetable__total_grades__label:
+  ko-KR: "학점"
+  en-US: "Credits"
+  ja-JP: "単位"
+  zh-Hans: "学分"
+  mn-MN: "Кредит"
+  uz-Latn: "Kredit"
+  my-MM: "ခရက်ဒစ်"
+  desc: "timetable / total_grades / label"
+  platforms: [web]
+
+timetable__timetable__use_add_semester__error:
+  ko-KR: "학기 추가에 실패했습니다."
+  en-US: "Failed to add the semester."
+  ja-JP: "学期の追加に失敗しました。"
+  zh-Hans: "添加学期失败。"
+  mn-MN: "Семестрийг нэмж чадсангүй."
+  uz-Latn: "Semestr qo'shilmadi."
+  my-MM: "ဆီမက်စတာကို ထည့်၍မရပါ။"
+  desc: "timetable / use_add_semester / error"
+  platforms: [web]
+
+timetable__timetable__use_add_timetable_frame__error:
+  ko-KR: "시간표 프레임 추가에 실패했습니다."
+  en-US: "Failed to add timetable frame."
+  ja-JP: "時間割フレームの追加に失敗しました。"
+  zh-Hans: "添加课程表框架失败。"
+  mn-MN: "Хуваарийн хүрээг нэмж чадсангүй."
+  uz-Latn: "Jadval ramkasini qo'shishda xatolik yuz berdi."
+  my-MM: "အချိန်ဇယားဘောင်ကို ထည့်သွင်း၍မရပါ။"
+  desc: "timetable / use_add_timetable_frame / error"
+  platforms: [web]
+
+timetable__timetable__use_add_timetable_lecture_custom__error:
+  ko-KR: "시간표 추가에 실패했습니다."
+  en-US: "Failed to add timetable."
+  ja-JP: "時間割の追加に失敗しました。"
+  zh-Hans: "添加课程表失败。"
+  mn-MN: "Цагийн хуваарийг нэмж чадсангүй."
+  uz-Latn: "Jadval qo'shilmadi."
+  my-MM: "အချိန်ဇယားထည့်၍မရပါ။"
+  desc: "timetable / use_add_timetable_lecture_custom / error"
+  platforms: [web]
+
+timetable__timetable__use_apply_semester_changes__toast:
+  ko-KR: "학기 변경에 실패했습니다."
+  en-US: "Failed to change semester."
+  ja-JP: "学期の変更に失敗しました。"
+  zh-Hans: "未能更改学期。"
+  mn-MN: "Семестрийг өөрчилж чадсангүй."
+  uz-Latn: "Semestrni o'zgartirib bo'lmadi."
+  my-MM: "ဆီမက်စတာကို ပြောင်းလဲ၍မရပါ။"
+  desc: "timetable / use_apply_semester_changes / toast"
+  platforms: [web]
+
+timetable__timetable__use_delete_semester__label:
+  ko-KR: "선택하신 [{frameName}]가 삭제되었습니다."
+  en-US: "The selected [{frameName}] has been deleted."
+  ja-JP: "選択した[{frameName}]が削除されました。"
+  zh-Hans: "选定的 [{frameName}] 已被删除。"
+  mn-MN: "Сонгосон [{frameName}] устгагдсан."
+  uz-Latn: "Tanlangan [{frameName}] o'chirildi."
+  my-MM: "ရွေးချယ်ထားသော [{frameName}] ကို ဖျက်လိုက်ပါပြီ။"
+  params: { frameName: string }
+  desc: "timetable / use_delete_semester / label"
+  platforms: [web]
+
+timetable__timetable__use_delete_semester__error:
+  ko-KR: "학기 삭제에 실패했습니다."
+  en-US: "Failed to delete semester."
+  ja-JP: "学期の削除に失敗しました。"
+  zh-Hans: "删除学期失败。"
+  mn-MN: "Семестрийг устгаж чадсангүй."
+  uz-Latn: "Semestrni o'chirishda xatolik yuz berdi."
+  my-MM: "ဆီမက်စတာကို ဖျက်၍မရပါ"
+  desc: "timetable / use_delete_semester / error"
+  platforms: [web]
+
+timetable__timetable__selected_frame_deleted__label:
+  ko-KR: "선택하신 [{frameName}]이 삭제되었습니다."
+  en-US: "The selected [{frameName}] has been deleted."
+  ja-JP: "選択した[{frameName}]が削除されました。"
+  zh-Hans: "选定的 [{frameName}] 已被删除。"
+  mn-MN: "Сонгосон [{frameName}] устгагдсан."
+  uz-Latn: "Tanlangan [{frameName}] o'chirildi."
+  my-MM: "ရွေးချယ်ထားသော [{frameName}] ကို ဖျက်လိုက်ပါပြီ။"
+  params: { frameName: string }
+  desc: "timetable / selected_frame_deleted / label"
+  platforms: [web]
+
+timetable__timetable__frame_restored__label:
+  ko-KR: "[{frameName}]이 복구되었습니다."
+  en-US: "[{frameName}] has been restored."
+  ja-JP: "[{frameName}]が復元されました。"
+  zh-Hans: "[{frameName}] 已恢复。"
+  mn-MN: "[{frameName}] сэргээгдсэн."
+  uz-Latn: "[{frameName}] qayta tiklandi."
+  my-MM: "[{frameName}] ကို ပြန်လည်ရယူပြီးပါပြီ။"
+  params: { frameName: string }
+  desc: "timetable / frame_restored / label"
+  platforms: [web]
+
+timetable__timetable__delete_frame_failed__error:
+  ko-KR: "시간표 프레임 삭제에 실패했습니다."
+  en-US: "Failed to delete timetable frame."
+  ja-JP: "時間割フレームの削除に失敗しました。"
+  zh-Hans: "删除课程表框架失败。"
+  mn-MN: "Хуваарийн хүрээг устгаж чадсангүй."
+  uz-Latn: "Jadval freymini o'chirib bo'lmadi."
+  my-MM: "အချိန်ဇယားဘောင်ကို ဖျက်၍မရခဲ့ပါ။"
+  desc: "timetable / delete_frame_failed / error"
+  platforms: [web]
+
+timetable__timetable__use_delete_timetable_lecture__error:
+  ko-KR: "강의 삭제에 실패했습니다."
+  en-US: "Failed to delete the lecture."
+  ja-JP: "講義の削除に失敗しました。"
+  zh-Hans: "删除课程失败。"
+  mn-MN: "Лекцийг устгаж чадсангүй."
+  uz-Latn: "Ma'ruzani o'chirib bo'lmadi."
+  my-MM: "ဟောပြောချက်ကို ဖျက်၍မရပါ။"
+  desc: "timetable / use_delete_timetable_lecture / error"
+  platforms: [web]
+
+timetable__timetable__use_edit_timetable_lecture_custom__error:
+  ko-KR: "커스텀 강의 수정에 실패했습니다."
+  en-US: "Failed to edit custom lecture."
+  ja-JP: "カスタム講義の編集に失敗しました。"
+  zh-Hans: "自定义课程编辑失败。"
+  mn-MN: "Захиалгат лекцийг засварлаж чадсангүй."
+  uz-Latn: "Maxsus ma'ruzani tahrirlab bo'lmadi."
+  my-MM: "စိတ်ကြိုက်ဟောပြောချက်ကို တည်းဖြတ်၍ မရပါ။"
+  desc: "timetable / use_edit_timetable_lecture_custom / error"
+  platforms: [web]
+
+timetable__timetable__lecture_edited__toast:
+  ko-KR: "강의 수정이 되었습니다."
+  en-US: "The lecture has been edited."
+  ja-JP: "講義を編集しました。"
+  zh-Hans: "课程已编辑。"
+  mn-MN: "Лекцийг засварласан."
+  uz-Latn: "Ma'ruza tahrirlandi."
+  my-MM: "ဟောပြောပွဲကို တည်းဖြတ်ပြီးပါပြီ။"
+  desc: "timetable / lecture_edited / toast"
+  platforms: [web]
+
+timetable__timetable__edit_lecture_failed__error:
+  ko-KR: "강의 수정에 실패했습니다."
+  en-US: "Failed to edit the lecture."
+  ja-JP: "講義の編集に失敗しました。"
+  zh-Hans: "课程编辑失败。"
+  mn-MN: "Лекцийг засварлаж чадсангүй."
+  uz-Latn: "Ma'ruzani tahrirlashda xatolik yuz berdi."
+  my-MM: "ဟောပြောချက်ကို တည်းဖြတ်၍မရပါ။"
+  desc: "timetable / edit_lecture_failed / error"
+  platforms: [web]
+
+timetable__timetable__lecture_info_not_found__error:
+  ko-KR: "강의 정보를 찾을 수 없습니다."
+  en-US: "Lecture information cannot be found."
+  ja-JP: "講義情報が見つかりません。"
+  zh-Hans: "找不到课程信息。"
+  mn-MN: "Лекцийн мэдээлэл олдсонгүй."
+  uz-Latn: "Ma'ruza haqida ma'lumot topilmadi."
+  my-MM: "ဟောပြောပွဲအချက်အလက်တွေကို ရှာမတွေ့ဘူး။"
+  desc: "timetable / lecture_info_not_found / error"
+  platforms: [web]
+
+timetable__timetable__edit_regular_lecture_failed__error:
+  ko-KR: "일반 강의 수정에 실패했습니다."
+  en-US: "Failed to edit the general lecture."
+  ja-JP: "一般講義の編集に失敗しました。"
+  zh-Hans: "普通课程编辑失败。"
+  mn-MN: "Ерөнхий лекцийг засварлаж чадсангүй."
+  uz-Latn: "Umumiy ma'ruzani tahrirlashda xatolik yuz berdi."
+  my-MM: "အထွေထွေဟောပြောပွဲကို တည်းဖြတ်၍မရပါ။"
+  desc: "timetable / edit_regular_lecture_failed / error"
+  platforms: [web]
+
+timetable__timetable__use_get_multi_major_lecture__label:
+  ko-KR: "다전공"
+  en-US: "Multiple majors"
+  ja-JP: "多専攻"
+  zh-Hans: "多个专业"
+  mn-MN: "Олон мэргэжил"
+  uz-Latn: "Bir nechta mutaxassisliklar"
+  my-MM: "မေဂျာများစွာ"
+  desc: "timetable / use_get_multi_major_lecture / label"
+  platforms: [web]
+
+timetable__timetable__use_rollback_lecture__error:
+  ko-KR: "강의 복구에 실패했습니다."
+  en-US: "Failed to recover the lecture."
+  ja-JP: "講義の復元に失敗しました。"
+  zh-Hans: "未能恢复课程内容。"
+  mn-MN: "Лекцийг сэргээж чадсангүй."
+  uz-Latn: "Ma'ruzani tiklab bo'lmadi."
+  my-MM: "ဟောပြောချက်ကို ပြန်လည်ရယူ၍ မရခဲ့ပါ။"
+  desc: "timetable / use_rollback_lecture / error"
+  platforms: [web]
+
+timetable__timetable__use_rollback_timetable_frame__error:
+  ko-KR: "시간표 프레임 복구에 실패했습니다."
+  en-US: "Failed to recover the timetable frame."
+  ja-JP: "時間割フレームの復元に失敗しました。"
+  zh-Hans: "未能恢复课程表框架。"
+  mn-MN: "Хуваарийн хүрээг сэргээж чадсангүй."
+  uz-Latn: "Jadval freymini tiklab bo'lmadi."
+  my-MM: "အချိန်ဇယားဘောင်ကို ပြန်လည်ရယူ၍မရပါ။"
+  desc: "timetable / use_rollback_timetable_frame / error"
+  platforms: [web]
+
+timetable__timetable__use_semester_option_list__label:
+  ko-KR: "{year}년 {semester}"
+  en-US: "{year} {semester}"
+  ja-JP: "{year}年 {semester}"
+  zh-Hans: "{year}年 {semester}"
+  mn-MN: "{year} оны {semester}"
+  uz-Latn: "{year}-yil {semester}"
+  my-MM: "{year} ခုနှစ် {semester}"
+  params: { year: int, semester: string }
+  desc: "timetable / use_semester_option_list / label"
+  platforms: [web]
+
+timetable__timetable__use_timetable_mutation__label:
+  ko-KR: "해당 과목이 삭제되었습니다."
+  en-US: "The subject has been deleted."
+  ja-JP: "その科目が削除されました。"
+  zh-Hans: "该科目已删除。"
+  mn-MN: "Хичээлийг устгасан."
+  uz-Latn: "Fan o'chirildi."
+  my-MM: "ဘာသာရပ်ကို ဖျက်လိုက်ပါပြီ။"
+  desc: "timetable / use_timetable_mutation / label"
+  platforms: [web]
+
+timetable__timetable__use_timetable_mutation__button:
+  ko-KR: "해당 과목이 복구되었습니다."
+  en-US: "The subject has been restored."
+  ja-JP: "その科目が復元されました。"
+  zh-Hans: "该科目已恢复。"
+  mn-MN: "Хичээлийг сэргээсэн."
+  uz-Latn: "Fan qayta tiklandi."
+  my-MM: "ဘာသာရပ်ကို ပြန်လည်ထူထောင်ပြီးပါပြီ။"
+  desc: "timetable / use_timetable_mutation / button"
+  platforms: [web]
+
+timetable__timetable__enter_valid_value__error:
+  ko-KR: "올바른 값을 입력해주세요."
+  en-US: "Please enter the correct value."
+  ja-JP: "正しい値を入力してください。"
+  zh-Hans: "请输入正确值。"
+  mn-MN: "Зөв утгыг оруулна уу."
+  uz-Latn: "Iltimos, to'g'ri qiymatni kiriting."
+  my-MM: "မှန်ကန်သောတန်ဖိုးကို ရိုက်ထည့်ပါ။"
+  desc: "timetable / enter_valid_value / error"
+  platforms: [web]
+
+timetable__timetable__please_login__error:
+  ko-KR: "로그인을 해주세요"
+  en-US: "Please log in."
+  ja-JP: "ログインしてください"
+  zh-Hans: "请登录。"
+  mn-MN: "Нэвтэрнэ үү."
+  uz-Latn: "Iltimos, tizimga kiring."
+  my-MM: "ကျေးဇူးပြု၍ လော့ဂ်အင်ဝင်ပါ။"
+  desc: "timetable / please_login / error"
+  platforms: [web]
+
+timetable__timetable__edit_timetable_frame_failed__error:
+  ko-KR: "시간표 프레임 수정에 실패했습니다."
+  en-US: "Failed to edit the timetable frame."
+  ja-JP: "時間割フレームの編集に失敗しました。"
+  zh-Hans: "课程表框架编辑失败。"
+  mn-MN: "Хуваарийн хүрээг засварлахад алдаа гарлаа."
+  uz-Latn: "Jadval ramkasini tahrirlab bo'lmadi."
+  my-MM: "အချိန်ဇယားဘောင်ကို တည်းဖြတ်၍ မရပါ။"
+  desc: "timetable / edit_timetable_frame_failed / error"
+  platforms: [web]
+
+timetable__timetable__timetable_frame_not_found__error:
+  ko-KR: "시간표 프레임 정보를 찾을 수 없습니다."
+  en-US: "Timetable frame information cannot be found."
+  ja-JP: "時間割フレーム情報が見つかりません。"
+  zh-Hans: "找不到课程表框架信息。"
+  mn-MN: "Хуваарийн хүрээний мэдээлэл олдсонгүй."
+  uz-Latn: "Jadval doirasi haqida ma'lumot topilmadi."
+  my-MM: "အချိန်ဇယားဘောင် အချက်အလက်များကို ရှာမတွေ့ပါ။"
+  desc: "timetable / timetable_frame_not_found / error"
+  platforms: [web]
+
+timetable__timetable__tuesday__label:
+  ko-KR: "화요일"
+  en-US: "Tuesday"
+  ja-JP: "火曜日"
+  zh-Hans: "周二"
+  mn-MN: "Мягмар гараг"
+  uz-Latn: "Seshanba"
+  my-MM: "အင်္ဂါနေ့"
+  desc: "timetable / tuesday / label"
+  platforms: [ios]
+
+timetable__timetable__wednesday__label:
+  ko-KR: "수요일"
+  en-US: "Wednesday"
+  ja-JP: "水曜日"
+  zh-Hans: "周三"
+  mn-MN: "Лхагва гараг"
+  uz-Latn: "Chorshanba"
+  my-MM: "ဗုဒ္ဓဟူးနေ့"
+  desc: "timetable / wednesday / label"
+  platforms: [ios]
+
+timetable__timetable__thursday__label:
+  ko-KR: "목요일"
+  en-US: "Thursday"
+  ja-JP: "木曜日"
+  zh-Hans: "周四"
+  mn-MN: "Пүрэв гараг"
+  uz-Latn: "Payshanba"
+  my-MM: "ကြာသပတေးနေ့"
+  desc: "timetable / thursday / label"
+  platforms: [ios]
+
+timetable__timetable__friday__label:
+  ko-KR: "금요일"
+  en-US: "Friday"
+  ja-JP: "金曜日"
+  zh-Hans: "周五"
+  mn-MN: "Баасан гараг"
+  uz-Latn: "Juma"
+  my-MM: "သောကြာနေ့"
+  desc: "timetable / friday / label"
+  platforms: [ios]
+
+timetable__timetable__edit_frame_button__button:
+  ko-KR: "시간표 수정"
+  en-US: "Edit timetable"
+  ja-JP: "時間割の編集"
+  zh-Hans: "编辑课程表"
+  mn-MN: "Хуваарийн засвар"
+  uz-Latn: "Jadvalni tahrirlash"
+  my-MM: "အချိန်ဇယား တည်းဖြတ်ခြင်း"
+  desc: "timetable / edit_frame_button / button"
+  platforms: [web]
+
+timetable__timetable__edit_frame_button__content_description:
+  ko-KR: "시간표 수정"
+  en-US: "Edit timetable"
+  ja-JP: "時間割の編集"
+  zh-Hans: "编辑课程表"
+  mn-MN: "Хуваарийн засвар"
+  uz-Latn: "Jadvalni tahrirlash"
+  my-MM: "အချိန်ဇယား တည်းဖြတ်ခြင်း"
+  desc: "timetable / edit_frame_button / content_description"
+  platforms: [web]
+
+timetable__common__dialog__negative:
+  ko-KR: "취소"
+  en-US: "Cancel"
+  ja-JP: "キャンセル"
+  zh-Hans: "取消"
+  mn-MN: "Цуцлах"
+  uz-Latn: "Bekor qilish"
+  my-MM: "ပယ်ဖျက်ရန်"
+  desc: "common / dialog / negative"
+  platforms: [web, ios, android]
+
+timetable__common__semester_fall__label:
+  ko-KR: "2학기"
+  en-US: "2nd semester"
+  ja-JP: "2学期"
+  zh-Hans: "第二学期"
+  mn-MN: "2-р семестр"
+  uz-Latn: "2-semestr"
+  my-MM: "ဒုတိယ ဆီမက်စတာ"
+  desc: "common / semester_fall / label"
+  platforms: [web, android]
+
+timetable__common__semester_spring__label:
+  ko-KR: "1학기"
+  en-US: "1st semester"
+  ja-JP: "1学期"
+  zh-Hans: "第一学期"
+  mn-MN: "1-р семестр"
+  uz-Latn: "1-semestr"
+  my-MM: "ပထမ ဆီမက်စတာ"
+  desc: "common / semester_spring / label"
+  platforms: [web, android]
+
+timetable__common__semester_summer__label:
+  ko-KR: "여름학기"
+  en-US: "Summer semester"
+  ja-JP: "夏学期"
+  zh-Hans: "夏季学期"
+  mn-MN: "Зуны семестр"
+  uz-Latn: "Yozgi semestr"
+  my-MM: "နွေရာသီ ဆီမက်စတာ"
+  desc: "common / semester_summer / label"
+  platforms: [web, android]
+
+timetable__common__semester_winter__label:
+  ko-KR: "겨울학기"
+  en-US: "Winter semester"
+  ja-JP: "冬学期"
+  zh-Hans: "冬季学期"
+  mn-MN: "Өвлийн семестр"
+  uz-Latn: "Qishki semestr"
+  my-MM: "ဆောင်းရာသီ ဆီမက်စတာ"
+  desc: "common / semester_winter / label"
+  platforms: [web, android]
