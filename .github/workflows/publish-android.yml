@@ -1,20 +1,14 @@
-name: sync-android
+name: publish-android
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'strings/**'
-      - 'generator/android/*.kts'
-  workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: write
   pull-requests: write
 
 concurrency:
-  group: sync-android
+  group: publish-android
   cancel-in-progress: false
 
 jobs:
