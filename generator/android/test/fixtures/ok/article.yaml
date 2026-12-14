@@ -1,0 +1,69 @@
+test__list__zebra__title:
+  ko-KR: "얼룩말"
+  en-US: "Zebra"
+  desc: "정렬 확인용. apple보다 먼저 적혀 있지만 출력에서는 뒤에 나와야 한다"
+
+test__list__apple__title:
+  ko-KR: "사과"
+  en-US: "Apple"
+  desc: "정렬 확인용"
+
+test__list__hello__title:
+  ko-KR: "안녕하세요"
+  en-US: "Hello"
+  desc: "언어별 폴더에 들어가는지 확인"
+
+test__list__ordering__label:
+  ko-KR: "{name}님 {count}개"
+  en-US: "{count} items for {name}"
+  params: { count: int, name: string }
+  desc: "자리표시자 순서는 params를 따른다"
+
+test__list__types__label:
+  ko-KR: "{a} {b} {c}"
+  en-US: "{c}: {a}, {b}"
+  params: { a: int, b: float, c: string }
+  desc: "자리표시자 타입은 int는 %d, float는 %f, string은 %s"
+
+test__list__escape__label:
+  ko-KR: "it's \"a\" & <b>\n끝"
+  en-US: "it's \"a\" & <b>\nend"
+  desc: "이스케이프 확인"
+
+test__list__percent__format:
+  ko-KR: "{n}%"
+  en-US: "{n}%"
+  params: { n: int }
+  desc: "params가 있으면 %는 %%"
+
+test__list__discount__label:
+  ko-KR: "50% 할인"
+  en-US: "50% off"
+  desc: "params가 없으면 %는 그대로이고 formatted=false"
+
+test__list__at__label:
+  ko-KR: "@home"
+  en-US: "@home"
+  desc: "줄 첫머리 @"
+
+test__list__question__label:
+  ko-KR: "?도움"
+  en-US: "?help"
+  desc: "줄 첫머리 ?"
+
+test__list__iosonly__title:
+  ko-KR: "iOS 전용"
+  en-US: "iOS only"
+  desc: "iOS에만 있는 키는 Android 출력에서 빠진다"
+  platforms: [ios]
+
+test__list__androidonly__title:
+  ko-KR: "Android 전용"
+  en-US: "Android only"
+  desc: "Android에 있는 키는 들어간다"
+  platforms: [android]
+
+test__list__fallback__title:
+  ko-KR: "대체"
+  en-US: ""
+  desc: "번역이 비어 있거나 없으면 한국어로 채우고 경고한다"
