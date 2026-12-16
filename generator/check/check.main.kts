@@ -1,5 +1,5 @@
 @file:DependsOn("org.yaml:snakeyaml:2.3")
-@file:Import("../android/config.main.kts")
+@file:Import("../common/common.main.kts")
 
 // strings/*.yaml이 규칙에 맞는지 검사한다. 플랫폼과 상관없이 모든 키를 본다.
 //

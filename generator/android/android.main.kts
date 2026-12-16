@@ -1,4 +1,5 @@
 @file:DependsOn("org.yaml:snakeyaml:2.3")
+@file:Import("../common/common.main.kts")
 @file:Import("config.main.kts")
 
 // strings의 yaml을 Android 언어별 strings.xml로 바꾼다. yaml마다 따로 만든다.
@@ -79,7 +80,7 @@ fun convert(key: String, text: String, params: Map<String, String>): String {
         val kind = params[name] ?: throw StringsException("$key: {$name}가 params에 없습니다")
         val type = ParamType.fromYaml(kind)
             ?: throw StringsException("$key: params ${name}의 타입 ${kind}은(는) ${ParamType.values().joinToString(", ") { it.yamlName }}만 가능합니다")
-        out.append("%${names.indexOf(name) + 1}\$${type.androidFormat}")
+        out.append("%${names.indexOf(name) + 1}\$${androidFormatFor(type.yamlName)}")
         last = m.range.last + 1
     }
     out.append(literal(text.substring(last), params.isNotEmpty()))
@@ -146,7 +147,7 @@ fun build(entries: Map<String, Map<String, Any?>>): BuildResult {
 
 fun write(outputs: Map<Language, String>, resDir: File) {
     for ((lang, xml) in outputs) {
-        val folder = File(resDir, lang.resFolder)
+        val folder = File(resDir, resFolderFor(lang.code))
         folder.mkdirs()
         File(folder, FILE_NAME).writeText(xml, Charsets.UTF_8)
     }

@@ -1,35 +1,28 @@
-// android.main.kts의 설정값. 언어, 파라미터 타입, 경로 매핑을 여기서 고친다.
+// android.main.kts의 설정값. Android 전용 값(리소스 폴더, 포맷 문자, 경로 매핑)을 여기서 고친다.
+// 언어, params 타입, 자리표시자 형식은 ../common/common.main.kts에 있다.
+// (스크립트끼리는 서로의 타입을 이어받지 못해서, 여기서는 언어 코드와 타입 이름 문자열로 매핑한다.)
 
 val PLATFORM = "android"
 val FILE_NAME = "strings.xml"
 
-// 언어 코드와 Android 리소스 폴더. 한국어가 기본(values)이다.
-enum class Language(val code: String, val resFolder: String) {
-    KO("ko-KR", "values"),
-    EN("en-US", "values-en"),
-    JA("ja-JP", "values-ja"),
-    ZH("zh-Hans", "values-b+zh+Hans"),
-    MN("mn-MN", "values-mn"),
-    UZ("uz-Latn", "values-b+uz+Latn"),
-    MY("my-MM", "values-my");
-
-    companion object {
-        fun fromCode(code: String): Language? = values().firstOrNull { it.code == code }
-    }
+// 언어 코드별 Android 리소스 폴더. 한국어가 기본(values)이다. common에 언어를 추가하면 여기도 추가한다.
+fun resFolderFor(langCode: String): String = when (langCode) {
+    "ko-KR" -> "values"
+    "en-US" -> "values-en"
+    "ja-JP" -> "values-ja"
+    "zh-Hans" -> "values-b+zh+Hans"
+    "mn-MN" -> "values-mn"
+    "uz-Latn" -> "values-b+uz+Latn"
+    "my-MM" -> "values-my"
+    else -> throw IllegalStateException("$langCode: Android 리소스 폴더가 정해지지 않았습니다. config.main.kts의 resFolderFor에 추가하세요")
 }
 
-// 번역이 없을 때 대신 쓰는 원본 언어
-val SOURCE_LANGUAGE = Language.KO
-
-// params의 타입 이름과 Android 포맷 문자
-enum class ParamType(val yamlName: String, val androidFormat: String) {
-    INT("int", "d"),
-    FLOAT("float", "f"),
-    STRING("string", "s");
-
-    companion object {
-        fun fromYaml(name: String): ParamType? = values().firstOrNull { it.yamlName == name }
-    }
+// params 타입 이름별 Android 포맷 문자. common에 타입을 추가하면 여기도 추가한다.
+fun androidFormatFor(yamlName: String): String = when (yamlName) {
+    "int" -> "d"
+    "float" -> "f"
+    "string" -> "s"
+    else -> throw IllegalStateException("$yamlName: Android 포맷 문자가 정해지지 않았습니다. config.main.kts의 androidFormatFor에 추가하세요")
 }
 
 val STORE_ROOT = "generated/android"
@@ -57,6 +50,4 @@ fun resDirFor(name: String): String? = when (name) {
     else -> null
 }
 
-val PLACEHOLDER = Regex("""\{(\w+)\}""")
 val RESOURCE_NAME = Regex("""[a-z][a-z0-9_]*""")
-val META_FIELDS = setOf("params", "desc", "platforms")
