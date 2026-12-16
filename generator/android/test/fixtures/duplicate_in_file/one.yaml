@@ -1,0 +1,7 @@
+test__list__dup__title:
+  ko-KR: "첫째"
+  desc: "파일 안 중복 키"
+
+test__list__dup__title:
+  ko-KR: "둘째"
+  desc: "파일 안 중복 키"

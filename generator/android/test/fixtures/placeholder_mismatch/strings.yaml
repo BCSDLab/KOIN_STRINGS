@@ -1,0 +1,5 @@
+test__list__count__label:
+  ko-KR: "{n}개"
+  en-US: "items"
+  params: { n: int }
+  desc: "영어에 자리표시자가 없다"

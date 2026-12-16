@@ -10,6 +10,8 @@ KOIN_STRINGS/
 │  └─ common.yaml
 ├─ glossary.md         키에 쓰는 단어 목록과 표기 규칙
 ├─ generator/          YAML에서 플랫폼 파일을 만드는 생성기
+├─ generated/          생성기가 만든 플랫폼 파일. 직접 고치지 않음
+│  └─ android/<영역>/values*/strings.xml
 └─ .github/workflows/  PR 검사와 플랫폼 레포 자동 PR
 ```
 

@@ -1,0 +1,80 @@
+name: check
+
+on:
+  pull_request:
+    paths:
+      - 'strings/**'
+
+jobs:
+  # 바뀐 yaml을 한 번만 찾아서 다른 job에 넘긴다.
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      count: ${{ steps.diff.outputs.count }}
+      files: ${{ steps.diff.outputs.files }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - id: diff
+        run: |
+          files=$(git diff --name-only --diff-filter=d "${{ github.event.pull_request.base.sha }}" HEAD -- 'strings/*.yaml' | tr '\n' ' ')
+          echo "count=$(echo "$files" | wc -w)" >> "$GITHUB_OUTPUT"
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+          echo "변경된 yaml: $files"
+
+  # 플랫폼과 상관없는 문구 검증
+  validate:
+    needs: changes
+    if: needs.changes.outputs.count != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Kotlin 설치
+        run: |
+          curl -fsSL -o kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v1.9.0/kotlin-compiler-1.9.0.zip
+          unzip -q kotlin.zip -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/kotlinc/bin" >> "$GITHUB_PATH"
+
+      - name: 문구 검증
+        env:
+          FILES: ${{ needs.changes.outputs.files }}
+        run: |
+          args=()
+          for f in $FILES; do args+=(--strings "$f"); done
+          kotlin generator/check/check.main.kts "${args[@]}"
+
+  # Android 전용: yaml이 strings.xml로 오류 없이 변환되는지 확인
+  android:
+    needs: changes
+    if: needs.changes.outputs.count != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Kotlin 설치
+        run: |
+          curl -fsSL -o kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v1.9.0/kotlin-compiler-1.9.0.zip
+          unzip -q kotlin.zip -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/kotlinc/bin" >> "$GITHUB_PATH"
+
+      - name: 시험 생성
+        env:
+          FILES: ${{ needs.changes.outputs.files }}
+        run: |
+          args=()
+          for f in $FILES; do args+=(--strings "$f"); done
+          # --android-out을 줘야 KOIN_ANDROID 경로 매핑(resDirFor) 누락도 함께 검사된다.
+          kotlin generator/android/android.main.kts "${args[@]}" --out "$RUNNER_TEMP/store-out" --android-out "$RUNNER_TEMP/android-out"
