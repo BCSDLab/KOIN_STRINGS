@@ -97,17 +97,51 @@ fun paramsOf(key: String, entry: Map<String, Any?>): Map<String, String> {
     return raw.entries.associate { it.key.toString() to it.value.toString() }
 }
 
-// 한 yaml 파일의 항목으로 언어별 xml 문자열, 경고, 만든 키 수를 돌려준다.
+// 이 항목이 Android용인지. platforms가 없으면 모든 플랫폼이다. platformsError를 통과한 항목에만 쓴다.
+fun targetsAndroid(entry: Map<String, Any?>): Boolean =
+    "platforms" !in entry || PLATFORM in (entry["platforms"] as List<*>)
+
+// config.main.kts가 common의 언어와 params 타입을 모두 다루는지 확인한다.
+fun configErrors(): List<String> =
+    Language.values().mapNotNull { runCatching { resFolderFor(it.code) }.exceptionOrNull()?.message } +
+        ParamType.values().mapNotNull { runCatching { androidFormatFor(it.yamlName) }.exceptionOrNull()?.message }
+
+// 변환 전에 하는 Android 전용 검사. 오류를 모아서 돌려준다. 플랫폼 무관 검사는 check.main.kts가 맡는다.
+//   - platforms 값 (생성기를 check 없이 돌려도 조용히 빠지지 않게 한다)
+//   - Android에 쓸 키의 리소스 이름
+//   - --android-out을 줬을 때 영역 이름의 KOIN_ANDROID 경로 매핑
+fun checkAndroid(name: String, entries: Map<String, Map<String, Any?>>, needResDir: Boolean): List<String> {
+    val errors = mutableListOf<String>()
+    var targeted = 0
+    for (key in entries.keys.sorted()) {
+        val entry = entries.getValue(key)
+        if ("platforms" in entry) {
+            val error = platformsError(entry["platforms"])
+            if (error != null) {
+                errors.add("$name.yaml: $key: $error")
+                continue
+            }
+        }
+        if (!targetsAndroid(entry)) continue
+        targeted++
+        if (!RESOURCE_NAME.matches(key)) {
+            errors.add("$name.yaml: $key: Android 리소스 이름은 소문자·숫자·밑줄만 쓰고 소문자로 시작해야 합니다")
+        }
+    }
+    // Android에 쓸 키가 없으면 만들지 않으므로 경로도 필요 없다.
+    if (needResDir && targeted > 0 && resDirFor(name) == null) {
+        errors.add("$name.yaml: 출력 경로가 정해지지 않았습니다. config.main.kts의 resDirFor에 추가하세요")
+    }
+    return errors
+}
+
+// checkAndroid를 통과한 yaml 한 파일의 항목으로 언어별 xml 문자열, 경고, 만든 키 수를 돌려준다.
 fun build(entries: Map<String, Map<String, Any?>>): BuildResult {
     val warnings = mutableListOf<String>()
     val keys = mutableListOf<String>()
     for (key in entries.keys.sorted()) {
         val entry = entries.getValue(key)
-        if (!RESOURCE_NAME.matches(key)) {
-            throw StringsException("$key: Android 리소스 이름은 소문자·숫자·밑줄만 쓰고 소문자로 시작해야 합니다")
-        }
-        val platforms = entry["platforms"]
-        if (platforms != null && (platforms !is List<*> || PLATFORM !in platforms)) continue
+        if (!targetsAndroid(entry)) continue
         val ko = entry[SOURCE_LANGUAGE.code]
         if (ko !is String || ko.isBlank()) throw StringsException("$key: ${SOURCE_LANGUAGE.code}이 비어 있습니다")
         for (field in entry.keys) {
@@ -184,7 +218,15 @@ val files = try {
     die(e.message ?: "")
 }
 
-// 모든 파일을 먼저 확인하고, 문제가 없을 때만 쓴다. 중간에 오류가 나도 일부만 쓰이지 않는다.
+// 1단계: Android 전용 검사를 모두 돌려 오류를 모아서 알린다. 하나라도 있으면 아무것도 쓰지 않고 멈춘다.
+val checkErrors = configErrors() + files.flatMap { (name, entries) -> checkAndroid(name, entries, androidOut != null) }
+if (checkErrors.isNotEmpty()) {
+    System.err.println("오류 ${checkErrors.size}개")
+    checkErrors.forEach { System.err.println("  - $it") }
+    exitProcess(1)
+}
+
+// 2단계: 변환한다. 모든 파일을 먼저 변환하고, 문제가 없을 때만 쓴다. 중간에 오류가 나도 일부만 쓰이지 않는다.
 class Plan(val name: String, val result: BuildResult, val androidDir: String?)
 
 val planned = mutableListOf<Plan>()
@@ -195,10 +237,7 @@ for ((name, entries) in files) {
         die("$name.yaml: ${e.message}")
     }
     if (result.keyCount == 0) continue // Android에 쓸 키가 없으면 만들지 않는다
-    // 매핑 누락은 --android-out을 줬을 때만 오류다.
-    val androidDir = if (androidOut == null) null else resDirFor(name)
-        ?: die("$name.yaml: 출력 경로가 정해지지 않았습니다. config.main.kts의 resDirFor에 추가하세요")
-    planned.add(Plan(name, result, androidDir))
+    planned.add(Plan(name, result, if (androidOut == null) null else resDirFor(name)))
 }
 
 var keyCount = 0

@@ -12,6 +12,7 @@
 //   2. ko-KR이 비어 있지 않다
 //   3. params의 타입이 int, float, string 중 하나다
 //   4. 모든 언어의 {자리표시자}가 params와 같다
+//   5. platforms가 있으면 web, ios, android 중 하나 이상을 담은 목록이다
 // 오류가 있으면 모두 모아서 출력하고 종료 코드 1로 끝난다.
 
 import org.yaml.snakeyaml.LoaderOptions
@@ -92,6 +93,11 @@ for (file in files) {
         if (ko !is String || ko.isBlank()) {
             errors.add("$where: ${SOURCE_LANGUAGE.code}이 비어 있습니다")
             continue
+        }
+
+        // 5. platforms 값
+        if ("platforms" in entry) {
+            platformsError(entry["platforms"])?.let { errors.add("$where: $it") }
         }
 
         // 3. params 타입

@@ -112,23 +112,40 @@ check("14. yaml 파일 하나만 지정하면 그 파일만 변환함",
         !File(onlyArticle.outDir, busRes).exists()) { "exit=${onlyArticle.exit}\n${onlyArticle.out}\n${onlyArticle.err}" }
 
 println("\n오류 입력")
-fun errorCase(label: String, fixture: String, vararg expected: String) {
-    val r = run(fixture)
+// android=false는 경로 매핑 검사를 빼고 그 밖의 오류만 보려는 케이스에 쓴다. (fixture의 영역 이름이 resDirFor에 없다)
+fun errorCase(label: String, fixture: String, vararg expected: String, android: Boolean = true) {
+    val r = run(fixture, android = android)
     check(label, r.exit == 1 && expected.all { it in r.err }) { "exit=${r.exit}\n${r.err}" }
 }
 errorCase("15. 한 파일 안에서 같은 키가 두 번 나옴", "duplicate_in_file", "같은 파일 안에서 키가 중복", "test__list__dup__title", "one.yaml")
 
-errorCase("16. 언어 간 자리표시자 불일치", "placeholder_mismatch", "test__list__count__label", "en-US")
+errorCase("16. 언어 간 자리표시자 불일치", "placeholder_mismatch", "test__list__count__label", "en-US", android = false)
 
 errorCase("17. 잘못된 리소스 이름", "bad_name", "Bad-Key")
 
 errorCase("18. yaml이 없는 폴더", "empty", "yaml 파일이 없습니다")
 
-errorCase("19. params에 없는 자리표시자", "unknown_placeholder", "test__list__unknown__label", "ko-KR")
+errorCase("19. params에 없는 자리표시자", "unknown_placeholder", "test__list__unknown__label", "ko-KR", android = false)
 
 errorCase("20. 출력 경로가 정해지지 않은 yaml 이름", "unmapped", "misc.yaml", "출력 경로가 정해지지 않았습니다")
 
 errorCase("21. 없는 경로나 yaml이 아닌 파일을 지정", "empty/.gitkeep", "yaml 파일이나 폴더로 읽을 수 없습니다")
+
+errorCase("26. platforms가 목록이 아님(문자열)", "bad_platforms/string.yaml", "test__list__x__title", "platforms는")
+errorCase("27. platforms가 비어 있음(null)", "bad_platforms/null.yaml", "test__list__x__title", "platforms는")
+errorCase("28. platforms가 빈 목록", "bad_platforms/empty.yaml", "test__list__x__title", "platforms는")
+errorCase("29. platforms 값의 대소문자 오류", "bad_platforms/case.yaml", "Android", "쓸 수 없는 값")
+errorCase("30. platforms에 문자열이 아닌 값", "bad_platforms/nonstring.yaml", "쓸 수 없는 값")
+errorCase("31. platforms에 같은 값이 두 번", "bad_platforms/dup.yaml", "두 번")
+
+val iosBadName = run("ios_bad_name", android = false)
+check("32. android가 없는 키는 Android 이름 규칙을 검사하지 않음",
+    iosBadName.exit == 0 && "test__list__ok__title" in iosBadName.storeXml("strings", "values")) { "exit=${iosBadName.exit}\n${iosBadName.err}" }
+
+val multi = run("multi_errors", android = false)
+check("33. Android 전용 검사 오류를 모아서 한꺼번에 알리고 아무것도 쓰지 않음",
+    multi.exit == 1 && "오류 3개" in multi.err && "Bad-One" in multi.err && "Bad_Two" in multi.err &&
+        "test__list__x__title" in multi.err && !File(multi.storeDir, "generated").exists()) { "exit=${multi.exit}\n${multi.err}" }
 
 println("\n이 저장소 보관용 출력 (--out)과 --android-out")
 val storeOnly = run("ok", android = false)

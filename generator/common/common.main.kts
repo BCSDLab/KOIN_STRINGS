@@ -32,5 +32,18 @@ enum class ParamType(val yamlName: String) {
 
 val PLACEHOLDER = Regex("""\{(\w+)\}""")
 
+// platforms에 쓸 수 있는 플랫폼 이름
+val PLATFORMS = listOf("web", "ios", "android")
+
+// platforms 값이 올바르면 null, 아니면 오류 사유를 돌려준다. platforms 키가 없는 경우는 호출하기 전에 걸러 낸다.
+fun platformsError(value: Any?): String? {
+    val allowed = PLATFORMS.joinToString(", ")
+    if (value !is List<*> || value.isEmpty()) return "platforms는 [$allowed] 중 하나 이상을 담은 목록이어야 합니다 (현재: $value)"
+    val invalid = value.filter { it !is String || it !in PLATFORMS }
+    if (invalid.isNotEmpty()) return "platforms에 쓸 수 없는 값이 있습니다: $invalid ($allowed 만 가능합니다)"
+    if (value.toSet().size != value.size) return "platforms에 같은 값이 두 번 있습니다: $value"
+    return null
+}
+
 // 항목에 언어 코드 말고 쓸 수 있는 필드
 val META_FIELDS = setOf("params", "desc", "platforms")

@@ -52,8 +52,9 @@ jobs:
           kotlin generator/check/check.main.kts "${args[@]}"
 
   # Android 전용: yaml이 strings.xml로 오류 없이 변환되는지 확인
+  # validate를 통과한 뒤에만 돈다.
   android:
-    needs: changes
+    needs: [changes, validate]
     if: needs.changes.outputs.count != '0'
     runs-on: ubuntu-latest
     steps:
