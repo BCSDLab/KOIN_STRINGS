@@ -7,6 +7,7 @@ on:
     paths:
       - 'strings/**'
       - 'generator/android/*.kts'
+      - 'generator/common/*.kts'
   workflow_dispatch:
     inputs:
       platform:
