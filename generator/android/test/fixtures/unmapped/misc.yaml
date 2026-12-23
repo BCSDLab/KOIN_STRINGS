@@ -1,0 +1,4 @@
+test__misc__other__title:
+  ko-KR: "기타"
+  en-US: "Misc"
+  desc: "resDirFor에 없는 이름의 파일은 오류가 난다"

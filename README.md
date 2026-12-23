@@ -10,6 +10,8 @@ KOIN_STRINGS/
 │  └─ common.yaml
 ├─ glossary.md         키에 쓰는 단어 목록과 표기 규칙
 ├─ generator/          YAML에서 플랫폼 파일을 만드는 생성기
+├─ generated/          생성기가 만든 플랫폼 파일. 직접 고치지 않음
+│  └─ android/<영역>/values*/strings.xml
 └─ .github/workflows/  PR 검사와 플랫폼 레포 자동 PR
 ```
 
@@ -34,7 +36,7 @@ recruitment_list_elapsed_minutes:
 | 다른 언어 코드 | 아니요 | 비어 있으면 한국어를 보여줍니다 |
 | `desc` | 예 | 어느 화면의 어떤 문구인지 |
 | `params` | 자리표시자가 있을 때 | 이름과 타입(`int`, `string`). 적은 순서가 플랫폼 파일의 위치 번호가 됩니다 |
-| `platforms` | 아니요 | 적용 플랫폼. 없으면 세 플랫폼 모두 |
+| `platforms` | 아니요 | 적용 플랫폼. `web`, `ios`, `android` 중 하나 이상을 목록으로 적습니다. `platforms` 필드가 없으면 세 플랫폼 모두에 적용됩니다. 필드를 쓰고 값이 비었거나 목록이 아니면 오류입니다 |
 
 ## 키 규칙
 

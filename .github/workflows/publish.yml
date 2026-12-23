@@ -1,0 +1,27 @@
+name: publish
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'strings/**'
+      - 'generator/android/*.kts'
+      - 'generator/common/*.kts'
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: '실행할 플랫폼'
+        type: choice
+        options:
+          - all
+          - android
+        default: all
+
+jobs:
+  android:
+    if: github.event_name != 'workflow_dispatch' || inputs.platform == 'all' || inputs.platform == 'android'
+    uses: ./.github/workflows/publish-android.yml
+    permissions:
+      contents: write
+      pull-requests: write

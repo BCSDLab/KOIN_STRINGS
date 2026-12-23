@@ -1,0 +1,50 @@
+name: publish-android
+
+on:
+  workflow_call:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: publish-android
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Kotlin 설치
+        run: |
+          curl -fsSL -o kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v1.9.0/kotlin-compiler-1.9.0.zip
+          unzip -q kotlin.zip -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/kotlinc/bin" >> "$GITHUB_PATH"
+
+      # 지운 영역의 옛 파일이 남지 않게 먼저 비운다.
+      - name: 생성
+        run: |
+          rm -rf generated/android
+          kotlin generator/android/android.main.kts --strings strings --out .
+
+      - name: PR 만들기
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: bot/generated-android
+          base: main
+          add-paths: generated/android
+          commit-message: 'chore: Android 문자열 생성물 갱신'
+          title: 'chore: Android 문자열 생성물 갱신'
+          body: |
+            `strings/`의 원본에서 다시 만든 Android 문자열입니다. 직접 고치지 말고 원본을 고치세요.
+
+            - 생성 위치: `generated/android/<영역>/values*/strings.xml`
+            - KOIN_ANDROID 반영은 아직 자동화하지 않았습니다.
+          delete-branch: true

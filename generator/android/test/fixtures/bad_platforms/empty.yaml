@@ -1,0 +1,4 @@
+test__list__x__title:
+  ko-KR: "값 오류"
+  desc: "platforms 값 검증"
+  platforms: []

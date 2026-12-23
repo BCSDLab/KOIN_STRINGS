@@ -1,0 +1,8 @@
+Bad-Key:
+  ko-KR: "iOS 전용"
+  desc: "iOS에만 있는 키는 Android 이름 규칙을 검사하지 않는다"
+  platforms: [ios]
+
+test__list__ok__title:
+  ko-KR: "정상"
+  desc: "Android 키"

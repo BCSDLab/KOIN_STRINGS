@@ -1,0 +1,12 @@
+Bad-One:
+  ko-KR: "하나"
+  desc: "오류 모으기"
+
+Bad_Two:
+  ko-KR: "둘"
+  desc: "오류 모으기"
+
+test__list__x__title:
+  ko-KR: "셋"
+  desc: "오류 모으기"
+  platforms: android
