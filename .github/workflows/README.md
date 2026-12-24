@@ -1,23 +1,31 @@
 # workflows
 
-PR 검사와 플랫폼 레포 자동 PR 워크플로를 둡니다.
+PR 검사와 이 저장소의 플랫폼별 생성물 갱신 PR 워크플로를 둡니다. 플랫폼 저장소로 PR을 보내지는 않습니다.
 
-## 워크플로
+## PR 검사
 
-- `check.yml`: `strings/`가 바뀐 PR에서 바뀐 yaml만 검사합니다.
-  - `validate`: 같은 파일 안의 중복 키, `ko-KR`이 비어 있는지, `params` 타입, 언어별 자리표시자가 `params`와 같은지, `platforms` 값
-  - `android`: `validate`를 통과한 뒤에만 돕니다. Android 전용 검사(리소스 이름, KOIN_ANDROID 경로 매핑 누락)를 먼저 모두 돌리고, 통과하면 오류 없이 변환되는지 확인합니다.
-- `publish.yml`: `main` 머지나 수동 실행으로 시작하고, 플랫폼별 워크플로를 호출합니다. 수동 실행에서는 `platform`으로 실행할 플랫폼을 고릅니다.
-  - `publish-android.yml`: Android 문자열을 다시 만들어 `generated/android/`에 PR로 올립니다. 저장소 설정에서 "Allow GitHub Actions to create and approve pull requests"를 켜야 PR이 만들어집니다.
+`check.yml`은 `strings/**`, `generator/web/**`, `generator/common/**`, `.github/workflows/check.yml`이 바뀐 PR에서 실행합니다.
+
+- `web`: Node.js 22, Java 17, Kotlin 1.9.0을 설치하고 `generator/web`의 `npm ci`, `npm test`, `npm run test:common`을 실행한 뒤 모든 `strings/*.yaml`, `strings/*.yml`을 실제로 변환합니다. `npm test`는 Node 전용 단위 검사이고, `test:common`은 Kotlin으로 공통 규칙을 한 번 내보내 실제 언어·원본 언어·타입·플랫폼·메타 필드와 웹 생성기의 출력 및 검증을 대조합니다. 웹 출력 언어는 공통 언어 중 `ko-KR`, `en-US` 두 개만 사용합니다. 로컬 연동 검사에도 Java 17과 Kotlin 1.9.0의 `kotlin` 명령이 필요하며, 첫 실행에는 SnakeYAML 의존성을 내려받습니다. 생성 결과는 `$RUNNER_TEMP/web-out`에만 씁니다. 다른 job에 의존하지 않으므로 YAML 변경이 없는 공통 규칙·생성기·설정·테스트 PR에서도 실행합니다.
+- `changes`: 삭제되지 않은 변경 `strings/*.yaml` 목록을 구합니다. `.yml`은 기존 Android 검사 대상이 아닙니다.
+- `validate`: 변경된 `.yaml`이 있을 때만 같은 파일 안의 중복 키, `ko-KR` 공백, `params` 타입, 언어별 자리표시자와 `params` 일치, `platforms` 값을 검사합니다.
+- `android`: 변경된 `.yaml`이 있고 `validate`를 통과한 뒤에만 실행합니다. Android 리소스 이름과 KOIN_ANDROID 경로 매핑을 검사하고 임시 경로에 시험 생성합니다.
+
+## 생성물 갱신
+
+`publish.yml`은 `strings/**`, `generator/android/*.kts`, `generator/common/*.kts`가 `main`에 반영되면 기존 Android 재사용 워크플로를 호출합니다. 수동 실행에서는 `platform`으로 `all`(기본값), `android`를 고릅니다.
+
+- `publish-android.yml`: Kotlin 생성기로 `generated/android/`를 비운 뒤 다시 만듭니다. `bot/generated-android` → `main` PR에는 해당 경로의 변경만 담습니다.
+- 웹 생성물 갱신 자동 PR은 화면 리소스화 이후 연결합니다. 현재 웹은 PR 검사만 수행합니다.
+
+Android 생성물 PR을 만들려면 저장소 **Settings → Actions → General → Workflow permissions**에서 **Allow GitHub Actions to create and approve pull requests**를 켜야 합니다. 조직 정책에서 PR 생성을 막으면 관리자 설정 변경이 필요합니다. 자동 승인·자동 머지는 하지 않습니다.
+
+BCSD_united, KOIN_iOS, KOIN_ANDROID로의 반영이나 해당 저장소에 PR 만들기는 아직 자동화하지 않았습니다.
 
 ## TODO
 
-- [ ] `check.yml`: PR마다 아래를 검사
-  - [ ] 키가 `glossary.md` 단어 목록을 따르는지
-  - [ ] 여러 파일에 같은 키가 있는지
-  - [x] 언어별 자리표시자 이름·개수가 같은지, `params`에 타입이 있는지
-  - [x] `ko-KR`이 비어 있지 않은지
-  - [ ] `desc`가 비어 있지 않은지
-  - [ ] 번역이 빈 키 목록을 경고로 알리기
-- [ ] `publish.yml`: 머지되면 생성기를 돌려 BCSD_united, KOIN_iOS, KOIN_ANDROID에 자동 PR 보내기
-- [ ] 플랫폼 레포에 PR을 만들 수 있는 토큰이나 GitHub App 정하기
+- [ ] 키가 `glossary.md` 단어 목록을 따르는지 검사
+- [ ] 공통 검사에서 `desc`가 비어 있지 않은지 검사
+- [ ] 번역이 빈 키 목록을 경고로 알리기
+- [ ] 웹 화면 리소스화 이후 생성물 갱신 자동 PR 연결
+- [ ] 플랫폼 저장소 반영 규칙과 PR을 만들 토큰 또는 GitHub App 정하기

@@ -4,8 +4,48 @@ on:
   pull_request:
     paths:
       - 'strings/**'
+      - 'generator/web/**'
+      - 'generator/common/**'
+      - '.github/workflows/check.yml'
 
 jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: generator/web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: generator/web/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Kotlin 설치
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/kotlin.zip" https://github.com/JetBrains/kotlin/releases/download/v1.9.0/kotlin-compiler-1.9.0.zip
+          unzip -q "$RUNNER_TEMP/kotlin.zip" -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/kotlinc/bin" >> "$GITHUB_PATH"
+
+      - name: 의존성 설치
+        run: npm ci
+
+      - name: Web 생성기 테스트
+        run: npm test
+
+      - name: 공통 규칙 Web 연동 테스트
+        run: npm run test:common
+
+      - name: Web 시험 생성
+        run: npm run generate:web -- --output "$RUNNER_TEMP/web-out"
+
   # 바뀐 yaml을 한 번만 찾아서 다른 job에 넘긴다.
   changes:
     runs-on: ubuntu-latest

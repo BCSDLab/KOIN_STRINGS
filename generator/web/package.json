@@ -1,0 +1,12 @@
+{
+  "name": "@bcsdlab/koin-strings-web-generator",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "generate:web": "node web.mjs",
+    "test": "node --test web.test.mjs",
+    "test:common": "node --test common.test.mjs"
+  },
+  "dependencies": { "yaml": "^2.8.2" }
+}
