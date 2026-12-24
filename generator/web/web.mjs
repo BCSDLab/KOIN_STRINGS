@@ -16,24 +16,25 @@ function fail(context, message) {
   throw new Error(`${context}: ${message}`);
 }
 
-function normalizeText(text, context, declaredParams, inferredParams) {
+function validateText(text, context, params) {
+  if (/\[[a-zA-Z_][^\]\n]*:/.test(text)) {
+    fail(context, 'Typed placeholders are not supported; use {name} with params');
+  }
   const occurrences = new Map();
-  const normalized = text.replace(/\[([^\[\]\n]*:[^\[\]\n]*)\]|\{([^{}]*)\}/g, (_, typed, untyped) => {
-    const [name, type, ...extra] = typed === undefined ? [untyped, declaredParams[untyped]] : typed.split(':');
-    if (!parameterNamePattern.test(name) || !parameterTypes.has(type) || extra.length) {
-      fail(context, `Invalid placeholder ${JSON.stringify(typed ?? untyped)}; use [name:int|float|string] or {name} with params`);
+  const literal = text.replace(/\{([^{}]*)\}/g, (_, name) => {
+    if (!parameterNamePattern.test(name) || !Object.hasOwn(params, name)) {
+      fail(context, `Invalid or undeclared placeholder ${JSON.stringify(name)}; use {name} with params`);
     }
-    if (Object.hasOwn(declaredParams, name) && declaredParams[name] !== type) fail(context, `Conflicting type for ${name}`);
-    if (inferredParams.has(name) && inferredParams.get(name) !== type) fail(context, `Conflicting type for ${name}`);
-    inferredParams.set(name, type);
     occurrences.set(name, (occurrences.get(name) ?? 0) + 1);
-    return `{${name}}`;
+    return '';
   });
-  if (/[{}]/.test(normalized.replace(/\{[a-z][a-z0-9_]*\}/g, ''))) fail(context, 'Malformed placeholder braces');
-  if (/\[[a-zA-Z_][^\]\n]*:/.test(normalized)) fail(context, 'Malformed typed placeholder');
+  if (/[{}]/.test(literal)) fail(context, 'Malformed placeholder braces');
+  for (const name of Object.keys(params)) {
+    if (!occurrences.has(name)) fail(context, `Unused parameter ${name}`);
+  }
   const sortedNames = [...occurrences.keys()].sort();
   const signature = JSON.stringify(sortedNames.map(name => [name, occurrences.get(name)]));
-  return { text: normalized, signature };
+  return { text, signature };
 }
 
 function validateEntry(entry, context) {
@@ -57,7 +58,6 @@ function validateEntry(entry, context) {
     if (new Set(platforms).size !== platforms.length) fail(context, 'platforms must not contain duplicates');
   }
 
-  const inferredParams = new Map();
   const texts = new Map();
   for (const [field, value] of Object.entries(entry)) {
     if (['desc', 'params', 'platforms'].includes(field)) continue;
@@ -65,16 +65,13 @@ function validateEntry(entry, context) {
     if (value === null || value === '') continue;
     if (typeof value !== 'string') fail(context, `${field} must be a string`);
     if (!value.trim()) continue;
-    texts.set(field, normalizeText(value, `${context} / ${field}`, declaredParams, inferredParams));
+    texts.set(field, validateText(value, `${context} / ${field}`, declaredParams));
   }
   const korean = texts.get('ko-KR');
   for (const [locale, text] of texts) {
     if (text.signature !== korean.signature) fail(context, `${locale} placeholder names or counts differ from ko-KR`);
   }
-  for (const name of Object.keys(declaredParams)) {
-    if (!inferredParams.has(name)) fail(context, `Unused parameter ${name}`);
-  }
-  return { texts, params: inferredParams };
+  return { texts, params: new Map(Object.entries(declaredParams)) };
 }
 
 function readEntries(sources) {

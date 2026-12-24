@@ -4,9 +4,9 @@ PR 검사와 이 저장소의 플랫폼별 생성물 갱신 PR 워크플로를 �
 
 ## PR 검사
 
-`check.yml`은 `strings/**`, `generator/web/**`, `.github/workflows/check.yml`이 바뀐 PR에서 실행합니다.
+`check.yml`은 `strings/**`, `generator/web/**`, `generator/common/**`, `.github/workflows/check.yml`이 바뀐 PR에서 실행합니다.
 
-- `web`: Node.js 22에서 `generator/web`의 `npm ci`, `npm test`를 실행한 뒤 모든 `strings/*.yaml`, `strings/*.yml`을 실제로 변환합니다. 결과는 `$RUNNER_TEMP/web-out`에만 씁니다. 다른 job에 의존하지 않으므로 YAML 변경이 없는 생성기·설정·테스트 PR에서도 실행합니다.
+- `web`: Node.js 22, Java 17, Kotlin 1.9.0을 설치하고 `generator/web`의 `npm ci`, `npm test`, `npm run test:common`을 실행한 뒤 모든 `strings/*.yaml`, `strings/*.yml`을 실제로 변환합니다. `npm test`는 Node 전용 단위 검사이고, `test:common`은 Kotlin으로 공통 규칙을 한 번 내보내 실제 언어·원본 언어·타입·플랫폼·메타 필드와 웹 생성기의 출력 및 검증을 대조합니다. 웹 출력 언어는 공통 언어 중 `ko-KR`, `en-US` 두 개만 사용합니다. 로컬 연동 검사에도 Java 17과 Kotlin 1.9.0의 `kotlin` 명령이 필요하며, 첫 실행에는 SnakeYAML 의존성을 내려받습니다. 생성 결과는 `$RUNNER_TEMP/web-out`에만 씁니다. 다른 job에 의존하지 않으므로 YAML 변경이 없는 공통 규칙·생성기·설정·테스트 PR에서도 실행합니다.
 - `changes`: 삭제되지 않은 변경 `strings/*.yaml` 목록을 구합니다. `.yml`은 기존 Android 검사 대상이 아닙니다.
 - `validate`: 변경된 `.yaml`이 있을 때만 같은 파일 안의 중복 키, `ko-KR` 공백, `params` 타입, 언어별 자리표시자와 `params` 일치, `platforms` 값을 검사합니다.
 - `android`: 변경된 `.yaml`이 있고 `validate`를 통과한 뒤에만 실행합니다. Android 리소스 이름과 KOIN_ANDROID 경로 매핑을 검사하고 임시 경로에 시험 생성합니다.

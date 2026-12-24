@@ -227,8 +227,8 @@ dining__main__cash_card_price__label:
     - web
     - android
   params:
-    cash_price: string
-    card_price: string
+    cash_price: int
+    card_price: int
 dining__main__price__label:
   ko-KR: "{price}원"
   en-US: "{price} won"
