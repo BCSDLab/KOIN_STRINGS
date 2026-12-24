@@ -1,0 +1,828 @@
+dining__main__menu__title:
+  ko-KR: 식단
+  en-US: Menu
+  desc: main / menu / title
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report__button:
+  ko-KR: 품절 제보
+  en-US: Report sold-out items
+  desc: main / report / button
+  platforms:
+    - ios
+dining__main__report__a11y:
+  ko-KR: 품절 제보하기
+  en-US: Report sold-out items
+  desc: main / report / a11y
+  platforms:
+    - web
+dining__main__cafeteria_info__a11y:
+  ko-KR: 학생식당 운영 정보 안내
+  en-US: View student cafeteria hours and information
+  desc: main / cafeteria_info / a11y
+  platforms:
+    - web
+dining__main__cafeteria_info__button:
+  ko-KR: 학생식당 정보
+  en-US: Student Cafeteria Information
+  desc: main / cafeteria_info / button
+  platforms:
+    - web
+dining__shared__today_menu__title:
+  ko-KR: 오늘의 식단
+  en-US: Today's menu
+  desc: shared / today_menu / title
+  platforms:
+    - web
+dining__main__tomorrow_menu__title:
+  ko-KR: 내일의 식단
+  en-US: Tomorrow's menu
+  desc: main / tomorrow_menu / title
+  platforms:
+    - web
+dining__main__weekday_menu__title:
+  ko-KR: "{weekday}의 식단"
+  en-US: "{weekday}'s menu"
+  desc: main / weekday_menu / title
+  platforms:
+    - web
+  params:
+    weekday: string
+dining__main__meal_selection__a11y:
+  ko-KR: 끼니 선택
+  en-US: Meal selection
+  desc: main / meal_selection / a11y
+  platforms:
+    - web
+dining__main__previous_date__a11y:
+  ko-KR: 이전 날짜
+  en-US: Previous date
+  desc: main / previous_date / a11y
+  platforms:
+    - web
+dining__main__today_date__a11y:
+  ko-KR: 오늘 날짜
+  en-US: Today's date
+  desc: main / today_date / a11y
+  platforms:
+    - web
+dining__main__go_to_today__button:
+  ko-KR: 오늘
+  en-US: Today
+  desc: main / go_to_today / button
+  platforms:
+    - web
+dining__main__next_date__a11y:
+  ko-KR: 다음 날짜
+  en-US: Next date
+  desc: main / next_date / a11y
+  platforms:
+    - web
+dining__main__calendar_date__a11y:
+  ko-KR: "{date} {weekday}요일"
+  en-US: "{date} {weekday}"
+  desc: main / calendar_date / a11y
+  platforms:
+    - web
+  params:
+    date: string
+    weekday: string
+dining__main__weekday_sun_short__label:
+  ko-KR: 일
+  en-US: Sun
+  desc: main / weekday_sun_short / label
+  platforms:
+    - web
+dining__main__weekday_mon_short__label:
+  ko-KR: 월
+  en-US: Mon
+  desc: main / weekday_mon_short / label
+  platforms:
+    - web
+dining__main__weekday_tue_short__label:
+  ko-KR: 화
+  en-US: Tue
+  desc: main / weekday_tue_short / label
+  platforms:
+    - web
+dining__main__weekday_wed_short__label:
+  ko-KR: 수
+  en-US: Wed
+  desc: main / weekday_wed_short / label
+  platforms:
+    - web
+dining__main__weekday_thu_short__label:
+  ko-KR: 목
+  en-US: Thu
+  desc: main / weekday_thu_short / label
+  platforms:
+    - web
+dining__main__weekday_fri_short__label:
+  ko-KR: 금
+  en-US: Fri
+  desc: main / weekday_fri_short / label
+  platforms:
+    - web
+dining__main__weekday_sat_short__label:
+  ko-KR: 토
+  en-US: Sat
+  desc: main / weekday_sat_short / label
+  platforms:
+    - web
+dining__main__weekday_sun_full__label:
+  ko-KR: 일요일
+  en-US: Sunday
+  desc: main / weekday_sun_full / label
+  platforms:
+    - web
+dining__main__weekday_mon_full__label:
+  ko-KR: 월요일
+  en-US: Monday
+  desc: main / weekday_mon_full / label
+  platforms:
+    - web
+dining__main__weekday_tue_full__label:
+  ko-KR: 화요일
+  en-US: Tuesday
+  desc: main / weekday_tue_full / label
+  platforms:
+    - web
+dining__main__weekday_wed_full__label:
+  ko-KR: 수요일
+  en-US: Wednesday
+  desc: main / weekday_wed_full / label
+  platforms:
+    - web
+dining__main__weekday_thu_full__label:
+  ko-KR: 목요일
+  en-US: Thursday
+  desc: main / weekday_thu_full / label
+  platforms:
+    - web
+dining__main__weekday_fri_full__label:
+  ko-KR: 금요일
+  en-US: Friday
+  desc: main / weekday_fri_full / label
+  platforms:
+    - web
+dining__main__weekday_sat_full__label:
+  ko-KR: 토요일
+  en-US: Saturday
+  desc: main / weekday_sat_full / label
+  platforms:
+    - web
+dining__main__today__label:
+  ko-KR: 오늘
+  en-US: Today
+  desc: main / today / label
+  platforms:
+    - web
+    - android
+dining__main__tomorrow__label:
+  ko-KR: 내일
+  en-US: Tomorrow
+  desc: main / tomorrow / label
+  platforms:
+    - web
+    - android
+dining__main__nearby_restaurants__title:
+  ko-KR: 오늘의 학식이 별로라면?
+  en-US: Not in the mood for today's cafeteria menu?
+  desc: main / nearby_restaurants / title
+  platforms:
+    - web
+dining__main__nearby_restaurants__button:
+  ko-KR: 내 주변 음식점 보기
+  en-US: View restaurants near me
+  desc: main / nearby_restaurants / button
+  platforms:
+    - web
+dining__main__menu__empty:
+  ko-KR: 오늘은 식단이 없어요.
+  en-US: No menu available today.
+  desc: main / menu / empty
+  platforms:
+    - ios
+dining__shared__sold_out__label:
+  ko-KR: 품절
+  en-US: Sold Out
+  desc: shared / sold_out / label
+  platforms:
+    - ios
+    - android
+dining__shared__changed__label:
+  ko-KR: 변경됨
+  en-US: Changed
+  desc: shared / changed / label
+  platforms:
+    - web
+    - ios
+dining__main__cash_card_price__label:
+  ko-KR: "{cash_price}원/{card_price}원"
+  en-US: "{cash_price} won / {card_price} won"
+  desc: main / cash_card_price / label
+  platforms:
+    - web
+    - android
+  params:
+    cash_price: string
+    card_price: string
+dining__main__price__label:
+  ko-KR: "{price}원"
+  en-US: "{price} won"
+  desc: main / price / label
+  platforms:
+    - ios
+  params:
+    price: int
+dining__main__calories__label:
+  ko-KR: "{kcal}kcal"
+  en-US: "{kcal} kcal"
+  desc: main / calories / label
+  platforms:
+    - android
+  params:
+    kcal: string
+dining__main__photo_unavailable__label:
+  ko-KR: 사진 없음
+  en-US: No photo
+  desc: main / photo_unavailable / label
+  platforms:
+    - web
+    - android
+dining__main__weekend_photo_unavailable__description:
+  ko-KR: 주말은 식단 이미지를 제공하지 않습니다.
+  en-US: Meal photos aren't available on weekends.
+  desc: main / weekend_photo_unavailable / description
+  platforms:
+    - android
+dining__main__sold_out_menu__description:
+  ko-KR: 품절된 메뉴예요.
+  en-US: This menu item is sold out.
+  desc: main / sold_out_menu / description
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__photo_open__a11y:
+  ko-KR: "{corner_name} 식단 사진 보기"
+  en-US: View the meal photo for {corner_name}
+  desc: main / photo_open / a11y
+  platforms:
+    - web
+  params:
+    corner_name: string
+dining__main__meal_photo__a11y:
+  ko-KR: "{corner_name} 식단 사진"
+  en-US: Meal photo for {corner_name}
+  desc: main / meal_photo / a11y
+  platforms:
+    - web
+  params:
+    corner_name: string
+dining__main__corner_report__a11y:
+  ko-KR: "{corner_name} 품절 제보하기"
+  en-US: Report sold-out items for {corner_name}
+  desc: main / corner_report / a11y
+  platforms:
+    - web
+  params:
+    corner_name: string
+dining__main__corner_report__button:
+  ko-KR: 품절 제보
+  en-US: Report sold-out items
+  desc: main / corner_report / button
+  platforms:
+    - ios
+dining__main__share__button:
+  ko-KR: 카카오톡으로 식단 공유
+  en-US: Share menu via KakaoTalk
+  desc: main / share / button
+  platforms:
+    - ios
+    - android
+dining__main__share_failed__error:
+  ko-KR: 카카오톡 공유에 실패했습니다.
+  en-US: Failed to share on KakaoTalk.
+  desc: main / share_failed / error
+  platforms:
+    - android
+dining__main__share_today__title:
+  ko-KR: 오늘 {meal} 식단
+  en-US: Today's {meal} menu
+  desc: main / share_today / title
+  platforms:
+    - android
+  params:
+    meal: string
+dining__main__share_tomorrow__title:
+  ko-KR: 내일 {meal} 식단
+  en-US: Tomorrow's {meal} menu
+  desc: main / share_tomorrow / title
+  platforms:
+    - android
+  params:
+    meal: string
+dining__main__share_date__title:
+  ko-KR: "{date} {meal} 식단"
+  en-US: "{date} {meal} menu"
+  desc: main / share_date / title
+  platforms:
+    - android
+  params:
+    date: string
+    meal: string
+dining__main__share_view_all__button:
+  ko-KR: 코인에서 식단 전체보기
+  en-US: View full menu on KOIN
+  desc: main / share_view_all / button
+  platforms:
+    - android
+dining__main__notification_permission__title:
+  ko-KR: 알림을 허용하면 식단 품절 알림을 받을 수 있어요.
+  en-US: Turn on notifications to get alerts when menu items sell out.
+  desc: main / notification_permission / title
+  platforms:
+    - ios
+    - android
+dining__main__sold_out_alert__option:
+  ko-KR: 식단 품절 알림 받기
+  en-US: Get notifications when food items are sold out
+  desc: main / sold_out_alert / option
+  platforms:
+    - ios
+    - android
+dining__main__photo_upload_alert__option:
+  ko-KR: 식단 사진 업로드 알림 받기
+  en-US: Get notified when meal photos are uploaded
+  desc: main / photo_upload_alert / option
+  platforms:
+    - ios
+    - android
+dining__main__notification_settings_confirm__button:
+  ko-KR: 알림 설정 바로가기
+  en-US: Go to notification settings
+  desc: main / notification_settings_confirm / button
+  platforms:
+    - ios
+    - android
+dining__main__notification_permission_cancel__button:
+  ko-KR: 닫기
+  en-US: Close
+  desc: main / notification_permission_cancel / button
+  platforms:
+    - ios
+dining__main__menu_operation_changes__description:
+  ko-KR: 식단 정보는 운영 상황에 따라 변동될 수 있어요.
+  en-US: Menus may change based on cafeteria operations.
+  desc: main / menu_operation_changes / description
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__photo_changed__label:
+  ko-KR: 변경됨
+  en-US: Changed
+  desc: main / photo_changed / label
+  platforms:
+    - web
+dining__main__photo_card_cash_price__label:
+  ko-KR: "{card_price}원/{cash_price}원"
+  en-US: "{card_price} won / {cash_price} won"
+  desc: main / photo_card_cash_price / label
+  platforms:
+    - web
+  params:
+    card_price: int
+    cash_price: int
+dining__main__photo_close__a11y:
+  ko-KR: 닫기
+  en-US: Close
+  desc: main / photo_close / a11y
+  platforms:
+    - web
+dining__main__photo_detail_image__a11y:
+  ko-KR: 상세 이미지
+  en-US: Detailed image
+  desc: main / photo_detail_image / a11y
+  platforms:
+    - web
+dining__main__report_submission__title:
+  ko-KR: 식단 품절 제보하기
+  en-US: Report a sold-out menu item
+  desc: main / report_submission / title
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report_close__a11y:
+  ko-KR: 닫기
+  en-US: Close
+  desc: main / report_close / a11y
+  platforms:
+    - web
+dining__main__report_course_selection__title:
+  ko-KR: 품절 코스 선택
+  en-US: Select the cafeteria section with sold-out items
+  desc: main / report_course_selection / title
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report_photo_capture__title:
+  ko-KR: 품절 사진 촬영
+  en-US: Take a photo for the sold-out report
+  desc: main / report_photo_capture / title
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report_photo_counter_sign__description:
+  ko-KR: 배식대의 품절 안내판 촬영
+  en-US: Take a photo of the sold-out sign at the serving counter.
+  desc: main / report_photo_counter_sign / description
+  platforms:
+    - web
+    - ios
+dining__main__report_photo_tray_notice__description:
+  ko-KR: 학식당 앞 품절 식판 안내
+  en-US: Sold-out notice in front of the cafeteria
+  desc: main / report_photo_tray_notice / description
+  platforms:
+    - web
+    - ios
+dining__main__report_photo_sold_out__description:
+  ko-KR: 품절 상태 확인 가능한 사진
+  en-US: A photo that shows the item is sold out
+  desc: main / report_photo_sold_out / description
+  platforms:
+    - web
+    - ios
+dining__main__report_photo_rejection__description:
+  ko-KR: 품절 미확인 시 제보 반려
+  en-US: Reports are rejected if the sold-out status can't be confirmed.
+  desc: main / report_photo_rejection / description
+  platforms:
+    - web
+    - ios
+dining__main__report_photo_in_app_only__description:
+  ko-KR: 앱 내 직접 촬영 사진만 가능
+  en-US: Only photos taken directly within the app are allowed.
+  desc: main / report_photo_in_app_only / description
+  platforms:
+    - web
+    - ios
+dining__main__report_photo_capture__button:
+  ko-KR: 사진 촬영
+  en-US: Take photo
+  desc: main / report_photo_capture / button
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report_photo_capture__a11y:
+  ko-KR: 품절 사진 촬영하기
+  en-US: Take a photo showing that an item is sold out
+  desc: main / report_photo_capture / a11y
+  platforms:
+    - web
+dining__main__report_photo_preview__a11y:
+  ko-KR: 품절 사진 미리보기
+  en-US: Photo preview for the sold-out report
+  desc: main / report_photo_preview / a11y
+  platforms:
+    - web
+dining__main__report_submit_confirm__button:
+  ko-KR: 품절 제보
+  en-US: Submit sold-out report
+  desc: main / report_submit_confirm / button
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report_submitted__toast:
+  ko-KR: "{corner_name} 품절 제보가 완료되었어요."
+  en-US: Sold-out report submitted for {corner_name}.
+  desc: main / report_submitted / toast
+  platforms:
+    - web
+    - ios
+    - android
+  params:
+    corner_name: string
+dining__main__report_submit_failed__error:
+  ko-KR: 품절 제보에 실패했습니다.
+  en-US: Couldn't submit the sold-out report.
+  desc: main / report_submit_failed / error
+  platforms:
+    - web
+    - android
+dining__main__report_dining_not_found__error:
+  ko-KR: 식단을 찾을 수 없습니다.
+  en-US: Menu not found.
+  desc: main / report_dining_not_found / error
+  platforms:
+    - web
+    - android
+dining__main__report_outside_operating_hours__error:
+  ko-KR: 제보 가능한 시간이 아닙니다.
+  en-US: It's outside the reporting window.
+  desc: main / report_outside_operating_hours / error
+  platforms:
+    - web
+    - ios
+    - android
+dining__main__report_mobile_only__error:
+  ko-KR: 모바일에서만 지원하는 기능입니다. 모바일을 이용해주세요.
+  en-US: This feature is only available on mobile. Please use a mobile device.
+  desc: main / report_mobile_only / error
+  platforms:
+    - web
+dining__main__report_date_not_allowed__error:
+  ko-KR: 오늘 식단만 제보할 수 있습니다.
+  en-US: You can only report today's menu.
+  desc: main / report_date_not_allowed / error
+  platforms:
+    - android
+dining__main__report_invalid_photo__error:
+  ko-KR: 제보 사진이 올바르지 않습니다.
+  en-US: The photo you submitted is invalid.
+  desc: main / report_invalid_photo / error
+  platforms:
+    - android
+dining__main__report_already_sold_out__error:
+  ko-KR: 이미 품절된 식단입니다.
+  en-US: This menu item is already sold out.
+  desc: main / report_already_sold_out / error
+  platforms:
+    - android
+dining__main__report_already_submitted__error:
+  ko-KR: 이미 제보한 식단입니다.
+  en-US: You've already reported this menu item.
+  desc: main / report_already_submitted / error
+  platforms:
+    - android
+dining__main__report_photo_upload_failed__error:
+  ko-KR: 이미지 업로드에 실패했습니다.
+  en-US: Failed to upload image.
+  desc: main / report_photo_upload_failed / error
+  platforms:
+    - android
+dining__main__report_no_reportable_dining__error:
+  ko-KR: 제보 가능한 식단이 없습니다.
+  en-US: No menus are available to report as sold out
+  desc: main / report_no_reportable_dining / error
+  platforms:
+    - android
+dining__main__report_feature__label:
+  ko-KR: 품절 제보
+  en-US: Report sold-out items
+  desc: main / report_feature / label
+  platforms:
+    - web
+dining__main__report_login_required__title:
+  ko-KR: 로그인이 필요한 기능입니다.
+  en-US: This feature requires a login.
+  desc: main / report_login_required / title
+  platforms:
+    - android
+dining__main__report_login_required__description:
+  ko-KR: 로그인 하시겠어요?
+  en-US: Would you like to log in?
+  desc: main / report_login_required / description
+  platforms:
+    - android
+dining__main__report_login_confirm__button:
+  ko-KR: 로그인하기
+  en-US: Log in
+  desc: main / report_login_confirm / button
+  platforms:
+    - android
+dining__main__report_login_cancel__button:
+  ko-KR: 닫기
+  en-US: Close
+  desc: main / report_login_cancel / button
+  platforms:
+    - android
+dining__main__report_camera_permission_required__error:
+  ko-KR: 카메라 권한을 허용해주세요.
+  en-US: Please allow camera access.
+  desc: main / report_camera_permission_required / error
+  platforms:
+    - ios
+dining__main__report_camera_settings__button:
+  ko-KR: 설정으로 이동
+  en-US: Go to Settings
+  desc: main / report_camera_settings / button
+  platforms:
+    - ios
+dining__info__operating_info__title:
+  ko-KR: 학생식당 정보
+  en-US: Student Cafeteria Information
+  desc: info / operating_info / title
+  platforms:
+    - web
+    - ios
+    - android
+dining__info__semester_hours__title:
+  ko-KR: "{semester} {cafeteria_name} 운영 시간"
+  en-US: "{cafeteria_name} operating hours ({semester})"
+  desc: info / semester_hours / title
+  platforms:
+    - web
+    - ios
+    - android
+  params:
+    semester: string
+    cafeteria_name: string
+dining__info__cafeteria_location__label:
+  ko-KR: 위치
+  en-US: Location
+  desc: info / cafeteria_location / label
+  platforms:
+    - web
+    - ios
+    - android
+dining__info__cafeteria_phone__label:
+  ko-KR: 전화번호
+  en-US: Phone number
+  desc: info / cafeteria_phone / label
+  platforms:
+    - web
+    - ios
+    - android
+dining__info__day_hours__title:
+  ko-KR: "{day} 운영 시간"
+  en-US: "{day} Operating Hours"
+  desc: info / day_hours / title
+  platforms:
+    - web
+    - android
+  params:
+    day: string
+dining__info__weekday_hours__title:
+  ko-KR: 평일 운영 시간
+  en-US: Weekday operating hours
+  desc: info / weekday_hours / title
+  platforms:
+    - web
+    - ios
+dining__info__weekend_hours__title:
+  ko-KR: 주말 운영 시간
+  en-US: Weekend operating hours
+  desc: info / weekend_hours / title
+  platforms:
+    - web
+    - ios
+dining__info__meal_time__label:
+  ko-KR: 시간
+  en-US: Time
+  desc: info / meal_time / label
+  platforms:
+    - web
+    - ios
+    - android
+dining__info__open_time__label:
+  ko-KR: 시작 시간
+  en-US: Start time
+  desc: info / open_time / label
+  platforms:
+    - web
+    - ios
+    - android
+dining__info__close_time__label:
+  ko-KR: 마감 시간
+  en-US: Closing time
+  desc: info / close_time / label
+  platforms:
+    - web
+    - ios
+    - android
+dining__info__updated_at__label:
+  ko-KR: "{date} 업데이트"
+  en-US: Updated {date}
+  desc: info / updated_at / label
+  platforms:
+    - web
+    - android
+  params:
+    date: string
+dining__info__close__a11y:
+  ko-KR: 닫기 버튼
+  en-US: Close button
+  desc: info / close / a11y
+  platforms:
+    - web
+dining__home__today_menu__title:
+  ko-KR: 오늘의 식단
+  en-US: Today's menu
+  desc: home / today_menu / title
+  platforms:
+    - web
+    - ios
+dining__home__tomorrow_menu__title:
+  ko-KR: 내일 식단
+  en-US: Tomorrow's menu
+  desc: home / tomorrow_menu / title
+  platforms:
+    - web
+    - ios
+dining__home__dining__label:
+  ko-KR: 식단
+  en-US: Menu
+  desc: home / dining / label
+  platforms:
+    - android
+dining__home__view_all_menus__button:
+  ko-KR: 더 보기
+  en-US: View All
+  desc: home / view_all_menus / button
+  platforms:
+    - web
+    - ios
+    - android
+dining__home__meal_photo_feature__description:
+  ko-KR: |-
+    식단 사진 기능이 생겼어요.
+    오늘의 식단을 확인해 보세요.
+  en-US: |-
+    You can now see meal photos.
+    Check out today's menu.
+  desc: home / meal_photo_feature / description
+  platforms:
+    - web
+dining__home__today_menu__a11y:
+  ko-KR: 오늘의 식단 목록
+  en-US: Today's menu
+  desc: home / today_menu / a11y
+  platforms:
+    - web
+dining__home__tomorrow_menu__a11y:
+  ko-KR: 내일의 식단 목록
+  en-US: Tomorrow's menu
+  desc: home / tomorrow_menu / a11y
+  platforms:
+    - web
+dining__home__corner_selection__a11y:
+  ko-KR: 식당 코너 선택
+  en-US: Select a cafeteria section
+  desc: home / corner_selection / a11y
+  platforms:
+    - web
+dining__home__second_campus__label:
+  ko-KR: 2캠
+  en-US: Campus 2
+  desc: home / second_campus / label
+  platforms:
+    - web
+dining__home__operating_hours_unavailable__label:
+  ko-KR: 운영 시간 정보 제공 불가
+  en-US: Operating hours unavailable
+  desc: home / operating_hours_unavailable / label
+  platforms:
+    - web
+dining__home__changed__label:
+  ko-KR: 변경됨
+  en-US: Changed
+  desc: home / changed / label
+  platforms:
+    - android
+dining__home__menu__empty:
+  ko-KR: 오늘은 식단이 없어요
+  en-US: No menu available today.
+  desc: home / menu / empty
+  platforms:
+    - web
+    - ios
+dining__device_home__menu__empty:
+  ko-KR: 학교에서 식단이 업로드 되지 않았습니다.
+  en-US: The school hasn't uploaded the menu.
+  desc: device_home / menu / empty
+  platforms:
+    - android
+dining__enum__meal_breakfast__value:
+  ko-KR: 아침
+  en-US: Breakfast
+  desc: enum / meal_breakfast / value
+  platforms:
+    - web
+    - ios
+    - android
+dining__enum__meal_lunch__value:
+  ko-KR: 점심
+  en-US: Lunch
+  desc: enum / meal_lunch / value
+  platforms:
+    - web
+    - ios
+    - android
+dining__enum__meal_dinner__value:
+  ko-KR: 저녁
+  en-US: Dinner
+  desc: enum / meal_dinner / value
+  platforms:
+    - web
+    - ios
+    - android
