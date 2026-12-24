@@ -4,8 +4,33 @@ on:
   pull_request:
     paths:
       - 'strings/**'
+      - 'generator/web/**'
+      - '.github/workflows/check.yml'
 
 jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: generator/web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: generator/web/package-lock.json
+
+      - name: 의존성 설치
+        run: npm ci
+
+      - name: Web 생성기 테스트
+        run: npm test
+
+      - name: Web 시험 생성
+        run: npm run generate:web -- --output "$RUNNER_TEMP/web-out"
+
   # 바뀐 yaml을 한 번만 찾아서 다른 job에 넘긴다.
   changes:
     runs-on: ubuntu-latest
