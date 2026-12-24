@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 자동 생성 파일입니다. 직접 고치지 말고 KOIN_STRINGS의 strings/를 고치세요. -->
+<resources>
+    <string name="common_dialog_cancel">Cancel</string>
+    <string name="common_dialog_confirm">OK</string>
+</resources>
