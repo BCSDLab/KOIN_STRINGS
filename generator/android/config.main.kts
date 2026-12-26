@@ -5,6 +5,10 @@
 val PLATFORM = "android"
 val FILE_NAME = "strings.xml"
 
+// strings.xml을 만들 언어. 번역은 영어만 하므로 ko-KR, en-US만 만든다(웹 생성기와 같다).
+// yaml에 다른 언어(ja-JP 등)가 있어도 읽기만 하고 Android 파일은 만들지 않는다.
+val OUTPUT_LANGUAGES = listOf("ko-KR", "en-US")
+
 // 언어 코드별 Android 리소스 폴더. 한국어가 기본(values)이다. common에 언어를 추가하면 여기도 추가한다.
 fun resFolderFor(langCode: String): String = when (langCode) {
     "ko-KR" -> "values"
