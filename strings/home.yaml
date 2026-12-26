@@ -95,6 +95,19 @@ home__main__greeting_default_name__label:
   desc: "main / greeting_default_name / label"
   platforms: [web]
 
+home__main__greeting_anonymous__label:
+  ko-KR: "익명"
+  en-US: "Anonymous"
+  desc: "main / greeting_anonymous / label"
+  platforms: [ios, android]
+
+home__main__greeting_name__format:
+  ko-KR: "{name}님,"
+  en-US: "Hi, {name}"
+  params: { name: string }
+  desc: "main / greeting_name / format"
+  platforms: [web, ios]
+
 home__main__notification__a11y:
   ko-KR: "알림"
   en-US: "Notifications"
@@ -634,3 +647,9 @@ home__main__greeting_with_name__title:
   params: { nickname: string }
   desc: "main / greeting_with_name / title"
   platforms: [android]
+
+home__profile__name_default__label:
+  ko-KR: "익명"
+  en-US: "Anonymous"
+  desc: "profile / name_default / label"
+  platforms: [ios]
