@@ -9,7 +9,7 @@
 
 ## TODO
 
-- [x] Android: 언어별 `values-*/strings.xml` 생성. 자리표시자는 `%1$d`, `%1$f`, `%1$s`
+- [x] Android: 한국어(`values`)와 영어(`values-en`) `strings.xml` 생성. 다른 언어는 만들지 않음. 자리표시자는 `%1$d`, `%1$f`, `%1$s`
   - 기본은 이 저장소의 `generated/android/<영역>/`에 보관하고, `--android-out`을 주면 KOIN_ANDROID 모듈 경로(`resDirFor`)로도 만듭니다.
   - `main`에 머지되면 `publish.yml`이 `generated/android/`를 다시 만들어 PR로 올립니다. 수동 실행도 됩니다.
   - `android.main.kts`는 Android 전용 검사(리소스 이름, 경로 매핑)를 모두 돌려 오류를 모아 알리고, 통과했을 때만 변환합니다. 오류가 있으면 생성도 봇 PR도 만들지 않습니다.

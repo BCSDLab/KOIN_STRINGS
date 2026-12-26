@@ -56,7 +56,8 @@ fun check(name: String, ok: Boolean, detail: () -> String = { "" }) {
     }
 }
 
-val languageFolders = listOf("values", "values-en", "values-ja", "values-b+zh+Hans", "values-mn", "values-b+uz+Latn", "values-my")
+val languageFolders = listOf("values", "values-en")
+val skippedLanguageFolders = listOf("values-ja", "values-b+zh+Hans", "values-mn", "values-b+uz+Latn", "values-my")
 
 // 경로 매핑(config.main.kts의 resDirFor). article.yaml과 bus.yaml은 각자 모듈로 간다.
 val articleRes = "feature/article/src/main/res"
@@ -68,9 +69,11 @@ val ko = ok.xml("$articleRes/values")
 val en = ok.xml("$articleRes/values-en")
 val busKo = ok.xml("$busRes/values")
 
-check("1. 종료 코드 0, 파일 2개·키 13개·언어 7개", ok.exit == 0 && "파일 2개, 키 13개, 언어 7개" in ok.out) { "exit=${ok.exit}\n${ok.out}\n${ok.err}" }
+check("1. 종료 코드 0, 파일 2개·키 13개·언어 2개", ok.exit == 0 && "파일 2개, 키 13개, 언어 2개" in ok.out) { "exit=${ok.exit}\n${ok.out}\n${ok.err}" }
 
-check("2. 언어 폴더 7개에 strings.xml이 생김", languageFolders.all { File(ok.outDir, "$articleRes/$it/strings.xml").exists() })
+check("2. 언어 폴더 2개(ko, en)에만 strings.xml이 생기고 다른 언어 폴더는 만들지 않음",
+    languageFolders.all { File(ok.outDir, "$articleRes/$it/strings.xml").exists() } &&
+        skippedLanguageFolders.none { File(ok.outDir, "$articleRes/$it").exists() })
 
 check("3. 한국어는 values, 영어는 values-en", """name="test__list__hello__title">안녕하세요</string>""" in ko &&
     """name="test__list__hello__title">Hello</string>""" in en)
@@ -93,9 +96,8 @@ check("9. 줄 첫머리 @, ?는 이스케이프", """>\@home</string>""" in ko &
 check("10. platforms에 android가 없는 키는 빠지고 있는 키는 들어감",
     "test__list__iosonly__title" !in ko && "test__list__androidonly__title" in ko)
 
-check("11. 번역이 없으면 한국어로 채우고 경고함",
-    """name="test__list__fallback__title">대체</string>""" in ok.xml("$articleRes/values-ja") &&
-        """name="test__list__fallback__title">대체</string>""" in en &&
+check("11. en-US 번역이 없으면 한국어로 채우고 경고함",
+    """name="test__list__fallback__title">대체</string>""" in en &&
         "test__list__fallback__title: en-US 번역이 없어 한국어를 넣었습니다" in ok.err) { ok.err }
 
 check("12. 키가 이름순", ko.indexOf("test__list__apple__title") in 0 until ko.indexOf("test__list__zebra__title"))

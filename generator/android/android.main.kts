@@ -151,7 +151,7 @@ fun build(entries: Map<String, Map<String, Any?>>): BuildResult {
     }
 
     val outputs = linkedMapOf<Language, String>()
-    for (lang in Language.values()) {
+    for (lang in Language.values().filter { it.code in OUTPUT_LANGUAGES }) {
         val lines = mutableListOf(
             """<?xml version="1.0" encoding="utf-8"?>""",
             "<!-- 자동 생성 파일입니다. 직접 고치지 말고 KOIN_STRINGS의 strings/를 고치세요. -->",
@@ -249,7 +249,7 @@ for (plan in planned) {
     warnings += plan.result.warnings
 }
 
-println("파일 ${planned.size}개, 키 ${keyCount}개, 언어 ${Language.values().size}개를 ${File(outDir, STORE_ROOT).path}에 만들었습니다.")
+println("파일 ${planned.size}개, 키 ${keyCount}개, 언어 ${OUTPUT_LANGUAGES.size}개를 ${File(outDir, STORE_ROOT).path}에 만들었습니다.")
 if (androidOut != null) println("KOIN_ANDROID 모듈 경로에도 ${androidOut}에 만들었습니다.")
 if (warnings.isNotEmpty()) {
     System.err.println("번역이 없어 한국어로 채운 항목 ${warnings.size}개")
