@@ -31,6 +31,7 @@
     <string name="home__main__callvan_card__title">Callvan Pot</string>
     <string name="home__main__callvan_recruiting_count__label">%1$d recruiting</string>
     <string name="home__main__date__format">EEEE, MMM d</string>
+    <string name="home__main__dining_calories__label">%1$skcal</string>
     <string name="home__main__dining_empty__label">No menu today</string>
     <string name="home__main__dining_more__button">View all</string>
     <string name="home__main__dining_open_time__format">%1$s - %2$s</string>

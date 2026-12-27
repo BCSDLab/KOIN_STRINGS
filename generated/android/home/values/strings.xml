@@ -31,6 +31,7 @@
     <string name="home__main__callvan_card__title">콜밴팟</string>
     <string name="home__main__callvan_recruiting_count__label">%1$d건 모집중</string>
     <string name="home__main__date__format">M월 d일 EEEE</string>
+    <string name="home__main__dining_calories__label">%1$skcal</string>
     <string name="home__main__dining_empty__label">오늘은 식단이 없어요</string>
     <string name="home__main__dining_more__button">전체보기</string>
     <string name="home__main__dining_open_time__format">%1$s - %2$s</string>
