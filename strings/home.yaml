@@ -674,3 +674,10 @@ home__main__dining_price__format:
   params: { price: string }
   desc: "main / dining_price / format"
   platforms: [web, ios, android]
+
+home__main__dining_calories__label:
+  ko-KR: "{kcal}kcal"
+  en-US: "{kcal}kcal"
+  params: { kcal: string }
+  desc: "main / dining_calories / label"
+  platforms: [web, ios, android]
