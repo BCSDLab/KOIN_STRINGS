@@ -810,6 +810,12 @@ dining__home__menu__empty:
   platforms:
     - web
     - ios
+dining__home__tomorrow_menu__empty:
+  ko-KR: 내일은 식단이 없어요
+  en-US: No menu available tomorrow.
+  desc: home / tomorrow_menu / empty
+  platforms:
+    - web
 dining__device_home__menu__empty:
   ko-KR: 학교에서 식단이 업로드 되지 않았습니다.
   en-US: The school hasn't uploaded the menu.
