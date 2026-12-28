@@ -210,6 +210,7 @@ dining__shared__sold_out__label:
   en-US: Sold Out
   desc: shared / sold_out / label
   platforms:
+    - web
     - ios
     - android
 dining__shared__changed__label:
@@ -234,6 +235,7 @@ dining__main__price__label:
   en-US: "{price} won"
   desc: main / price / label
   platforms:
+    - web
     - ios
   params:
     price: int
@@ -242,6 +244,7 @@ dining__main__calories__label:
   en-US: "{kcal} kcal"
   desc: main / calories / label
   platforms:
+    - web
     - android
   params:
     kcal: string
@@ -569,6 +572,7 @@ dining__main__report_photo_upload_failed__error:
   en-US: Failed to upload image.
   desc: main / report_photo_upload_failed / error
   platforms:
+    - web
     - android
 dining__main__report_no_reportable_dining__error:
   ko-KR: 제보 가능한 식단이 없습니다.
@@ -587,24 +591,28 @@ dining__main__report_login_required__title:
   en-US: This feature requires a login.
   desc: main / report_login_required / title
   platforms:
+    - web
     - android
 dining__main__report_login_required__description:
   ko-KR: 로그인 하시겠어요?
   en-US: Would you like to log in?
   desc: main / report_login_required / description
   platforms:
+    - web
     - android
 dining__main__report_login_confirm__button:
   ko-KR: 로그인하기
   en-US: Log in
   desc: main / report_login_confirm / button
   platforms:
+    - web
     - android
 dining__main__report_login_cancel__button:
   ko-KR: 닫기
   en-US: Close
   desc: main / report_login_cancel / button
   platforms:
+    - web
     - android
 dining__main__report_camera_permission_required__error:
   ko-KR: 카메라 권한을 허용해주세요.
@@ -743,6 +751,12 @@ dining__home__view_all_menus__button:
     - web
     - ios
     - android
+dining__home__meal_photo_close__a11y:
+  ko-KR: 닫기
+  en-US: Close
+  desc: 홈 식단 사진 안내 닫기
+  platforms:
+    - web
 dining__home__meal_photo_feature__description:
   ko-KR: |-
     식단 사진 기능이 생겼어요.
