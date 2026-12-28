@@ -427,7 +427,7 @@ dining__main__report_close__a11y:
   platforms:
     - web
 dining__main__report_course_selection__title:
-  ko-KR: 품절 코스 선택
+  ko-KR: 품절 코너 선택
   en-US: Select the cafeteria section with sold-out items
   desc: main / report_course_selection / title
   platforms:
