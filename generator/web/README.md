@@ -45,5 +45,5 @@ Kotlin 공통 정의를 실행해 얻은 언어·원본 언어·타입·플랫�
 ## 자동화
 
 - PR: `check.yml`에서 테스트와 전체 YAML의 웹 시험 생성을 실행합니다.
-- 웹 생성물 갱신 자동 PR은 화면 리소스화 이후 연결합니다. 현재 `publish.yml`에는 웹 작업을 연결하지 않습니다.
-- BCSD_united로의 전달과 화면 리소스화는 이 생성기에 포함하지 않습니다.
+- 배포(`main` 반영·수동 실행): `publish.yml`이 `publish-web.yml`을 호출해 `generated/web/` 갱신 PR(`bot/generated-web` → `main`)을 만듭니다.
+- `BCSD_UNITED_PR_TOKEN` 시크릿이 설정되어 있으면 `publish-web.yml`이 `BCSDLab/BCSD_united`(`develop`)의 `apps/web/src/static/messages/`를 `strings/` 전체 기준으로 재생성·포맷팅해 자동 PR(`bot/koin-strings-web` → `develop`)을 올립니다.
