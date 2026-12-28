@@ -1,0 +1,137 @@
+name: publish-web
+
+on:
+  workflow_call:
+    secrets:
+      BCSD_UNITED_PR_TOKEN:
+        required: false
+
+concurrency:
+  group: publish-web
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: generator/web/package-lock.json
+
+      - name: 의존성 설치
+        working-directory: generator/web
+        run: npm ci
+
+      # 삭제된 언어 파일이 남지 않게 먼저 비운다.
+      - name: 생성
+        run: |
+          rm -rf generated/web
+          npm --prefix generator/web run generate:web
+
+      - name: PR 만들기
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: bot/generated-web
+          base: main
+          add-paths: generated/web
+          commit-message: 'chore: Web 문자열 생성물 갱신'
+          title: 'chore: Web 문자열 생성물 갱신'
+          body: |
+            `strings/`의 원본에서 다시 만든 Web 문자열입니다. 직접 고치지 말고 원본을 고치세요.
+
+            - 생성 위치: `generated/web/` (`keys.d.ts`, `locales/*.json`)
+            - 원본 커밋: `${{ github.sha }}`
+          delete-branch: true
+
+  sync-bcsd-united:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: BCSD_united 토큰 확인
+        id: check-token
+        env:
+          TOKEN: ${{ secrets.BCSD_UNITED_PR_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then
+            echo "has_token=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_token=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::BCSD_UNITED_PR_TOKEN 시크릿이 설정되지 않아 BCSD_united PR 생성을 건너뜁니다."
+            {
+              echo "### BCSD_united 자동 PR 건너뜀"
+              echo ""
+              echo "\`BCSD_UNITED_PR_TOKEN\` 시크릿이 설정되지 않았습니다. \`BCSDLab/BCSD_united\`의 Contents(Read and write), Pull requests(Read and write) 권한을 가진 토큰을 등록하면 자동으로 PR을 생성합니다."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: KOIN_STRINGS 체크아웃
+        if: steps.check-token.outputs.has_token == 'true'
+        uses: actions/checkout@v4
+        with:
+          path: koin-strings
+
+      - name: BCSD_united 체크아웃
+        if: steps.check-token.outputs.has_token == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: BCSDLab/BCSD_united
+          ref: develop
+          path: bcsd-united
+          token: ${{ secrets.BCSD_UNITED_PR_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        if: steps.check-token.outputs.has_token == 'true'
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: koin-strings/generator/web/package-lock.json
+
+      - name: 의존성 설치
+        if: steps.check-token.outputs.has_token == 'true'
+        working-directory: koin-strings/generator/web
+        run: npm ci
+
+      - name: BCSD_united 웹 문자열 생성
+        if: steps.check-token.outputs.has_token == 'true'
+        run: |
+          rm -rf bcsd-united/apps/web/src/static/messages
+          node koin-strings/generator/web/web.mjs \
+            --input koin-strings/strings \
+            --output bcsd-united/apps/web/src/static/messages
+
+      - name: BCSD_united 포맷팅 적용
+        if: steps.check-token.outputs.has_token == 'true'
+        working-directory: bcsd-united
+        run: |
+          oxfmt_version=$(node -p "const pkg = JSON.parse(require('node:fs').readFileSync('./package.json', 'utf8')); (pkg.devDependencies?.oxfmt ?? pkg.dependencies?.oxfmt ?? '').replace(/^[^0-9]*/, '')")
+          if [ -z "$oxfmt_version" ]; then
+            echo "package.json에서 oxfmt 버전을 찾지 못했습니다." >&2
+            exit 1
+          fi
+          npx --yes "oxfmt@${oxfmt_version}" --write apps/web/src/static/messages
+
+      - name: BCSD_united PR 만들기
+        if: steps.check-token.outputs.has_token == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          path: bcsd-united
+          token: ${{ secrets.BCSD_UNITED_PR_TOKEN }}
+          branch: bot/koin-strings-web
+          base: develop
+          add-paths: apps/web/src/static/messages
+          commit-message: 'chore(web): KOIN_STRINGS 웹 문자열 생성물 갱신'
+          title: 'chore(web): KOIN_STRINGS 웹 문자열 생성물 갱신'
+          body: |
+            `BCSDLab/KOIN_STRINGS`의 `strings/` 원본에서 다시 만든 웹 문자열 생성물입니다. 직접 고치지 말고 `KOIN_STRINGS` 원본을 수정하세요.
+
+            - 원본 커밋: `BCSDLab/KOIN_STRINGS@${{ github.sha }}`
+            - 생성 위치: `apps/web/src/static/messages/`
+          delete-branch: true

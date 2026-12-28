@@ -8,6 +8,7 @@ on:
       - 'strings/**'
       - 'generator/android/*.kts'
       - 'generator/common/*.kts'
+      - 'generator/web/**'
   workflow_dispatch:
     inputs:
       platform:
@@ -16,12 +17,21 @@ on:
         options:
           - all
           - android
+          - web
         default: all
 
 jobs:
   android:
     if: github.event_name != 'workflow_dispatch' || inputs.platform == 'all' || inputs.platform == 'android'
     uses: ./.github/workflows/publish-android.yml
+    permissions:
+      contents: write
+      pull-requests: write
+
+  web:
+    if: github.event_name != 'workflow_dispatch' || inputs.platform == 'all' || inputs.platform == 'web'
+    uses: ./.github/workflows/publish-web.yml
+    secrets: inherit
     permissions:
       contents: write
       pull-requests: write
